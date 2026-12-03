@@ -1,0 +1,35 @@
+{
+  "threshold": -0.015,
+  "selected_on": "validation",
+  "models": {
+    "p_sp500_only": {
+      "threshold": 0.18738123431630485,
+      "validation_precision": 0.297297,
+      "validation_recall": 0.278481,
+      "validation_f1": 0.287582,
+      "validation_flagged": 74,
+      "validation_true_positives": 22,
+      "selection_rule": "max validation F1, tie-break higher recall, then higher threshold"
+    },
+    "p_model1": {
+      "threshold": 0.2107725446063395,
+      "validation_precision": 0.342857,
+      "validation_recall": 0.303797,
+      "validation_f1": 0.324324,
+      "validation_flagged": 70,
+      "validation_true_positives": 24,
+      "selection_rule": "max validation F1, tie-break higher recall, then higher threshold"
+    },
+    "p_model3": {
+      "threshold": 0.13461156705504868,
+      "validation_precision": 0.237374,
+      "validation_recall": 0.594937,
+      "validation_f1": 0.33935,
+      "validation_flagged": 198,
+      "validation_true_positives": 47,
+      "selection_rule": "max validation F1, tie-break higher recall, then higher threshold"
+    }
+  },
+  "frozen_at": "2026-11-19T13:30:55.172178+01:00",
+  "note": "Diagnostic only; not used to change the pre-specified decision rule."
+}

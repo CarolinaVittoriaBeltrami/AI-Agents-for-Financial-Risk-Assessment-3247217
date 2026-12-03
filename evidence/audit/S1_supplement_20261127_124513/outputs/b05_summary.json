@@ -1,0 +1,15 @@
+{
+  "pass_counts": {
+    "agent_a|-1.5%": "4/7",
+    "agent_a|-2%": "4/7",
+    "agent_a|-3%": "0/7",
+    "agent_b|-1.5%": "0/7",
+    "agent_b|-2%": "1/7",
+    "agent_b|-3%": "0/7",
+    "workflow|-1.5%": "5/7",
+    "workflow|-2%": "6/7",
+    "workflow|-3%": "3/7"
+  },
+  "agent_b_primary_model3_brier": "0.03049967927036747",
+  "conflicts": []
+}

@@ -1,0 +1,38 @@
+{
+  "label": "20",
+  "threshold": -0.02,
+  "target_column": "y_true",
+  "role": "PRIMARY",
+  "risk_edges_source": "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_freeze_20261117_170113\\bundle\\results\\agent_a\\artifacts\\threshold_-2_0pct\\selected_config.json",
+  "risk_bin_assignment": "right-on-ties (bisect_right); upper edge closed",
+  "frozen_edge_verification": "engine-computed validation quantiles equal the bundle's frozen per-model cut points",
+  "empty_test_bins": {
+    "p_fixed": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "p_model1": [
+      "1"
+    ]
+  },
+  "p_fixed_bin_note": "constant p_fixed assigns every test row to bin 5 (degenerate but correct); reported as diagnostic only",
+  "alert_threshold_rule": "p >= frozen validation-selected threshold",
+  "csv_validator": "PASS",
+  "summary": {
+    "run_id": "agent_a",
+    "sha256_frozen": "6534332c48a270cd3ec693ea89a0b6394b1cd453a267a75b91fc7cfc617c5b96",
+    "n_train": 4004,
+    "n_test": 1255,
+    "test_events": 40,
+    "fixed_baseline": 0.0472027972027972,
+    "method": "paired overlapping moving-block bootstrap",
+    "block_length": 20,
+    "resamples": 2000,
+    "seed": 20595,
+    "risk_bins_complete": true,
+    "test_access_limitation": "Hash alone cannot prove analyst was denied test outcomes.",
+    "strong_H1_support": false
+  }
+}

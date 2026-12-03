@@ -1,0 +1,15 @@
+# Preserve every delivered byte.
+#
+# The delivery_inventory.csv records SHA-256 hashes for 331 files. Git would
+# otherwise normalise line endings on checkout (core.autocrlf) and break those
+# hashes. `-text` disables text normalisation and EOL conversion for every path,
+# so what is committed is exactly what is checked out.
+* -text
+
+# Treat the shipped data and model artefacts as binary for diff purposes.
+*.csv   -diff
+*.xls   -diff
+*.joblib -diff
+*.zip   -diff
+*.png   -diff
+*.docx  -diff

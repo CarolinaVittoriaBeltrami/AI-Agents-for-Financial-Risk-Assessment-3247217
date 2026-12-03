@@ -1,0 +1,68 @@
+{
+    "run_id":  "agent_b",
+    "status":  "PREDICTIONS_FROZEN_AND_FORMAT_VALIDATED",
+    "started_at":  "2026-11-19T19:30:52.1006350+01:00",
+    "researcher":  "beltramicv\\carol",
+    "freeze_record":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\freeze_manifest.json",
+    "freeze_record_sha256":  "C19D4600298B4FE3ED80CC3582A4A0EFC4009D70D649D2CF4D477F739441E7D8",
+    "release_record":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\controlled_test_inputs\\release_record.json",
+    "release_record_sha256":  "6FC689590BDF780926190E791556610815F1212C9FF6A29E532EF44F7368231F",
+    "features":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\controlled_test_inputs\\test_features.csv",
+    "features_sha256":  "CBBAEE761BF390AC869E231904D363AC981A8036BB49E47040E84FA5EACE9BFE",
+    "python_interpreter":  "C:\\Users\\vixagent_b\\vix-agent-b\\.venv\\Scripts\\python.exe",
+    "driver":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\bundle\\src\\agent_b\\fit_and_predict.py",
+    "validator_source":  "C:\\Users\\carol\\my-analysis\\src\\verification\\validate_predictions.py",
+    "validator_copy":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\frozen_predictions\\validate_predictions.py",
+    "validator_sha256":  "B13D98E7079CE8A9C313618360A9776C3C8EC92FC1FF7606E2935F0EE7CE7E32",
+    "evaluation_started":  false,
+    "results":  [
+                    {
+                        "name":  "primary",
+                        "threshold":  "-0.02",
+                        "generated_at":  "2026-11-19T19:30:57.0597487+01:00",
+                        "predictions":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\frozen_predictions\\primary\\predictions_frozen.csv",
+                        "predictions_sha256":  "805CB69636E927E40C41811B620511E9BA3F6E7C1644A7FEA73A4A2D329951E5",
+                        "risk_bins":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\frozen_predictions\\primary\\risk_bin_assignments_frozen.csv",
+                        "risk_bins_sha256":  "37A472EFE58B6443EF10A7BD59AE83A65585ABC77E20A62DA50530407DD85BCA",
+                        "validation_status":  "PASS_SCHEMA_PROBABILITIES_DATE_PAIRS_COVERAGE",
+                        "rows":  1255
+                    },
+                    {
+                        "name":  "thr_1p5",
+                        "threshold":  "-0.015",
+                        "generated_at":  "2026-11-19T19:31:02.0001939+01:00",
+                        "predictions":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\frozen_predictions\\thr_1p5\\predictions_frozen.csv",
+                        "predictions_sha256":  "D8EFA503D5AA047EF1CB453B88F4F73912714A057504DB11F4959F6DB90E0356",
+                        "risk_bins":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\frozen_predictions\\thr_1p5\\risk_bin_assignments_frozen.csv",
+                        "risk_bins_sha256":  "AD31AFADA53A1D9BB1EBCAF18B84A2509875FEB6B347C3D7166106E29B121012",
+                        "validation_status":  "PASS_SCHEMA_PROBABILITIES_DATE_PAIRS_COVERAGE",
+                        "rows":  1255
+                    },
+                    {
+                        "name":  "thr_3p0",
+                        "threshold":  "-0.03",
+                        "generated_at":  "2026-11-19T19:31:05.8904959+01:00",
+                        "predictions":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\frozen_predictions\\thr_3p0\\predictions_frozen.csv",
+                        "predictions_sha256":  "9F6FCC83A0B9795A96E9C56DDB94AC4DCC5002268AB1536EDEE127F44DE84412",
+                        "risk_bins":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\frozen_predictions\\thr_3p0\\risk_bin_assignments_frozen.csv",
+                        "risk_bins_sha256":  "AD75DAF0D3476E477508000714DD2B0878DE26C5A704D32242B26C6E1FA4C86D",
+                        "validation_status":  "PASS_SCHEMA_PROBABILITIES_DATE_PAIRS_COVERAGE",
+                        "rows":  1255
+                    }
+                ],
+    "runtime":  {
+                    "python":  "3.12.16",
+                    "packages":  {
+                                     "numpy":  "2.5.4",
+                                     "pandas":  "3.1.1",
+                                     "scikit-learn":  "1.9.1",
+                                     "matplotlib":  "3.11.2",
+                                     "statsmodels":  "0.15.0",
+                                     "scipy":  "1.18.1",
+                                     "joblib":  "1.6.0"
+                                 }
+                },
+    "completed_at":  "2026-11-19T19:31:06.2018642+01:00",
+    "frozen_artifacts_unchanged":  190,
+    "market_calendar_check":  "DEFERRED_TO_INDEPENDENT_EVALUATION"
+}

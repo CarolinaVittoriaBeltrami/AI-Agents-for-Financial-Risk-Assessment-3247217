@@ -1,0 +1,23 @@
+{
+  "recorded_at": "2026-11-17T18:44:44+01:00",
+  "zip_path": "C:\\Users\\carol\\my-analysis\\researcher_notes\\agent_a_evaluation_review_20261117_183329.zip",
+  "local_sha256_actual": "c23e5a81970795cd3c3fc64ff193a78dd01f742f350670bd3d7344be84cbad71",
+  "declared_at_packaging": "c23e5a81970795cd3c3fc64ff193a78dd01f742f350670bd3d7344be84cbad71",
+  "local_matches_declaration": true,
+  "uploaded_copy_observed_by_researcher": "b8cc531b92b04d7c0ac4c22bd3f8aa57c27c1986a64085f9d7856bb53e17d7e3",
+  "uploaded_differs_from_local": true,
+  "local_file_last_write_utc_offset": "2026-11-17T18:33:30+01:00",
+  "local_file_bytes": 956409,
+  "packaging_tool": "PowerShell Compress-Archive (Windows PowerShell 5.1) over a staged directory; staged file hashes recorded in the sibling inventory CSV",
+  "member_count": 57,
+  "member_content_matches_staged_inventory": 57,
+  "members_missing_from_zip": [],
+  "members_not_in_staged_inventory": [],
+  "members_with_content_mismatch": [],
+  "observed_facts": [
+    "The local ZIP's digest equals the digest declared at packaging time, and the local file's last-write time is unchanged since packaging; the local archive was not modified.",
+    "The uploaded copy's digest differs from the local digest, so the divergence arose between local creation and the uploaded copy.",
+    "ZIP is a container: transport-mode alteration, truncation, or re-packaging by an intermediary would change the outer digest; the member-level manifest above enables content comparison independently of container metadata."
+  ],
+  "cause": "not determinable from available packaging records; no cause is asserted"
+}

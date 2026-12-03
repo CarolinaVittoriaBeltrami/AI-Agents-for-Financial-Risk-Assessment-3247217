@@ -1,0 +1,7 @@
+drifted/missing payload files: ['a23b_log.txt', 'a23b_records_addendum_v3.py', 'a24_publish_v3.py', 'audit_addendum_v3.md', 'audit_records_addendum_v3.json', 'b05_log.txt', 'b05_saved_comparisons_table.csv', 'b05_saved_comparisons_table.py', 'b05_summary.json', 'b05b_dump.py', 'b05b_dump.txt', 'decisions.md', 'delivery_inventory.json', 'delivery_manifest.sha256', 'methodological_comparison_v3.md']
+correction commit created: 3fbe2f4c540f56ac10f6595021eb3e4de6109cb0
+remote tree == local delivery exactly; only S1-dir paths (and README) changed
+fresh zipball verified: 49/49 manifest rows hash-verified; 0 unexpected payload files
+RECEIPT: C:\Users\carol\vix-agent-c\results\audit\publication_20261128_103139_642335\receipt_s1_v3_reporting.json
+COMMIT: 3fbe2f4c540f56ac10f6595021eb3e4de6109cb0
+REPO: https://github.com/CarolinaVittoriaBeltrami/vix-agent-c-audit

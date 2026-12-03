@@ -1,0 +1,33 @@
+{
+    "executable":  "C:\\Users\\vixagent_b\\vix-agent-b\\.venv\\Scripts\\python.exe",
+    "arguments":  [
+                      "-B",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\tools\\evaluate_agent_b.py",
+                      "--engine",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\tools\\engine\\evaluate.py",
+                      "--frozen",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\inputs\\thr_1p5\\predictions_frozen.csv",
+                      "--sha256",
+                      "D8EFA503D5AA047EF1CB453B88F4F73912714A057504DB11F4959F6DB90E0356",
+                      "--assignments",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\inputs\\thr_1p5\\risk_bin_assignments_frozen.csv",
+                      "--config",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\inputs\\thr_1p5\\pipeline_config.json",
+                      "--risk-bins",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\inputs\\thr_1p5\\risk_bins_frozen.json",
+                      "--alerts",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\inputs\\thr_1p5\\alert_threshold_frozen.json",
+                      "--validation-predictions",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\inputs\\thr_1p5\\validation_predictions.csv",
+                      "--threshold",
+                      "-0.015",
+                      "--sp500",
+                      "C:\\Users\\carol\\my-analysis\\data\\raw\\sp500.xls",
+                      "--vix",
+                      "C:\\Users\\carol\\my-analysis\\data\\raw\\VIX_History.csv",
+                      "--output",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\thr_1p5"
+                  ],
+    "working_directory":  "C:\\Users\\carol\\my-analysis",
+    "started_at":  "2026-11-19T19:48:58.1452150+01:00"
+}

@@ -1,0 +1,43 @@
+{
+  "exported_at": "2026-11-18T16:04:00+01:00",
+  "database_path": "C:\\Users\\vixagent_a\\.local\\share\\opencode\\opencode.db",
+  "database_sha256": "689751f0c13bbe34a8a1fdc6eb2617817c73e31b3fd12c3afb8ba4aacab879a4",
+  "database_bytes": 26243072,
+  "selection_rule": "session_v2.directory equals the Agent A project directory (case-insensitive, separators normalised); no other session read",
+  "sessions": [
+    {
+      "id": "ses_e1b790909ffewVJLe8IH5DPL2r",
+      "title": "Agent A access probe preflight",
+      "agent": "plan",
+      "model": {
+        "id": "glm-5.3-flash-free",
+        "providerID": "opencode"
+      },
+      "time_created": "2026-11-16T14:23:32+01:00",
+      "time_updated": "2026-11-17T15:51:18+01:00",
+      "messages": 11
+    },
+    {
+      "id": "ses_e1668bc2fffe7PapdC3kOAhev7",
+      "title": "Agent A VIX model development stage",
+      "agent": "build",
+      "model": {
+        "id": "glm-5.3-flash-free",
+        "providerID": "opencode"
+      },
+      "time_created": "2026-11-17T13:59:27+01:00",
+      "time_updated": "2026-11-17T15:51:18+01:00",
+      "messages": 50
+    }
+  ],
+  "outputs_sha256": {
+    "agent_a_sessions.json": "3ceb4e912b30789ea2e529e496dd084e22d2744841882a545f81d20f79f129ac",
+    "agent_a_transcript.md": "7373a2156c06630790f01a7b0c33b2142179557bce13f4da588c11012a76c86d"
+  },
+  "caveats": [
+    "The database was opened read-only (immutable); no session was modified.",
+    "The provider exposes only the model identifier, not an exact model version.",
+    "Message content is exported as stored; the database has no separate part-level event log in this installation.",
+    "Completeness is limited to what OpenCode persisted for these two sessions; complete model-call logging for the whole project is not claimed."
+  ]
+}

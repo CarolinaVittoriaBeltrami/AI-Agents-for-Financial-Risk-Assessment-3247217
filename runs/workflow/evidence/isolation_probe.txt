@@ -1,0 +1,1 @@
+VIX_ISOLATION_PROBE_01 — harmless test file.

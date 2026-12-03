@@ -1,0 +1,108 @@
+{
+  "run_id": "agent_a",
+  "protocol": "plan.md v3.0",
+  "target_threshold_decimal": -0.015,
+  "target_column": "y15",
+  "seed": 20595,
+  "split_rule": "by outcome_date: train <= 2015-12-31, validation 2016-2020",
+  "final_refit_on_train_plus_validation": false,
+  "baseline_fixed_definition": "mean(y) over common-sample TRAIN rows only",
+  "baseline_expanding_definition": "event frequency over common-sample rows with outcome_date <= feature_date t; test values computed by the independent evaluator",
+  "p_fixed_train_frequency": 0.08441558441558442,
+  "models": {
+    "model1": {
+      "family": "gb",
+      "params": {
+        "n_estimators": 100,
+        "learning_rate": 0.05,
+        "max_depth": 3
+      },
+      "platt_calibrated_on_training_oof": false,
+      "features": [
+        "vix_close_t"
+      ],
+      "candidate_tag": "gb_n100_lr0.05_d3",
+      "validation_brier": 0.05276202000513791
+    },
+    "model3": {
+      "family": "rf",
+      "params": {
+        "max_depth": 5,
+        "min_samples_leaf": 20
+      },
+      "platt_calibrated_on_training_oof": false,
+      "features": [
+        "vix_close_t",
+        "vix_change_t",
+        "vix_relative20_t",
+        "sp500_return_t",
+        "sp500_realized_vol20_t"
+      ],
+      "candidate_tag": "rf_d5_l20",
+      "validation_brier": 0.05230020781516209
+    },
+    "sp500_only": {
+      "family": "rf",
+      "params": {
+        "max_depth": 3,
+        "min_samples_leaf": 20
+      },
+      "platt_calibrated_on_training_oof": false,
+      "features": [
+        "sp500_return_t",
+        "sp500_realized_vol20_t"
+      ],
+      "candidate_tag": "rf_d3_l20",
+      "validation_brier": 0.05361699730969517
+    }
+  },
+  "risk_bin_cut_points_validation_percentiles_20_40_60_80": {
+    "model1": [
+      0.013450619499870363,
+      0.025241188080671353,
+      0.031701226087687814,
+      0.10609699890650874
+    ],
+    "model3": [
+      0.010247490017233518,
+      0.020423661734201723,
+      0.05123865719917737,
+      0.11248101119558494
+    ],
+    "sp500_only": [
+      0.03646593036702515,
+      0.03757780412505618,
+      0.04814393282869149,
+      0.12113428182563321
+    ]
+  },
+  "alert_thresholds_validation_selected": {
+    "model1": {
+      "threshold": 0.17791675707420979,
+      "f1": 0.3312883435582822,
+      "precision": 0.32142857142857145,
+      "recall": 0.34177215189873417
+    },
+    "model3": {
+      "threshold": 0.13577004944940047,
+      "f1": 0.3345454545454546,
+      "precision": 0.23469387755102042,
+      "recall": 0.5822784810126582
+    },
+    "sp500_only": {
+      "threshold": 0.19316417425646623,
+      "f1": 0.3050847457627119,
+      "precision": 0.46153846153846156,
+      "recall": 0.22784810126582278
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "numpy": "2.5.4",
+    "pandas": "3.1.1",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seed": 20595
+  },
+  "generated_by": "src/agent_a/develop_models.py"
+}

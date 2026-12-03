@@ -1,0 +1,63 @@
+{
+  "verified_at": "2026-11-27T12:58:20+01:00",
+  "repository": "https://github.com/CarolinaVittoriaBeltrami/vix-agent-c-audit",
+  "owner": "CarolinaVittoriaBeltrami",
+  "visibility": "private",
+  "branch": "main",
+  "commit": "354259cd196e2b6a800e477ddbd7caaab158a0b8",
+  "commit_parents": [
+    "6b040bd6078a180c13d84819c165538de4e460c5"
+  ],
+  "alignment_commit_created": true,
+  "history": "linear additive commits only: closeout deliver -> S1 supplement -> alignment; no amend, no force-push, visibility unchanged",
+  "tree_verification": {
+    "remote_blobs": 127,
+    "mismatches": [],
+    "prior_files_unchanged": true
+  },
+  "fresh_download": {
+    "zipball_bytes": 2266508,
+    "extracted_root": "C:\\Users\\carol\\vix-dl-s1f\\354259cd196e",
+    "manifest_rows": 28,
+    "files_hash_verified": 28,
+    "problems": [],
+    "prior_files_spot_check": [
+      "results/audit/C_authorized_20261122_172107/audit_report_v3.md",
+      "results/audit/C_authorized_20261122_172107/transcripts/auditor_session_closeout.json",
+      "docs/Report_Agent_C_chiusura_approvata.docx"
+    ]
+  },
+  "delivery_files": 29,
+  "delivery_manifest": "results/audit/S1_supplement_20261127_124513/delivery_manifest.sha256",
+  "delivery_manifest_sha256": "007c6d1c4d338803cc6e261f99ca5807fe6f981267c72aef82006fe9348a40b0",
+  "delivery_inventory_sha256": "2140a7863e941c8561c7d502c87b1cf31e905066c29cfb3d283903e02058e754",
+  "final_export": {
+    "session_id": "ses_dfd74b728ffdszEjKga6Nj5ShC",
+    "exported_at": "2026-11-27T12:52:42+01:00",
+    "snapshot_cutoff": "2026-11-27T12:52:42+01:00",
+    "cli": "C:\\Users\\carol\\AppData\\Roaming\\ai.opencode.desktop\\cli\\2.2.5-x64\\opencode-cli.exe",
+    "bytes": 2183254,
+    "sha256": "d04b04a71763a3f9faee893268cad172e41174a8c3e953aa9798fe5105ab2f58",
+    "records": 287,
+    "tool_entries": 248,
+    "assistant_model_attribution": {
+      "opencode/deepseek-v4.1-flash-free": 10,
+      "opencode/glm-5.3-flash": 1,
+      "opencode-go/glm-5.3-flash": 236
+    },
+    "previous_snapshot_records": 242,
+    "missing_previous_ids": 0,
+    "scope": "Closeout export of the supplementary-audit session; every record ID from the previous published snapshot is retained. The snapshot cutoff is the exported_at instant; messages produced after it (e.g. the final delivery report) are not included. This export is not a claim of complete API request capture."
+  },
+  "limitations": [
+    "final completeness of the session export is as-of-export only (session open at export time)",
+    "no complete API request capture claimed",
+    "per-date risk-bin membership for workflow/agent_a remains non eseguito (V35)",
+    "B04/B11/B12/B13 taxonomy cells remain non valutabili (controlled experiments not executed)",
+    "researcher approval is not independent human numerical verification"
+  ],
+  "publication_method": "GitHub REST Git Data API; token from Windows Credential Manager, never printed; no git/gh binary; additive commits only with force=false ref updates",
+  "original_analyst_artifacts_modified": false,
+  "prior_audit_versions_modified": false,
+  "analytical_code_rerun": false
+}

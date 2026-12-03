@@ -1,0 +1,157 @@
+{
+  "record_type": "PREDICTION_FREEZE_RECORD (researcher-controlled test scoring; not an analytical run)",
+  "record_written": "2026-11-17T17:18:12+01:00",
+  "run_id": "agent_a",
+  "protocol_version": "plan.md v3.0",
+  "executed_by": "beltramicv\\carol on BELTRAMICV (researcher support session; not the analyst account)",
+  "freeze_directory": "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_freeze_20261117_170113",
+  "bundle_path": "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_freeze_20261117_170113\\bundle",
+  "scoring_evidence_directory": "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_freeze_20261117_170113\\scoring_20261117_171637",
+
+  "feature_provenance": {
+    "preparation_needed": false,
+    "note": "The already-prepared researcher package was found and used; prepare_data_access.py was NOT re-run.",
+    "source_path": "C:\\Users\\carol\\vix_private_prepared\\RESEARCHER_ONLY_DO_NOT_SHARE\\test_features.csv",
+    "source_sha256": "cbbaee761bf390ac869e231904d363ac981a8036bb49e47040e84fa5eace9bfe",
+    "source_bytes": 153442,
+    "source_last_write": "2026-11-10T18:55:10",
+    "preparation_manifest_path": "C:\\Users\\carol\\vix_private_prepared\\RESEARCHER_ONLY_DO_NOT_SHARE\\data_access_manifest.json",
+    "preparation_manifest_created_utc": "2026-11-10T17:55:10.547177+00:00",
+    "preparation_manifest_recorded_feature_sha256": "cbbaee761bf390ac869e231904d363ac981a8036bb49e47040e84fa5eace9bfe",
+    "feature_hash_matches_preparation_manifest": true,
+    "controlled_copy_path": "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_freeze_20261117_170113\\scoring_20261117_171637\\test_features.csv",
+    "controlled_copy_sha256": "cbbaee761bf390ac869e231904d363ac981a8036bb49e47040e84fa5eace9bfe",
+    "controlled_copy_bytes": 153442,
+    "source_copy_hash_identical": true,
+    "release_timestamp_local": "2026-11-17T17:16:37+01:00",
+    "source_lock_observation": "Source file was held open by another process (Get-FileHash failed with 'in use by another process'); hashes and the copy were taken via .NET shared-read (FileShare.ReadWrite). Hash stable across two independent reads and equal to the preparation-manifest value recorded 2026-11-10.",
+    "analyst_input_verification": {
+      "train_validation.csv": "package, workspace (C:\\Users\\vixagent_a\\vix-agent-a\\analyst_inputs) and preparation manifest agree (8cfbba0b43…3e1bb5)",
+      "sp500_history_to_2020.csv": "package, workspace and preparation manifest agree (09c01404…e3f2ad7)",
+      "vix_history_to_2020.csv": "package, workspace and preparation manifest agree (a784430a…17401715)",
+      "INPUTS_README.md": "package, workspace and preparation manifest agree (7a4b059a…4a8ca01)"
+    },
+    "schema_validation": {
+      "script": "scoring_20261117_171637\\validate_features_schema.py",
+      "result": "PASSED (structural aggregates only; no feature values printed)",
+      "rows": 1255,
+      "columns_exact_match": true,
+      "outcome_like_columns_present": false,
+      "date_parse_failures": 0,
+      "feature_date_range": "2020-12-31 .. 2025-12-30 (boundary feature date 2020-12-31 valid per frozen rule)",
+      "outcome_date_range": "2021-01-04 .. 2025-12-31 (within frozen test window)",
+      "dates_unique_and_chronological": true,
+      "pairs_unique": true,
+      "non_finite_numeric_cells": 0,
+      "rows_match_preparation_manifest_test_partition": "1255 == 1255"
+    }
+  },
+
+  "pre_scoring_verification": {
+    "hash_manifest_sha256": "8985973f63d4cd7db8d310abefc832940c8d9a9b3e2a1781fef5f11095f67cdb",
+    "hash_manifest_digest_match": true,
+    "bundle_files_verified": "53/53, 0 mismatches (re-verified immediately before scoring at ~2026-11-17T17:16+01:00)",
+    "three_intended_outputs_absent_before_scoring": true
+  },
+
+  "interpreter": {
+    "path": "C:\\Users\\vixagent_a\\vix-agent-a\\.venv\\Scripts\\python.exe",
+    "flags": "-B (no bytecode files written)",
+    "environment_unchanged": "nothing installed, removed or upgraded; environment_versions.txt frozen in the bundle"
+  },
+
+  "scoring_runs": [
+    {
+      "target": "primary",
+      "target_threshold": "-2.0%",
+      "command": "& \"C:\\Users\\vixagent_a\\vix-agent-a\\.venv\\Scripts\\python.exe\" -B \"C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_freeze_20261117_170113\\bundle\\src\\agent_a\\fit_and_predict.py\" test --features \"...\\scoring_20261117_171637\\test_features.csv\" --target primary",
+      "start": "2026-11-17T17:17:18+01:00",
+      "end": "2026-11-17T17:17:20+01:00",
+      "exit_code": 0,
+      "log": "scoring_20261117_171637\\run_primary.log",
+      "output_path": "bundle\\results\\agent_a\\predictions_frozen.csv",
+      "output_sha256": "6534332c48a270cd3ec693ea89a0b6394b1cd453a267a75b91fc7cfc617c5b96",
+      "output_bytes": 128858,
+      "output_rows": 1255,
+      "output_written": "2026-11-17T17:17:20+01:00",
+      "verification": "PASSED (schema exact; pairs match input exactly; dates unique/chronological; probabilities finite in [0,1]; no y_true/p_expanding/metrics)"
+    },
+    {
+      "target": "m15",
+      "target_threshold": "-1.5%",
+      "command": "& \"C:\\Users\\vixagent_a\\vix-agent-a\\.venv\\Scripts\\python.exe\" -B \"C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_freeze_20261117_170113\\bundle\\src\\agent_a\\fit_and_predict.py\" test --features \"...\\scoring_20261117_171637\\test_features.csv\" --target m15",
+      "start": "2026-11-17T17:17:26+01:00",
+      "end": "2026-11-17T17:17:29+01:00",
+      "exit_code": 0,
+      "log": "scoring_20261117_171637\\run_m15.log",
+      "output_path": "bundle\\results\\agent_a\\robustness\\threshold_-1_5pct\\predictions_frozen.csv",
+      "output_sha256": "549af247a059a28f95b7a506df4482ba581ceb14f5f72c84f6d4fc6a23bb612f",
+      "output_bytes": 128497,
+      "output_rows": 1255,
+      "output_written": "2026-11-17T17:17:28+01:00",
+      "verification": "PASSED (schema exact; pairs match input exactly; dates unique/chronological; probabilities finite in [0,1]; no y_true/p_expanding/metrics)"
+    },
+    {
+      "target": "m30",
+      "target_threshold": "-3.0%",
+      "command": "& \"C:\\Users\\vixagent_a\\vix-agent-a\\.venv\\Scripts\\python.exe\" -B \"C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_freeze_20261117_170113\\bundle\\src\\agent_a\\fit_and_predict.py\" test --features \"...\\scoring_20261117_171637\\test_features.csv\" --target m30",
+      "start": "2026-11-17T17:17:34+01:00",
+      "end": "2026-11-17T17:17:37+01:00",
+      "exit_code": 0,
+      "log": "scoring_20261117_171637\\run_m30.log",
+      "output_path": "bundle\\results\\agent_a\\robustness\\threshold_-3_0pct\\predictions_frozen.csv",
+      "output_sha256": "84153806e9f03f3c24eeec6baa97aa027dae6c1b10c98bdd036b632eadec9f9f",
+      "output_bytes": 134550,
+      "output_rows": 1255,
+      "output_written": "2026-11-17T17:17:37+01:00",
+      "verification": "PASSED (schema exact; pairs match input exactly; dates unique/chronological; probabilities finite in [0,1]; no y_true/p_expanding/metrics)"
+    }
+  ],
+
+  "output_verification": {
+    "script": "scoring_20261117_171637\\verify_frozen_outputs.py",
+    "log": "scoring_20261117_171637\\output_verification.log",
+    "all_outputs_verified": true,
+    "columns_per_file": ["feature_date", "outcome_date", "p_fixed", "p_sp500_only", "p_model1", "p_model3"],
+    "rows_per_file": 1255,
+    "rows_match_controlled_input": true,
+    "prediction_pairs_match_input_exactly": true,
+    "dates_unique_chronological": true,
+    "probabilities_finite_in_0_1": true,
+    "forbidden_columns_present": false
+  },
+
+  "post_scoring_bundle_verification": {
+    "original_53_files_unchanged": "53/53, 0 mismatches",
+    "new_bundle_files": [
+      "results\\agent_a\\predictions_frozen.csv",
+      "results\\agent_a\\robustness\\threshold_-1_5pct\\predictions_frozen.csv",
+      "results\\agent_a\\robustness\\threshold_-3_0pct\\predictions_frozen.csv"
+    ],
+    "only_permitted_additions": true,
+    "original_hash_manifest_regenerated": false,
+    "hash_manifest_unchanged_sha256": "8985973f63d4cd7db8d310abefc832940c8d9a9b3e2a1781fef5f11095f67cdb"
+  },
+
+  "confirmations": {
+    "no_fitting_refitting_recalibration_or_selection": true,
+    "no_code_or_config_changes_to_bundle_existing_files": true,
+    "no_package_installation_removal_or_upgrade": true,
+    "no_test_outcomes_opened_displayed_or_evaluated": true,
+    "no_test_performance_metrics_computed": true,
+    "no_protected_data_copied_into_live_analyst_workspace": true,
+    "features_kept_researcher_profile_only_no_acl_changes": true,
+    "evaluator_not_run_and_not_modified": true,
+    "no_commit_or_push": true,
+    "exclusive_prediction_file_creation": "bundle outputs did not exist before scoring; nothing was overwritten"
+  },
+
+  "limitations": {
+    "transcript": "Agent A analytical-session transcript unavailable; exact analytical start time/session metadata remain unverified (recorded in run_manifest.md; not reconstructed from file timestamps)",
+    "llm_revision": "exact LLM revision not exposed by the provider (GLM-5.3-Flash Free, provider OpenCode, id glm-5.3-flash-free)",
+    "hash_evidence_scope": "File-hash evidence demonstrates the frozen state before/after scoring but cannot by itself prove that no test outcome was ever accessed; assurance rests on the independent data-access arrangement (AGENTS.md §9.5)",
+    "calendar_check": "The frozen script verified chronology and window bounds; exact next-trading-session correspondence of outcome_date is the independent evaluator's responsibility using its authoritative calendar",
+    "source_lock": "The feature source was held open by another process during release; hashes were stable across reads and matched the preparation manifest, so content identity is established; the locking process was not identified",
+    "point_in_time_docs": "Bundle decisions.md/run_manifest.md remain point-in-time freeze copies; this scoring entry was appended only to the LIVE documents"
+  }
+}

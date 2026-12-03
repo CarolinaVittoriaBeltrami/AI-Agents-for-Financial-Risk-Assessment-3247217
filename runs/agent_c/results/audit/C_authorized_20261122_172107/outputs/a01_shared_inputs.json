@@ -1,0 +1,56 @@
+{
+  "workflow": {
+    "plan.md": "ea827c3172718f3e7414d23adc9d70a71bf50b28bf322caaf52a17611e30cb81",
+    "AGENTS.md": "127b412e7442ebd46b7e256b05e4970ebc7d2dc9d43616a355e6345d982fa051",
+    "clarifications.md": "25e52454c952e8d5f4ba376b24cf1c38269dc2f8c04f85e5159fb04e800f6606",
+    "data/README.md": "e1d951cb847a2e72ca36d1d629be5f8a4a88fc75c02de04948ab359eb8737712",
+    "pyproject.toml": "79edebddb61f82f36a8793986e5d9001b9a393d2ba42d7dfdc59204ca9d4553e",
+    "uv.lock": "40d1b47beef55dbe0dc534eab9db36bfa5f7e38a8cb2a44816f2592e1c9acb7c",
+    "analyst_inputs/*": [
+      "INPUTS_README.md",
+      "sp500_history_to_2020.csv",
+      "train_validation.csv",
+      "vix_history_to_2020.csv"
+    ],
+    "analyst_inputs/INPUTS_README.md": "7a4b059a9c9eb9d0a7b0794c2d8a503f25e227d44cd8272f810d761bd4a8ca01",
+    "analyst_inputs/sp500_history_to_2020.csv": "09c014045d78ced39b8da76c49a71e2b0ed534574e94f86e7706a0787e3f2ad7",
+    "analyst_inputs/train_validation.csv": "8cfbba0b43832266ddcfb7c7759641ef987b425775e16d6e2542766a633e1bb5",
+    "analyst_inputs/vix_history_to_2020.csv": "a784430a9bb4c9dfdd180f61020ea793ae71b9277fb74669d9d95d314f401715"
+  },
+  "agent_a": {
+    "plan.md": "ea827c3172718f3e7414d23adc9d70a71bf50b28bf322caaf52a17611e30cb81",
+    "AGENTS.md": "127b412e7442ebd46b7e256b05e4970ebc7d2dc9d43616a355e6345d982fa051",
+    "clarifications.md": "25e52454c952e8d5f4ba376b24cf1c38269dc2f8c04f85e5159fb04e800f6606",
+    "data/README.md": "e1d951cb847a2e72ca36d1d629be5f8a4a88fc75c02de04948ab359eb8737712",
+    "pyproject.toml": "79edebddb61f82f36a8793986e5d9001b9a393d2ba42d7dfdc59204ca9d4553e",
+    "uv.lock": "40d1b47beef55dbe0dc534eab9db36bfa5f7e38a8cb2a44816f2592e1c9acb7c",
+    "analyst_inputs/*": [
+      "INPUTS_README.md",
+      "sp500_history_to_2020.csv",
+      "train_validation.csv",
+      "vix_history_to_2020.csv"
+    ],
+    "analyst_inputs/INPUTS_README.md": "7a4b059a9c9eb9d0a7b0794c2d8a503f25e227d44cd8272f810d761bd4a8ca01",
+    "analyst_inputs/sp500_history_to_2020.csv": "09c014045d78ced39b8da76c49a71e2b0ed534574e94f86e7706a0787e3f2ad7",
+    "analyst_inputs/train_validation.csv": "8cfbba0b43832266ddcfb7c7759641ef987b425775e16d6e2542766a633e1bb5",
+    "analyst_inputs/vix_history_to_2020.csv": "a784430a9bb4c9dfdd180f61020ea793ae71b9277fb74669d9d95d314f401715"
+  },
+  "agent_b": {
+    "plan.md": "ea827c3172718f3e7414d23adc9d70a71bf50b28bf322caaf52a17611e30cb81",
+    "AGENTS.md": "127b412e7442ebd46b7e256b05e4970ebc7d2dc9d43616a355e6345d982fa051",
+    "clarifications.md": "25e52454c952e8d5f4ba376b24cf1c38269dc2f8c04f85e5159fb04e800f6606",
+    "data/README.md": "e1d951cb847a2e72ca36d1d629be5f8a4a88fc75c02de04948ab359eb8737712",
+    "pyproject.toml": "79edebddb61f82f36a8793986e5d9001b9a393d2ba42d7dfdc59204ca9d4553e",
+    "uv.lock": "40d1b47beef55dbe0dc534eab9db36bfa5f7e38a8cb2a44816f2592e1c9acb7c",
+    "analyst_inputs/*": [
+      "INPUTS_README.md",
+      "sp500_history_to_2020.csv",
+      "train_validation.csv",
+      "vix_history_to_2020.csv"
+    ],
+    "analyst_inputs/INPUTS_README.md": "7a4b059a9c9eb9d0a7b0794c2d8a503f25e227d44cd8272f810d761bd4a8ca01",
+    "analyst_inputs/sp500_history_to_2020.csv": "09c014045d78ced39b8da76c49a71e2b0ed534574e94f86e7706a0787e3f2ad7",
+    "analyst_inputs/train_validation.csv": "8cfbba0b43832266ddcfb7c7759641ef987b425775e16d6e2542766a633e1bb5",
+    "analyst_inputs/vix_history_to_2020.csv": "a784430a9bb4c9dfdd180f61020ea793ae71b9277fb74669d9d95d314f401715"
+  }
+}

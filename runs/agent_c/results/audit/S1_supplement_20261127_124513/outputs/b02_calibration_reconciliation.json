@@ -1,0 +1,245 @@
+{
+  "agent_b_validation_provenance": [
+    {
+      "file": "inputs/agent_b/src/agent_b/03_develop_models.py",
+      "label": "calibration selection and validation predictions from TRAIN-ONLY fits",
+      "lines": "396-423",
+      "code": [
+        "396:     for model_name, feats in models.items():",
+        "397:         sel = selected_core[model_name]",
+        "398:         p_oof, y_oof, _ = oof_predictions(train[feats], y_tr, sel[\"family\"], sel[\"params\"])",
+        "399:         # Base (uncalibrated) validation prediction from a train-only fit.",
+        "400:         pipe = build_pipeline(sel[\"family\"], sel[\"params\"])",
+        "401:         pipe.fit(train[feats], y_tr)",
+        "402:         p_va_base = pipe.predict_proba(val[feats])[:, 1]",
+        "403:         best = None",
+        "404:         for method in CALIBRATION_METHODS:",
+        "405:             cal_method, cal_obj = cu.fit_calibrator(method, p_oof, y_oof)",
+        "406:             p_va = cu.apply_calibrator(cal_method, cal_obj, p_va_base)",
+        "407:             bs = rc.brier(y_va, p_va)",
+        "408:             calib_rows.append(",
+        "409:                 {",
+        "410:                     \"threshold\": threshold,",
+        "411:                     \"model\": model_name,",
+        "412:                     \"calibration\": method,",
+        "413:                     \"validation_brier\": round(bs, 8),",
+        "414:                     \"validation_ap\": round(rc.safe_ap(y_va, p_va), 6),",
+        "415:                     \"oof_rows\": int(len(p_oof)),",
+        "416:                     \"oof_events\": int(np.sum(y_oof)),",
+        "417:                 }",
+        "418:             )",
+        "419:             if best is None or bs < best[1] - 1e-12:",
+        "420:                 best = (method, bs, p_va)",
+        "421:         selected_core[model_name][\"calibration\"] = best[0]",
+        "422:         val_preds[model_name] = best[2]",
+        "423:         print(f\"[calibration] {model_name}: {best[0]} (validation Brier={best[1]:.6f})\")"
+      ]
+    },
+    {
+      "file": "inputs/agent_b/src/agent_b/03_develop_models.py",
+      "label": "preds dict feeding validation_predictions.csv / validation_metrics.csv",
+      "lines": "427-433",
+      "code": [
+        "427:     preds = {",
+        "428:         \"p_fixed\": np.full(len(val), p_fixed),",
+        "429:         \"p_expanding\": p_exp_va,",
+        "430:         \"p_sp500_only\": val_preds[\"sp500_only\"],",
+        "431:         \"p_model1\": val_preds[\"model1\"],",
+        "432:         \"p_model3\": val_preds[\"model3\"],",
+        "433:     }"
+      ]
+    },
+    {
+      "file": "inputs/agent_b/src/agent_b/03_develop_models.py",
+      "label": "final frozen artifacts: train+validation refit; calibrator refit on OOF over train+validation; never evaluated on validation",
+      "lines": "532-562",
+      "code": [
+        "532:     # Final frozen artefacts: train+validation refit, recalibrated with",
+        "533:     # out-of-fold predictions generated over train+validation only. -----",
+        "534:     full = df.reset_index(drop=True)",
+        "535:     y_full = full[\"y\"].to_numpy()",
+        "536:     artifacts = {}",
+        "537:     for model_name, feats in models.items():",
+        "538:         sel = selected_core[model_name]",
+        "539:         pipe = build_pipeline(sel[\"family\"], sel[\"params\"])",
+        "540:         pipe.fit(full[feats], y_full)",
+        "541:         if sel[\"calibration\"] == \"none\":",
+        "542:             cal_method, cal = \"none\", None",
+        "543:         else:",
+        "544:             p_oof_full, y_oof_full, _ = oof_predictions(full[feats], y_full, sel[\"family\"], sel[\"params\"])",
+        "545:             cal_method, cal = cu.fit_calibrator(sel[\"calibration\"], p_oof_full, y_oof_full)",
+        "546:         artifacts[model_name] = {",
+        "547:             \"model_name\": model_name,",
+        "548:             \"threshold\": threshold,",
+        "549:             \"features\": feats,",
+        "550:             \"family\": sel[\"family\"],",
+        "551:             \"params\": sel[\"params\"],",
+        "552:             \"calibration\": cal_method,",
+        "553:             \"base_pipeline\": pipe,",
+        "554:             \"calibrator\": cal,",
+        "555:             \"fit_partitions\": [\"train\", \"validation\"],",
+        "556:             \"fit_rows\": int(len(full)),",
+        "557:             \"fit_events\": int(y_full.sum()),",
+        "558:             \"validation_brier\": float(rc.brier(y_va, preds[f\"p_{model_name}\"])),",
+        "559:             \"seed\": rc.SEED,",
+        "560:             \"frozen_at\": datetime.now().astimezone().isoformat(),",
+        "561:         }",
+        "562:         joblib.dump(artifacts[model_name], out_dir / \"models\" / f\"{model_name}.joblib\")"
+      ]
+    },
+    {
+      "file": "inputs/agent_b/src/agent_b/03_develop_models.py",
+      "label": "artifact fields incl. validation_brier = train-only-fit value",
+      "lines": "556-559",
+      "code": [
+        "556:             \"fit_rows\": int(len(full)),",
+        "557:             \"fit_events\": int(y_full.sum()),",
+        "558:             \"validation_brier\": float(rc.brier(y_va, preds[f\"p_{model_name}\"])),",
+        "559:             \"seed\": rc.SEED,"
+      ]
+    },
+    {
+      "file": "inputs/agent_b/src/agent_b/03_develop_models.py",
+      "label": "oof_predictions: expanding TimeSeriesSplit(5) on the passed (train) data",
+      "lines": "145-164",
+      "code": [
+        "145: def oof_predictions(X: pd.DataFrame, y: np.ndarray, family: str, params: dict, n_splits: int = 5):",
+        "146:     \"\"\"Expanding-window out-of-fold probabilities (earlier data only).",
+        "147: ",
+        "148:     Folds whose training slice contains a single class are skipped (their",
+        "149:     probabilities stay NaN) rather than being forced, so no fold can leak",
+        "150:     information or silently produce a degenerate fit.",
+        "151:     \"\"\"",
+        "152:     tscv = TimeSeriesSplit(n_splits=n_splits)",
+        "153:     p = np.full(len(y), np.nan)",
+        "154:     for tr_idx, te_idx in tscv.split(X):",
+        "155:         if len(np.unique(y[tr_idx])) < 2:",
+        "156:             continue",
+        "157:         try:",
+        "158:             pipe = build_pipeline(family, params)",
+        "159:             pipe.fit(X.iloc[tr_idx], y[tr_idx])",
+        "160:             p[te_idx] = pipe.predict_proba(X.iloc[te_idx])[:, 1]",
+        "161:         except Exception as exc:  # pragma: no cover - defensive",
+        "162:             print(f\"[warn] OOF fold skipped for {family}: {exc}\")",
+        "163:     mask = np.isfinite(p)",
+        "164:     return p[mask], y[mask], mask"
+      ]
+    }
+  ],
+  "agent_a_boundaries": [
+    {
+      "file": "inputs/agent_a/src/agent_a/model_lib.py",
+      "label": "make_pipeline: Platt via CalibratedClassifierCV(sigmoid, TimeSeriesSplit(5)) inside the pipeline; scaler only for logistic",
+      "lines": "105-120",
+      "code": [
+        "105: def make_pipeline(family: str, params: dict, features: list[str], calibrated: bool):",
+        "106:     \"\"\"Build an unfitted pipeline. LR is always scaled; trees keep raw features.",
+        "107:     calibrated=True wraps the estimator with training-only OOF Platt calibration",
+        "108:     (CalibratedClassifierCV, sigmoid, TimeSeriesSplit(5)) \u2014 never fitted on",
+        "109:     validation or test data.\"\"\"",
+        "110:     est = _base_estimator(family, params)",
+        "111:     if calibrated:",
+        "112:         est = CalibratedClassifierCV(",
+        "113:             estimator=est, method=\"sigmoid\",",
+        "114:             cv=TimeSeriesSplit(n_splits=5),",
+        "115:         )",
+        "116:     steps = []",
+        "117:     if family == \"logistic\":",
+        "118:         steps.append((\"scaler\", StandardScaler()))",
+        "119:     steps.append((\"model\", est))",
+        "120:     return Pipeline(steps)"
+      ]
+    },
+    {
+      "file": "inputs/agent_a/src/agent_a/develop_models.py",
+      "label": "candidate fits on X_tr (train-only) and validation predictions",
+      "lines": "84-92",
+      "code": [
+        "84:                                     cand[\"calibrated\"])",
+        "85:             t1 = time.time()",
+        "86:             pipe.fit(X_tr[key], y_tr)",
+        "87:             p = pipe.predict_proba(X_va[key])[:, 1]",
+        "88:             fit_s = time.time() - t1",
+        "89:             m = ml.prob_metrics(y_va, p)",
+        "90:             p_in = pipe.predict_proba(X_tr[key])[:, 1]",
+        "91:             rows.append({",
+        "92:                 \"feature_set\": key, \"family\": cand[\"family\"],"
+      ]
+    },
+    {
+      "file": "inputs/agent_a/src/agent_a/develop_models.py",
+      "label": "selected_config: final_refit_on_train_plus_validation = False",
+      "lines": "295-299",
+      "code": [
+        "295:         \"target_column\": ycol,",
+        "296:         \"seed\": ml.SEED,",
+        "297:         \"split_rule\": \"by outcome_date: train <= 2015-12-31, validation 2016-2020\",",
+        "298:         \"final_refit_on_train_plus_validation\": False,",
+        "299:         \"baseline_fixed_definition\": \"mean(y) over common-sample TRAIN rows only\","
+      ]
+    }
+  ],
+  "workflow_boundaries": [
+    {
+      "file": "inputs/workflow/src/workflow/fit_and_predict.py",
+      "label": "make_pipeline: scaler + LR",
+      "lines": "190-194",
+      "code": [
+        "190: def make_pipeline(C):",
+        "191:     return Pipeline([",
+        "192:         (\"scaler\", StandardScaler()),",
+        "193:         (\"lr\", LogisticRegression(C=C, **LR_STATIC)),",
+        "194:     ])"
+      ]
+    },
+    {
+      "file": "inputs/workflow/src/workflow/fit_and_predict.py",
+      "label": "dev stage: fit on Xtr/y_train; val_brier on validation",
+      "lines": "414-427",
+      "code": [
+        "414:             Xtr = np.column_stack([X_train_all[f] for f in feats])",
+        "415:             Xva = np.column_stack([X_valid_all[f] for f in feats])",
+        "416:             c_rows = []",
+        "417:             pipes = {}",
+        "418:             for C in C_GRID:",
+        "419:                 pipe = make_pipeline(C)",
+        "420:                 status, pipe_fit = fit_with_status(pipe, Xtr, y_train)",
+        "421:                 val_brier = \"\"",
+        "422:                 if status == \"OK\":",
+        "423:                     p = predict_probs(pipe_fit, Xva, \"%s%s C=%g\" % (cfg, suf, C))",
+        "424:                     val_brier = brier(p, y_valid)",
+        "425:                 c_rows.append({\"threshold\": lbl, \"config\": cfg, \"C\": C,",
+        "426:                                \"fit_status\": status,",
+        "427:                                \"val_brier\": val_brier, \"selected\": \"\"})"
+      ]
+    },
+    {
+      "file": "inputs/workflow/src/workflow/fit_and_predict.py",
+      "label": "model_config fields: preprocessing training-only; calibration none; final_fit training rows only",
+      "lines": "559-566",
+      "code": [
+        "559:         \"preprocessing\": \"StandardScaler fitted on training rows only, inside \"",
+        "560:                          \"each sklearn Pipeline; no imputation (abort on \"",
+        "561:                          \"missing/invalid values at scoring); no feature \"",
+        "562:                          \"selection; no resampling\",",
+        "563:         \"calibration\": \"none (no post-hoc map, no OOF procedure); native \"",
+        "564:                        \"logistic probabilities as produced (approved choice)\",",
+        "565:         \"final_fit\": \"training rows only; no train+validation refit \"",
+        "566:                      \"(approved choice)\","
+      ]
+    }
+  ],
+  "agent_b_oof_counts": [
+    [
+      "-0.02",
+      "3335",
+      "138"
+    ]
+  ],
+  "interpretation": {
+    "agent_b_report_claim": "every validation number reported here comes from the train-only fit (report.md section 3)",
+    "agent_c_prior_claim": "post-refit validation diagnostics are partially in-sample (v1 report C6; carried into v2/v3)",
+    "finding": "Agent B's claim is CORRECT: validation predictions/metrics/bootstrap/risk bins/alert thresholds/reliability are computed from train-only fits with calibrators fitted on train-only OOF (03_develop_models.py L396-517). The train+validation refit (L532-562) exists, is declared and frozen, and feeds only the frozen test pipeline; no code path evaluates it on validation. Agent C's prior caveat was an unverified inference from pipeline_config.json wording and is hereby corrected (C documentation error, not an Agent B error). Residual correct caveat: calibration-option selection consumes validation labels (selection optimism), as does hyperparameter selection, for all three runs.",
+    "reproduction_limitation": "sklearn-based reproduction not feasible: the only interpreter with sklearn (vix-workflow .venv) is blocked by application-control policy (os error 4551); package installation prohibited"
+  }
+}

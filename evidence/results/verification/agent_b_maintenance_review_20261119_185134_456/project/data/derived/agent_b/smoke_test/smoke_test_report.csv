@@ -1,0 +1,4 @@
+threshold,rows,columns,schema_matches_contract,contains_y_true,contains_p_expanding,has_nulls,duplicate_outcome_dates,min_probability,max_probability,contract_ok
+-0.02,1259,"feature_date,outcome_date,p_fixed,p_sp500_only,p_model1,p_model3",True,False,False,False,0,0.0008801216870215227,0.4485412781360716,True
+-0.015,1259,"feature_date,outcome_date,p_fixed,p_sp500_only,p_model1,p_model3",True,False,False,False,0,0.00044384418875937455,0.5860914195141624,True
+-0.03,1259,"feature_date,outcome_date,p_fixed,p_sp500_only,p_model1,p_model3",True,False,False,False,0,2.1119362736018742e-07,0.940824254579984,True

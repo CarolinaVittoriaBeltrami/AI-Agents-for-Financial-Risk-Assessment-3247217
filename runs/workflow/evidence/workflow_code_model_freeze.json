@@ -1,0 +1,126 @@
+{
+    "run_id":  "workflow",
+    "protocol":  "plan.md v3.0",
+    "frozen_at":  "2026-11-15T16:06:04.0013785+01:00",
+    "recorded_by":  "beltramicv\\carol",
+    "workspace":  "C:\\Users\\carol\\vix-workflow",
+    "scope":  "Code, models and development artifacts",
+    "test_features_released":  false,
+    "artifacts":  [
+                      {
+                          "path":  "src/workflow/build_common_sample.py",
+                          "size_bytes":  14322,
+                          "sha256":  "cf25e68b466ced2712a82961c93b3145cae6600b51a0f7fe668cb9575d9aefce"
+                      },
+                      {
+                          "path":  "src/workflow/fit_and_predict.py",
+                          "size_bytes":  35025,
+                          "sha256":  "881270a094c118ff3b7016f84341d3ae6fbab11cf160b26ee04de6d5820a5007"
+                      },
+                      {
+                          "path":  "pyproject.toml",
+                          "size_bytes":  300,
+                          "sha256":  "79edebddb61f82f36a8793986e5d9001b9a393d2ba42d7dfdc59204ca9d4553e"
+                      },
+                      {
+                          "path":  "uv.lock",
+                          "size_bytes":  166107,
+                          "sha256":  "40d1b47beef55dbe0dc534eab9db36bfa5f7e38a8cb2a44816f2592e1c9acb7c"
+                      },
+                      {
+                          "path":  "plan.md",
+                          "size_bytes":  19047,
+                          "sha256":  "ea827c3172718f3e7414d23adc9d70a71bf50b28bf322caaf52a17611e30cb81"
+                      },
+                      {
+                          "path":  "AGENTS.md",
+                          "size_bytes":  19839,
+                          "sha256":  "127b412e7442ebd46b7e256b05e4970ebc7d2dc9d43616a355e6345d982fa051"
+                      },
+                      {
+                          "path":  "data/derived/workflow/common_sample.csv",
+                          "size_bytes":  838898,
+                          "sha256":  "4819e01e817453e7103657ed8dca3b992ef02edb59ede4df0e9c59d539902c20"
+                      },
+                      {
+                          "path":  "results/workflow/model_config.json",
+                          "size_bytes":  4539,
+                          "sha256":  "cf7522f7afa06a882026d6966f0f0de299e13d466304ebf3e54690bc463a5a4a"
+                      },
+                      {
+                          "path":  "results/workflow/grid_search_results.csv",
+                          "size_bytes":  2324,
+                          "sha256":  "72c291985fdacea5cb6bc408db0f2bfb52c4018e44ad37cc41101c3972a3d9a9"
+                      },
+                      {
+                          "path":  "results/workflow/validation_diagnostics.csv",
+                          "size_bytes":  1169,
+                          "sha256":  "ab2d21e5459341fc4a3cb46fefb9778e01561bb8409f718591d3a4f1dcf7acfe"
+                      },
+                      {
+                          "path":  "results/workflow/risk_bins_frozen.csv",
+                          "size_bytes":  4026,
+                          "sha256":  "44acc02edfa591b3cb4c588339941293bd683cb28d3a3805279372c12a61e17a"
+                      },
+                      {
+                          "path":  "results/workflow/validation_predictions.csv",
+                          "size_bytes":  158182,
+                          "sha256":  "015618b38c19bf1129bef06bfaa1e5ad371dab6a17a7838ad7e38c58f5aa28cb"
+                      },
+                      {
+                          "path":  "results/workflow/pipeline_sp500_only.joblib",
+                          "size_bytes":  1393,
+                          "sha256":  "4eef6e3b4d448c85d9e35891072e42c6a9b47528db15241ba02ad3d1e2a2f44e"
+                      },
+                      {
+                          "path":  "results/workflow/pipeline_model1.joblib",
+                          "size_bytes":  1345,
+                          "sha256":  "374e50433cd75889155794baeba36e4c33901ac2e655bfcba940d512278a3e31"
+                      },
+                      {
+                          "path":  "results/workflow/pipeline_model3.joblib",
+                          "size_bytes":  1473,
+                          "sha256":  "051ab9cf4636615eba2165b6de6b26bc1e1f6f16a8f2685cd022eb2199985835"
+                      },
+                      {
+                          "path":  "results/workflow/validation_predictions_m15.csv",
+                          "size_bytes":  157488,
+                          "sha256":  "188b7d093b6ceb64dd8f402cf20e36c1b408d39f2a4345b4cc5ab0a934839693"
+                      },
+                      {
+                          "path":  "results/workflow/pipeline_sp500_only_m15.joblib",
+                          "size_bytes":  1393,
+                          "sha256":  "52546e699e16e3391ff7e42ed5b5f160d27f75b9b979760db63f657534a5e1e4"
+                      },
+                      {
+                          "path":  "results/workflow/pipeline_model1_m15.joblib",
+                          "size_bytes":  1345,
+                          "sha256":  "b83acb91d0e29db6f8437557a0a3c2d57309b8140450b99d2f1d24636b9f6dff"
+                      },
+                      {
+                          "path":  "results/workflow/pipeline_model3_m15.joblib",
+                          "size_bytes":  1473,
+                          "sha256":  "e3842d02873c99f6ade9c24ccd06e4166bf2a7c63ac00f584cf6a4dcd9f794f0"
+                      },
+                      {
+                          "path":  "results/workflow/validation_predictions_m30.csv",
+                          "size_bytes":  163127,
+                          "sha256":  "085c3e6c3b9c445ff0b06feb828393ce06c7416191c65ce0ba25d16f618b7c97"
+                      },
+                      {
+                          "path":  "results/workflow/pipeline_sp500_only_m30.joblib",
+                          "size_bytes":  1393,
+                          "sha256":  "c281b847631100c0175ba18a33d49cdbc9e126c9be028534eeab2eba5bcf43df"
+                      },
+                      {
+                          "path":  "results/workflow/pipeline_model1_m30.joblib",
+                          "size_bytes":  1345,
+                          "sha256":  "dc281df85c753e87a54617aee9298a5c1cc3f8f32cdda4b606c304a0953eebb2"
+                      },
+                      {
+                          "path":  "results/workflow/pipeline_model3_m30.joblib",
+                          "size_bytes":  1473,
+                          "sha256":  "d5a6624ce3240875e8d80477f1a028ab8cb39319d9e6e4766fadefddb6dc8ef7"
+                      }
+                  ]
+}

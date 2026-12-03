@@ -1,0 +1,2 @@
+﻿SKILL.md
+audit_protocol.md — verificare se esiste altrove; altrimenti da proporre e approvare

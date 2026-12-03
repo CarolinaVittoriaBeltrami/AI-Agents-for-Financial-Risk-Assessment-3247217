@@ -1,0 +1,65 @@
+run_id,check_id,file,status,n_affected,record_refs,details
+workflow,C2.01,sp500_history_to_2020,PASS,0,none,strict parsing with the documented format; missing date cells also counted under C2.05
+workflow,C2.02,sp500_history_to_2020,PASS,0,none,file-order chronology on parsed dates: ASCENDING
+workflow,C2.03,sp500_history_to_2020,PASS,0,none,duplicate parsed dates (distinct values)
+workflow,C2.04,sp500_history_to_2020,INFO,0,none,parsed chronological min=2000-01-03 max=2020-12-31 (from 5284 parseable dates)
+workflow,C2.05,sp500_history_to_2020,PASS,0,none,"missing (empty) cells, including empty y_true/partition cells; 0 row(s) affected"
+workflow,C2.06,sp500_history_to_2020,PASS,0,none,malformed rows (unexpected field count or blank record)
+workflow,C2.07,sp500_history_to_2020,PASS,0,none,"invalid numeric values (non-empty, unparsable as float); 0 row(s) affected"
+workflow,C2.08,sp500_history_to_2020,PASS,0,none,non-finite numbers (NaN/inf); 0 row(s) affected
+workflow,C2.09,sp500_history_to_2020,PASS,0,none,observations dated after 2020-12-31 (restricted-history cutoff; both train_validation date columns are checked)
+workflow,C2.01,vix_history_to_2020,PASS,0,none,strict parsing with the documented format; missing date cells also counted under C2.05
+workflow,C2.02,vix_history_to_2020,PASS,0,none,file-order chronology on parsed dates: ASCENDING
+workflow,C2.03,vix_history_to_2020,PASS,0,none,duplicate parsed dates (distinct values)
+workflow,C2.04,vix_history_to_2020,INFO,0,none,parsed chronological min=1990-01-02 max=2020-12-31 (from 7809 parseable dates)
+workflow,C2.05,vix_history_to_2020,PASS,0,none,"missing (empty) cells, including empty y_true/partition cells; 0 row(s) affected"
+workflow,C2.06,vix_history_to_2020,PASS,0,none,malformed rows (unexpected field count or blank record)
+workflow,C2.07,vix_history_to_2020,PASS,0,none,"invalid numeric values (non-empty, unparsable as float); 0 row(s) affected"
+workflow,C2.08,vix_history_to_2020,PASS,0,none,non-finite numbers (NaN/inf); 0 row(s) affected
+workflow,C2.09,vix_history_to_2020,PASS,0,none,observations dated after 2020-12-31 (restricted-history cutoff; both train_validation date columns are checked)
+workflow,C2.09,vix_history_to_2020,INFO,2524,none,pre-2000 VIX observations preserved (permitted historical inputs)
+workflow,C2.01,train_validation,PASS,0,none,strict YYYY-MM-DD parsing of feature_date and outcome_date; missing date cells also counted under C2.05
+workflow,C2.02,train_validation,PASS,0,none,feature_date file-order chronology on parsed dates: ASCENDING
+workflow,C2.04,train_validation,INFO,0,none,feature_date parsed chronological min=2000-02-01 max=2020-12-30 (from 5263 parseable dates)
+workflow,C2.03,train_validation,PASS,0,none,feature_date duplicate parsed dates (distinct values)
+workflow,C2.02,train_validation,PASS,0,none,outcome_date file-order chronology on parsed dates: ASCENDING
+workflow,C2.04,train_validation,INFO,0,none,outcome_date parsed chronological min=2000-02-02 max=2020-12-31 (from 5263 parseable dates)
+workflow,C2.03,train_validation,PASS,0,none,outcome_date duplicate parsed dates (distinct values)
+workflow,C2.05,train_validation,PASS,0,none,"missing (empty) cells, including empty y_true/partition cells; 0 row(s) affected"
+workflow,C2.06,train_validation,PASS,0,none,malformed rows (unexpected field count or blank record)
+workflow,C2.07,train_validation,PASS,0,none,"invalid numeric values (non-empty, unparsable as float); 0 row(s) affected"
+workflow,C2.08,train_validation,PASS,0,none,non-finite numbers (NaN/inf); 0 row(s) affected
+workflow,C2.09,train_validation,PASS,0,none,observations dated after 2020-12-31 (restricted-history cutoff; both train_validation date columns are checked)
+workflow,C2.10,train_validation,PASS,0,none,unique feature dates (5263 parseable)
+workflow,C2.11,train_validation,PASS,0,none,"unique outcome dates and unique (feature,outcome) pairs (5263 parseable)"
+workflow,C2.12,train_validation,PASS,0,none,feature_date < outcome_date must hold (exact date comparison)
+workflow,C2.14,train_validation,PASS,0,none,"partition labels found: {'train': 4004, 'validation': 1259}; train outcomes must lie in 2000-01-01..2015-12-31, validation in 2016-01-01..2020-12-31 (by outcome_date; rows with missing/unexpected labels are not range-checked)"
+workflow,C2.15,train_validation,PASS,0,none,y_true must be exactly '0' or '1' (empty cells are also counted under C2.05)
+workflow,C2.13,train_validation,PASS,0,none,"outcome_date must equal the immediate next observed S&P session after feature_date (exact date join; full observed calendar, invalid closes do not shorten it)"
+workflow,C2.16,common_sample_reconstruction,INFO,1,2020-12-31;5287,excluded candidate feature date - reason: no next S&P session exists (last observed session)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-04;5,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-05;6,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-06;7,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-07;8,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-10;9,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-11;10,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-12;11,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-13;12,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-14;13,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-18;14,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-19;15,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-20;16,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-21;17,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-24;18,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-25;19,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-26;20,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-27;21,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-28;22,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-31;23,excluded candidate feature date - reason: sp500_realized_vol20_t window incomplete: fewer than 20 returns ending at t (warm-up)
+workflow,C2.16,common_sample_reconstruction,INFO,1,2000-01-03;4,excluded candidate feature date - reason: sp500_return_t unavailable: no previous S&P session (warm-up)
+workflow,C2.21,common_sample_reconstruction,INFO,0,none,"calculated eligible extremes (parsed dates, chronological): feature 2000-02-01..2020-12-30, outcome 2000-02-02..2020-12-31"
+workflow,C2.16,common_sample_reconstruction,INFO,0,none,reconstruction completed: 5263 eligible outcome dates
+workflow,C2.17,common_sample_comparison,PASS,0,none,pairs present in the reconstruction but absent from train_validation
+workflow,C2.18,common_sample_comparison,PASS,0,none,pairs present in train_validation but absent from the reconstruction (extra pairs)
+workflow,C2.19,common_sample_comparison,PASS,0,none,"all matched feature values within tolerance numeric: math.isclose(rel_tol=1e-08, abs_tol=1e-10); dates/partition/y_true/pairs: exact; compared values per feature: vix_close_t=5263; vix_change_t=5263; vix_relative20_t=5263; sp500_return_t=5263; sp500_realized_vol20_t=5263; max |diff| per feature: vix_close_t=0; vix_change_t=0; vix_relative20_t=0; sp500_return_t=0; sp500_realized_vol20_t=0"
+workflow,C2.20,common_sample_comparison,PASS,0,none,exact y_true comparison of matched pairs (inclusive -2% target; compared=5263)

@@ -1,0 +1,67 @@
+{
+  "threshold": -0.03,
+  "selected_on": "validation",
+  "models": {
+    "p_sp500_only": {
+      "threshold": 0.09655766309776923,
+      "selection_rule": "max validation F1, tie-break higher recall, then higher threshold",
+      "evaluation": "grouped on unique predicted probabilities; flagged set is p >= threshold",
+      "n_observations": 1259,
+      "n_events": 22,
+      "n_candidate_thresholds": 386,
+      "validation_precision": 0.243243,
+      "validation_recall": 0.409091,
+      "validation_f1": 0.305085,
+      "validation_flagged": 37,
+      "validation_true_positives": 9,
+      "validation_false_positives": 28,
+      "validation_false_negatives": 13,
+      "f1_exact_fraction": "18/59",
+      "stored_threshold_still_selected": true
+    },
+    "p_model1": {
+      "threshold": 0.2450325437408145,
+      "selection_rule": "max validation F1, tie-break higher recall, then higher threshold",
+      "evaluation": "grouped on unique predicted probabilities; flagged set is p >= threshold",
+      "n_observations": 1259,
+      "n_events": 22,
+      "n_candidate_thresholds": 141,
+      "validation_precision": 0.428571,
+      "validation_recall": 0.272727,
+      "validation_f1": 0.333333,
+      "validation_flagged": 14,
+      "validation_true_positives": 6,
+      "validation_false_positives": 8,
+      "validation_false_negatives": 16,
+      "f1_exact_fraction": "12/36",
+      "stored_threshold_still_selected": true
+    },
+    "p_model3": {
+      "threshold": 0.16286779697767348,
+      "selection_rule": "max validation F1, tie-break higher recall, then higher threshold",
+      "evaluation": "grouped on unique predicted probabilities; flagged set is p >= threshold",
+      "n_observations": 1259,
+      "n_events": 22,
+      "n_candidate_thresholds": 1199,
+      "validation_precision": 0.391304,
+      "validation_recall": 0.409091,
+      "validation_f1": 0.4,
+      "validation_flagged": 23,
+      "validation_true_positives": 9,
+      "validation_false_positives": 14,
+      "validation_false_negatives": 13,
+      "f1_exact_fraction": "18/45",
+      "stored_threshold_still_selected": true
+    }
+  },
+  "frozen_at": "2026-11-19T13:33:11.138387+01:00",
+  "recomputed_at": "2026-11-19T18:33:43.648978+01:00",
+  "recomputation": {
+    "reason": "researcher-requested pre-freeze maintenance: tie-safe threshold evaluation",
+    "scope": "alert-threshold diagnostics only; predictions, models and metrics unchanged",
+    "predictions_sha256_before": "b0d2dd82416f5632360e27746aef5931ef65afaddfad60cf9b268ed6abfd4d8f",
+    "predictions_sha256_after": "b0d2dd82416f5632360e27746aef5931ef65afaddfad60cf9b268ed6abfd4d8f",
+    "method": "candidate thresholds are unique predicted probabilities; classification is p >= threshold evaluated per tie group"
+  },
+  "note": "Diagnostic only; not used to change the pre-specified decision rule."
+}

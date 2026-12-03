@@ -1,0 +1,73 @@
+{
+  "run_id": "workflow",
+  "verification_recorded_at": "2026-11-15T17:24:35+01:00",
+  "archive_sha256": "8d13df4b1e7a793b7128372e4cb956759a40eb4aece33213a146e672bd4fec1c",
+  "status": "PASS",
+  "checks": [
+    "All generated-file hashes match the archived completion record",
+    "Original market files match the execution-record source hashes",
+    "Freeze timestamps precede test evaluation",
+    "All test dates/targets independently reconstructed from original closes",
+    "Fixed and outcome_date<=feature_date expanding baselines independently verified",
+    "Brier/AP/ROC-AUC/prevalence/mean probabilities independently recomputed",
+    "All 21 paired block-bootstrap intervals and decision flags independently recomputed",
+    "Frozen risk edges and per-model bin aggregates reconcile",
+    "All 15 calibration PNG files decode"
+  ],
+  "archive_generated_files_verified": 37,
+  "n_train_independently_reconstructed": 4004,
+  "case_checks": [
+    {
+      "threshold": -0.02,
+      "role": "primary",
+      "n_test": 1255,
+      "events": 40,
+      "raw_label_and_calendar_check": "PASS",
+      "both_baseline_checks": "PASS",
+      "metric_checks": "PASS",
+      "bootstrap_checks": "PASS",
+      "risk_bin_aggregate_and_edge_checks": "PASS",
+      "five_png_decode_checks": "PASS"
+    },
+    {
+      "threshold": -0.015,
+      "role": "robustness",
+      "n_test": 1255,
+      "events": 82,
+      "raw_label_and_calendar_check": "PASS",
+      "both_baseline_checks": "PASS",
+      "metric_checks": "PASS",
+      "bootstrap_checks": "PASS",
+      "risk_bin_aggregate_and_edge_checks": "PASS",
+      "five_png_decode_checks": "PASS"
+    },
+    {
+      "threshold": -0.03,
+      "role": "robustness",
+      "n_test": 1255,
+      "events": 11,
+      "raw_label_and_calendar_check": "PASS",
+      "both_baseline_checks": "PASS",
+      "metric_checks": "PASS",
+      "bootstrap_checks": "PASS",
+      "risk_bin_aggregate_and_edge_checks": "PASS",
+      "five_png_decode_checks": "PASS"
+    }
+  ],
+  "maximum_metric_absolute_difference": 1.1102230246251565e-16,
+  "maximum_ci_endpoint_absolute_difference": 2.168404344971009e-18,
+  "arithmetic_tolerance": 1e-12,
+  "precision_note": "Evaluated CSV probabilities use 16 significant digits; arithmetic checks allow serialization rounding. Exact per-row bin membership was not reconstructed from rounded probabilities; frozen edges and bin aggregates were checked.",
+  "primary_H1_decision": "partial evidence",
+  "primary_ordered_comparisons_passed": [
+    true,
+    true,
+    false
+  ],
+  "not_certified": [
+    "Original failed PowerShell execution exit status or retrospective original freeze time",
+    "Complete filesystem isolation beyond the documented harmless probe tests",
+    "Completeness of session transcripts and original session start time"
+  ],
+  "generating_script": "researcher_tools/verify_evaluation_archive.py"
+}

@@ -1,0 +1,6 @@
+feature,n_compared,max_abs_diff,mean_abs_diff,n_diff_gt_1e-9,matches_within_1e-9
+vix_close_t,5264,0.0,0.0,0,True
+vix_change_t,5264,0.0,0.0,0,True
+vix_relative20_t,5264,4.440892098500626e-16,5.2368612654716255e-17,0,True
+sp500_return_t,5264,0.0,0.0,0,True
+sp500_realized_vol20_t,5264,1.2750217548429532e-16,2.763413838141587e-17,0,True

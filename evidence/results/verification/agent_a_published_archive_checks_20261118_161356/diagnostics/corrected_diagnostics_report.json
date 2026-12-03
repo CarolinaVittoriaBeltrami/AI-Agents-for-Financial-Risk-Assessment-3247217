@@ -1,0 +1,141 @@
+{
+  "cases": {
+    "primary": {
+      "n_test": 1255,
+      "test_events": 40,
+      "checks": {
+        "models": {
+          "p_model1:bin1": true,
+          "p_model1:bin2": true,
+          "p_model1:bin3": true,
+          "p_model1:bin4": true,
+          "p_model1:bin5": true,
+          "p_model3:bin1": true,
+          "p_model3:bin2": true,
+          "p_model3:bin3": true,
+          "p_model3:bin4": true,
+          "p_model3:bin5": true,
+          "p_sp500_only:bin1": true,
+          "p_sp500_only:bin2": true,
+          "p_sp500_only:bin3": true,
+          "p_sp500_only:bin4": true,
+          "p_sp500_only:bin5": true
+        },
+        "summary": {
+          "p_model1": true,
+          "p_model3": true,
+          "p_sp500_only": true
+        },
+        "baselines": {
+          "p_fixed:bin1": true,
+          "p_fixed:bin2": true,
+          "p_fixed:bin3": true,
+          "p_fixed:bin4": true,
+          "p_fixed:bin5": true,
+          "p_expanding:bin1": true,
+          "p_expanding:bin2": true,
+          "p_expanding:bin3": true,
+          "p_expanding:bin4": true,
+          "p_expanding:bin5": true
+        },
+        "differences": {
+          "p_model1": true,
+          "p_model3": true,
+          "p_sp500_only": true
+        }
+      }
+    },
+    "m15": {
+      "n_test": 1255,
+      "test_events": 82,
+      "checks": {
+        "models": {
+          "p_model1:bin1": true,
+          "p_model1:bin2": true,
+          "p_model1:bin3": true,
+          "p_model1:bin4": true,
+          "p_model1:bin5": true,
+          "p_model3:bin1": true,
+          "p_model3:bin2": true,
+          "p_model3:bin3": true,
+          "p_model3:bin4": true,
+          "p_model3:bin5": true,
+          "p_sp500_only:bin1": true,
+          "p_sp500_only:bin2": true,
+          "p_sp500_only:bin3": true,
+          "p_sp500_only:bin4": true,
+          "p_sp500_only:bin5": true
+        },
+        "summary": {
+          "p_model1": true,
+          "p_model3": true,
+          "p_sp500_only": true
+        },
+        "baselines": {
+          "p_fixed:bin1": true,
+          "p_fixed:bin2": true,
+          "p_fixed:bin3": true,
+          "p_fixed:bin4": true,
+          "p_fixed:bin5": true,
+          "p_expanding:bin1": true,
+          "p_expanding:bin2": true,
+          "p_expanding:bin3": true,
+          "p_expanding:bin4": true,
+          "p_expanding:bin5": true
+        },
+        "differences": {
+          "p_model1": true,
+          "p_model3": true,
+          "p_sp500_only": true
+        }
+      }
+    },
+    "m30": {
+      "n_test": 1255,
+      "test_events": 11,
+      "checks": {
+        "models": {
+          "p_model1:bin1": true,
+          "p_model1:bin2": true,
+          "p_model1:bin3": true,
+          "p_model1:bin4": true,
+          "p_model1:bin5": true,
+          "p_model3:bin1": true,
+          "p_model3:bin2": true,
+          "p_model3:bin3": true,
+          "p_model3:bin4": true,
+          "p_model3:bin5": true,
+          "p_sp500_only:bin1": true,
+          "p_sp500_only:bin2": true,
+          "p_sp500_only:bin3": true,
+          "p_sp500_only:bin4": true,
+          "p_sp500_only:bin5": true
+        },
+        "summary": {
+          "p_model1": true,
+          "p_model3": true,
+          "p_sp500_only": true
+        },
+        "baselines": {
+          "p_fixed:bin1": true,
+          "p_fixed:bin2": true,
+          "p_fixed:bin3": true,
+          "p_fixed:bin4": true,
+          "p_fixed:bin5": true,
+          "p_expanding:bin1": true,
+          "p_expanding:bin2": true,
+          "p_expanding:bin3": true,
+          "p_expanding:bin4": true,
+          "p_expanding:bin5": true
+        },
+        "differences": {
+          "p_model1": true,
+          "p_model3": true,
+          "p_sp500_only": true
+        }
+      }
+    }
+  },
+  "checks_passed": 93,
+  "checks_failed": 0
+}

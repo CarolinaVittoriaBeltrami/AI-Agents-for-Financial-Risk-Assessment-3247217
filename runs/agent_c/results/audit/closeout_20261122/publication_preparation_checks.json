@@ -1,0 +1,15 @@
+{
+  "source_archive_members_preserved_byte_for_byte": 73,
+  "project_comparison_projection_rows": 9,
+  "projection_reproduction": "byte_identical",
+  "technical_audit_records_unchanged": true,
+  "acceptance_not_independent_human_recomputation": true,
+  "raw_datasets_serialized_models_database_nested_zip_included": false,
+  "recognized_credential_pattern_matches": 0,
+  "powershell_executed_here": false,
+  "powershell_limitation": "No Windows PowerShell runtime or local OpenCode session available in this environment.",
+  "github_published_here": false,
+  "github_limitation": "GitHub CLI unauthenticated; no active GitHub connector.",
+  "reports_rendered_and_visually_inspected": true,
+  "no_analytical_model_or_bootstrap_rerun": true
+}

@@ -1,0 +1,127 @@
+{
+  "script": "scripts/apply_frozen_models.py",
+  "method": "load saved artefacts and call predict_proba + stored calibrator only",
+  "fitting_performed": false,
+  "test_features_sha256": "CBBAEE761BF390AC869E231904D363AC981A8036BB49E47040E84FA5EACE9BFE",
+  "probability_tolerance": 1e-12,
+  "cases": [
+    {
+      "case": "primary",
+      "threshold": -0.02,
+      "artifacts": [
+        {
+          "model": "p_sp500_only",
+          "family": "random_forest",
+          "calibration": "none",
+          "fit_partitions": "train;validation",
+          "features": "sp500_return_t;sp500_realized_vol20_t"
+        },
+        {
+          "model": "p_model1",
+          "family": "random_forest",
+          "calibration": "none",
+          "fit_partitions": "train;validation",
+          "features": "vix_close_t"
+        },
+        {
+          "model": "p_model3",
+          "family": "random_forest",
+          "calibration": "isotonic",
+          "fit_partitions": "train;validation",
+          "features": "vix_close_t;vix_change_t;vix_relative20_t;sp500_return_t;sp500_realized_vol20_t"
+        }
+      ],
+      "probability_comparisons": 7531,
+      "max_abs_probability_deviation": 2.6367796834847468e-15,
+      "max_abs_deviation_per_column": {
+        "p_fixed": 0.0,
+        "p_sp500_only": 5.551115123125783e-17,
+        "p_model1": 2.7755575615628914e-17,
+        "p_model3": 2.6367796834847468e-15
+      },
+      "probability_tolerance": 1e-12,
+      "bin_assignments_compared": 3765,
+      "passed": true,
+      "first_failures": []
+    },
+    {
+      "case": "thr_1p5",
+      "threshold": -0.015,
+      "artifacts": [
+        {
+          "model": "p_sp500_only",
+          "family": "random_forest",
+          "calibration": "none",
+          "fit_partitions": "train;validation",
+          "features": "sp500_return_t;sp500_realized_vol20_t"
+        },
+        {
+          "model": "p_model1",
+          "family": "random_forest",
+          "calibration": "none",
+          "fit_partitions": "train;validation",
+          "features": "vix_close_t"
+        },
+        {
+          "model": "p_model3",
+          "family": "random_forest",
+          "calibration": "none",
+          "fit_partitions": "train;validation",
+          "features": "vix_close_t;vix_change_t;vix_relative20_t;sp500_return_t;sp500_realized_vol20_t"
+        }
+      ],
+      "probability_comparisons": 7531,
+      "max_abs_probability_deviation": 5.551115123125783e-17,
+      "max_abs_deviation_per_column": {
+        "p_fixed": 0.0,
+        "p_sp500_only": 5.551115123125783e-17,
+        "p_model1": 5.551115123125783e-17,
+        "p_model3": 5.551115123125783e-17
+      },
+      "probability_tolerance": 1e-12,
+      "bin_assignments_compared": 3765,
+      "passed": true,
+      "first_failures": []
+    },
+    {
+      "case": "thr_3p0",
+      "threshold": -0.03,
+      "artifacts": [
+        {
+          "model": "p_sp500_only",
+          "family": "hist_gradient_boosting",
+          "calibration": "none",
+          "fit_partitions": "train;validation",
+          "features": "sp500_return_t;sp500_realized_vol20_t"
+        },
+        {
+          "model": "p_model1",
+          "family": "random_forest",
+          "calibration": "none",
+          "fit_partitions": "train;validation",
+          "features": "vix_close_t"
+        },
+        {
+          "model": "p_model3",
+          "family": "hist_gradient_boosting",
+          "calibration": "none",
+          "fit_partitions": "train;validation",
+          "features": "vix_close_t;vix_change_t;vix_relative20_t;sp500_return_t;sp500_realized_vol20_t"
+        }
+      ],
+      "probability_comparisons": 7531,
+      "max_abs_probability_deviation": 2.7755575615628914e-17,
+      "max_abs_deviation_per_column": {
+        "p_fixed": 0.0,
+        "p_sp500_only": 0.0,
+        "p_model1": 2.7755575615628914e-17,
+        "p_model3": 0.0
+      },
+      "probability_tolerance": 1e-12,
+      "bin_assignments_compared": 3765,
+      "passed": true,
+      "first_failures": []
+    }
+  ],
+  "passed": true
+}

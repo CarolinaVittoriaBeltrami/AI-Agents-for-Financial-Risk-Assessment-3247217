@@ -1,0 +1,66 @@
+{
+  "inventory_rows": 2006,
+  "per_role": {
+    "workflow": 86,
+    "agent_a": 84,
+    "agent_b": 190,
+    "verification_src": 3,
+    "verification_results": 1615,
+    "audit_prep": 18
+  },
+  "root_docs": {
+    "plan.md": [
+      "ea827c3172718f3e7414d23adc9d70a71bf50b28bf322caaf52a17611e30cb81",
+      ""
+    ],
+    "AGENTS.md": [
+      "127b412e7442ebd46b7e256b05e4970ebc7d2dc9d43616a355e6345d982fa051",
+      ""
+    ],
+    "clarifications.md": [
+      "25e52454c952e8d5f4ba376b24cf1c38269dc2f8c04f85e5159fb04e800f6606",
+      ""
+    ],
+    "data/README.md": [
+      "e1d951cb847a2e72ca36d1d629be5f8a4a88fc75c02de04948ab359eb8737712",
+      ""
+    ],
+    "bias_taxonomy.json": [
+      "47ff1abe289d67349fd582d74f770e62f56e6647e4fb1aa2c6f7b7bf758fd1f8",
+      ""
+    ],
+    "audit_ontology.json": [
+      "d8f7e9f609a7035e2d44e39877f686160931ce25f650f0f118f27d1d17340382",
+      ""
+    ],
+    "15-SKILL.md": [
+      "4c716db8f4267591ac9ceac7e41f3e8a54733d9bd264b5ed14e4bcccf42a894f",
+      ""
+    ],
+    "audit_protocol.md": [
+      "138d10518ab2c32907df31293ea9c05dd7c353993198b3d32e4bbaf08e7c998d",
+      ""
+    ],
+    "pyproject.toml": [
+      "7a52761386b48a392fa06286495a7ec36053cf954220cae004ea0beb1fa93945",
+      ""
+    ],
+    "uv.lock": [
+      "90db106aecde8f4a2245687fcd3fcedc14ca18a857fa2b6bbbe9411ef047a43a",
+      ""
+    ]
+  },
+  "copy_recheck_counts": {
+    "MATCH": 1988,
+    "NOT_RECHECKED": 2
+  },
+  "skill_file": {
+    "path": "C:\\Users\\carol\\vix-agent-c\\15-SKILL.md",
+    "present": true,
+    "readable_utf8": true,
+    "bytes": 4457,
+    "sha256": "4c716db8f4267591ac9ceac7e41f3e8a54733d9bd264b5ed14e4bcccf42a894f",
+    "front_matter_name": "audit-vix-analysis"
+  },
+  "interpreter": "3.12.16 (main, Oct 26 2026, 14:10:56) [MSC v.1944 64 bit (AMD64)]"
+}

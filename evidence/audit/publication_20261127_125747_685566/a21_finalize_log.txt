@@ -1,0 +1,7 @@
+drifted files: ['a20_log.txt', 'a20_publish_supplement.py', 'a21_finalize_delivery.py', 'delivery_inventory.json', 'delivery_manifest.sha256']
+paths outside supplement: 98
+remote tree == local delivery exactly; prior files unchanged
+fresh zipball verified: 27/27 manifest rows hash-verified
+RECEIPT: C:\Users\carol\vix-agent-c\results\audit\publication_20261127_125747_685566\receipt_supplement_s1.json
+COMMIT: 6b040bd6078a180c13d84819c165538de4e460c5
+REPO: https://github.com/CarolinaVittoriaBeltrami/vix-agent-c-audit

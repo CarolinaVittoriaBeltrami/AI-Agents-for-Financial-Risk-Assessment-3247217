@@ -1,0 +1,10 @@
+threshold,model,calibration,validation_brier,validation_ap,oof_rows,oof_events
+-0.03,model1,none,0.01545324,0.211861,3335,50
+-0.03,model1,sigmoid,0.01636473,0.211861,3335,50
+-0.03,model1,isotonic,0.016247,0.096046,3335,50
+-0.03,model3,none,0.0145304,0.317845,3335,50
+-0.03,model3,sigmoid,0.01621182,0.317845,3335,50
+-0.03,model3,isotonic,0.01643876,0.193525,3335,50
+-0.03,sp500_only,none,0.01579605,0.1914,3335,50
+-0.03,sp500_only,sigmoid,0.01623247,0.1914,3335,50
+-0.03,sp500_only,isotonic,0.01653178,0.120311,3335,50

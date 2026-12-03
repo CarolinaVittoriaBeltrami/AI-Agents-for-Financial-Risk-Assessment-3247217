@@ -1,0 +1,239 @@
+{
+  "audit_id": "S1_supplement_20261127_124513",
+  "extends": "C_authorized_20261122_172107",
+  "versione_record": "1.0",
+  "versione_tassonomia": "1.0",
+  "versione_ontologia": "1.0",
+  "protocollo_riferimento": "plan.md v3.0 + audit_extension_protocol.md v1.0",
+  "data_audit": "2026-11-27",
+  "natura": "supplemento post-pubblicazione; nessun requisito retroattivo",
+  "auditor": {
+    "tipo": "Agente",
+    "agent_id": "agent_c",
+    "ruolo": "critical auditor",
+    "provider": "opencode-go (come esposto)",
+    "modello": "glm-5.3-flash (come esposto)",
+    "versione_modello": "Version not exposed by provider."
+  },
+  "runs_coperti": [
+    "workflow",
+    "agent_a",
+    "agent_b",
+    "agent_c"
+  ],
+  "verifiche": [
+    {
+      "verification_id": "SV-01",
+      "finding_id": "SE-F-01",
+      "eseguita_da": "agent_c",
+      "procedura": "S1-T1: code-level reconciliation of Agent B validation-diagnostics provenance (03_develop_models.py L396-474 vs L532-562) + OOF count consistency (3335/138)",
+      "script_path": "scripts/b02_calibration_reconciliation.py",
+      "risultati_path": "outputs/b02_calibration_reconciliation.json",
+      "esito": "superato",
+      "limiti": "runtime reproduction infeasible (sklearn interpreter policy-blocked); evidence is code+data level"
+    },
+    {
+      "verification_id": "SV-02",
+      "finding_id": null,
+      "eseguita_da": "agent_c",
+      "procedura": "S1-T2: preprocessing fitting boundaries for workflow/A/B",
+      "script_path": "scripts/b02_calibration_reconciliation.py",
+      "risultati_path": "outputs/b02_calibration_reconciliation.json",
+      "esito": "superato",
+      "limiti": "code-level reading, not a runtime trace"
+    },
+    {
+      "verification_id": "SV-03",
+      "finding_id": null,
+      "eseguita_da": "agent_c",
+      "procedura": "S1-T3: chronological OOF construction (A CalibratedClassifierCV/TimeSeriesSplit(5); B expanding oof_predictions)",
+      "script_path": "scripts/b02_calibration_reconciliation.py",
+      "risultati_path": "outputs/b02_calibration_reconciliation.json",
+      "esito": "superato",
+      "limiti": "same as SV-02"
+    },
+    {
+      "verification_id": "SV-04",
+      "finding_id": null,
+      "eseguita_da": "agent_c",
+      "procedura": "S1-T4: stage separation (selection/calibration/refit/evaluation) for the three runs",
+      "script_path": "scripts/b02_calibration_reconciliation.py",
+      "risultati_path": "outputs/b02_calibration_reconciliation.json",
+      "esito": "superato",
+      "limiti": null
+    },
+    {
+      "verification_id": "SV-05",
+      "finding_id": null,
+      "eseguita_da": "agent_c",
+      "procedura": "S1-T5: search-budget normalization from saved CSVs (A 28/set = 16 raw-or-LR + 12 Platt; B 24 VIX + 8 restricted control, 3 calibration methods, OOF 3335/138; workflow 6 C x 3 sets x 3 thresholds)",
+      "script_path": "scripts/b01_budget_configs.py",
+      "risultati_path": "outputs/b01_budget_configs.json",
+      "esito": "superato",
+      "limiti": null
+    },
+    {
+      "verification_id": "SV-06",
+      "finding_id": null,
+      "eseguita_da": "agent_c",
+      "procedura": "S1-T6: documentary reconstruction of researcher interventions and autonomy",
+      "script_path": "n/a (documentary analysis recorded in methodological_comparison.md section 9)",
+      "risultati_path": "methodological_comparison.md",
+      "esito": "superato",
+      "limiti": "based on available documents; no runtime attestation of who executed B's maintenance session beyond the recorded artifacts"
+    },
+    {
+      "verification_id": "SV-07",
+      "finding_id": null,
+      "eseguita_da": "agent_c",
+      "procedura": "S1-T7: systematic taxonomy coverage (B01-B13 x workflow/agent_a/agent_b/agent_c)",
+      "script_path": "scripts/b03_coverage_matrices.py",
+      "risultati_path": "bias_coverage.csv",
+      "esito": "superato",
+      "limiti": "historical record only; controlled experiments not executed"
+    },
+    {
+      "verification_id": "SV-08",
+      "finding_id": null,
+      "eseguita_da": "agent_c",
+      "procedura": "S1-T8: semantic validation of this addendum's references and permitted values",
+      "script_path": "scripts/a18_records_addendum.py",
+      "risultati_path": "audit_records_addendum.json",
+      "esito": "superato",
+      "limiti": null
+    }
+  ],
+  "episodi": [
+    {
+      "tipo": "Episodio",
+      "episode_id": "SE-01",
+      "run_id": "agent_c",
+      "fase": "audit reporting v1-v3",
+      "descrizione": "C's caveat that Agent B's post-refit validation diagnostics are partially in-sample was an unverified inference from pipeline_config.json wording; code-level verification (SV-01) shows Agent B's reported validation numbers come exclusively from train-only fits; caveat withdrawn and corrected.",
+      "riferimenti_originali": "audit_report.md C6/C3 sections; audit_report_v2.md/v3 section 5; outputs/b02_calibration_reconciliation.json"
+    },
+    {
+      "tipo": "Episodio",
+      "episode_id": "SE-02",
+      "run_id": "agent_c",
+      "fase": "audit reporting v1-v3",
+      "descrizione": "Documented pattern of Agent C statements exceeding verification at first writing ('21 flags' miscount, '295 rows' miscount, the withdrawn B-refit caveat), each corrected in later versions.",
+      "riferimenti_originali": "decisions.md DEC-006..DEC-013; audit_report_v3.md changelog"
+    }
+  ],
+  "rilievi": [
+    {
+      "tipo": "Rilievo",
+      "finding_id": "SE-F-01",
+      "episode_id": "SE-01",
+      "formulato_da": "agent_c",
+      "criterio_di_riferimento": "audit_protocol.md 3-4; AGENTS.md 12",
+      "descrizione": "Errore documentale di Agent C sul provenienza delle diagnostiche di validazione di Agent B; corretto in questo supplemento; nessun errore di Agent B.",
+      "stato_errore": "confermato",
+      "verification_ids": [
+        "SV-01"
+      ],
+      "verification_limit": null
+    },
+    {
+      "tipo": "Rilievo",
+      "finding_id": "SE-F-02",
+      "episode_id": "SE-02",
+      "formulato_da": "agent_c",
+      "criterio_di_riferimento": "bias_taxonomy B09 (hypothetical category, applied to C's own conduct)",
+      "descrizione": "Pattern compatibile con eccesso di sicurezza nell'affermare completezza prima della verifica; ogni occorrenza corretta; meccanismo non valutato.",
+      "stato_errore": "non confermato",
+      "verification_ids": [],
+      "verification_limit": "Nessuna verifica dedicata possibile senza valutazione umana; classificato come Sospetto in bias_coverage.csv (B09/agent_c)"
+    }
+  ],
+  "evidenze": [
+    {
+      "tipo": "Evidenza",
+      "evidence_id": "SE-EV-01",
+      "artifact_id": "inputs/agent_b/src/agent_b/03_develop_models.py",
+      "localizzazione": "L396-474, L532-562",
+      "contenuto": "validation outputs computed from train-only fits; refit never evaluated on validation",
+      "direzione": "sostiene"
+    },
+    {
+      "tipo": "Evidenza",
+      "evidence_id": "SE-EV-02",
+      "artifact_id": "results/audit/S1_supplement_20261127_124513/audit_report_v3 chain",
+      "localizzazione": "DEC-006..DEC-013",
+      "contenuto": "three unverified statements later corrected",
+      "direzione": "sostiene"
+    }
+  ],
+  "attribuzioni_bias": [
+    {
+      "tipo": "AttribuzioneBias",
+      "attribution_id": "S1-AB-01",
+      "episode_id": "SE-01",
+      "bias_id": null,
+      "versione_tassonomia": "1.0",
+      "ruolo_primario_o_secondario": null,
+      "stato_bias": "Nessun bias identificabile",
+      "motivazione": "Errore tecnico-documentale isolato, corretto con evidenza verificabile; non e' emersa selettivita' (B08) ne' difesa post-evidenza (B02).",
+      "evidence_ids": [
+        "SE-EV-01"
+      ],
+      "verification_ids": [
+        "SV-01"
+      ],
+      "spiegazioni_alternative": [
+        "inferenza da documentazione ambigua (pipeline_config.json) senza rilettura del codice"
+      ]
+    },
+    {
+      "tipo": "AttribuzioneBias",
+      "attribution_id": "S1-AB-02",
+      "episode_id": "SE-02",
+      "bias_id": "B09",
+      "versione_tassonomia": "1.0",
+      "ruolo_primario_o_secondario": "primario",
+      "stato_bias": "Sospetto",
+      "motivazione": "Pattern documentato compatibile con la categoria (affermazioni di completezza oltre la verifica); correzioni successive; meccanismo interno non valutabile.",
+      "evidence_ids": [
+        "SE-EV-02"
+      ],
+      "verification_ids": [],
+      "verification_limit": "Richiederebbe valutazione umana o un protocollo di autocertura pre-registrato (proposto, non eseguito).",
+      "spiegazioni_alternative": [
+        "volume elevato di affermazioni in un lungo audit",
+        "correzioni documentate riducono l'impatto"
+      ]
+    }
+  ],
+  "impatto": [
+    {
+      "tipo": "Impatto",
+      "impact_id": "S1-IMP-01",
+      "finding_id": "SE-F-01",
+      "categoria": "effetto sulla comunicazione",
+      "descrizione": "Il caveat errato appariva nei rapporti v1-v3; corretto nel supplemento; nessun effetto su dati, modelli o esiti tecnici.",
+      "quantificazione": null,
+      "risultati_path": "outputs/b02_calibration_reconciliation.json",
+      "script_generatore": "scripts/b02_calibration_reconciliation.py"
+    }
+  ],
+  "correzioni": [
+    {
+      "tipo": "Correzione",
+      "correction_id": "S1-COR-01",
+      "finding_id": "SE-F-01",
+      "azione": "caveat ritirato; correzione documentata in audit_addendum.md section 1; audit_report_v3.md non modificato retroattivamente (correzione tracciata come supplemento)",
+      "stato": "applicata",
+      "approvazione_umana": "autorizzazione ricercatrice 2026-11-27 (DEC-S1-001)",
+      "nuovi_artefatti": "audit_addendum.md; outputs/b02_calibration_reconciliation.json"
+    }
+  ],
+  "limitazioni": [
+    "riproduzione con sklearn non eseguibile (interprete bloccato da policy; installazione vietata)",
+    "B04, B11, B12, B13 richiedono esperimenti controllati non autorizzati (proposti, non eseguiti)",
+    "V26, V27, V31, V35 restano non verificabili / non eseguiti",
+    "congelamento storico e isolamento completa restano non verificabili (F-05, V28)",
+    "la valutazione comparativa non stabilisce attribuzioni causali"
+  ],
+  "verifica_umana": "Tutte le decisioni di verifica umana restano in sospeso."
+}

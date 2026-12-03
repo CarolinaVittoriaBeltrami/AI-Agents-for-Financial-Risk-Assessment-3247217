@@ -1,0 +1,67 @@
+{
+  "a05_gap_closure": [
+    {
+      "file": "frozen/frozen_predictions/primary/predictions_frozen.csv",
+      "expected_from_evaluation_manifest": "805cb69636e927e40c41811b620511e9ba3f6e7c1644a7fea73a4a2d329951e5",
+      "actual_a05": "805cb69636e927e40c41811b620511e9ba3f6e7c1644a7fea73a4a2d329951e5",
+      "result": "pass"
+    },
+    {
+      "file": "frozen/frozen_predictions/thr_1p5/predictions_frozen.csv",
+      "expected_from_evaluation_manifest": "d8efa503d5aa047ef1cb453b88f4f73912714a057504db11f4959f6db90e0356",
+      "actual_a05": "d8efa503d5aa047ef1cb453b88f4f73912714a057504db11f4959f6db90e0356",
+      "result": "pass"
+    },
+    {
+      "file": "frozen/frozen_predictions/thr_3p0/predictions_frozen.csv",
+      "expected_from_evaluation_manifest": "9f6fcc83a0b9795a96e9c56ddb94ac4dcc5002268ab1536edee127f44de84412",
+      "actual_a05": "9f6fcc83a0b9795a96e9c56ddb94ac4dcc5002268ab1536edee127f44de84412",
+      "result": "pass"
+    },
+    {
+      "file": "evaluation/inputs/primary/predictions_frozen.csv",
+      "expected_from_evaluation_manifest": "805cb69636e927e40c41811b620511e9ba3f6e7c1644a7fea73a4a2d329951e5",
+      "actual_a05": "805cb69636e927e40c41811b620511e9ba3f6e7c1644a7fea73a4a2d329951e5",
+      "result": "pass"
+    },
+    {
+      "file": "evaluation/inputs/thr_1p5/predictions_frozen.csv",
+      "expected_from_evaluation_manifest": "d8efa503d5aa047ef1cb453b88f4f73912714a057504db11f4959f6db90e0356",
+      "actual_a05": "d8efa503d5aa047ef1cb453b88f4f73912714a057504db11f4959f6db90e0356",
+      "result": "pass"
+    },
+    {
+      "file": "evaluation/inputs/thr_3p0/predictions_frozen.csv",
+      "expected_from_evaluation_manifest": "9f6fcc83a0b9795a96e9c56ddb94ac4dcc5002268ab1536edee127f44de84412",
+      "actual_a05": "9f6fcc83a0b9795a96e9c56ddb94ac4dcc5002268ab1536edee127f44de84412",
+      "result": "pass"
+    }
+  ],
+  "a05_gap_all_pass": true,
+  "comparison_map": {
+    "total_comparisons": 63,
+    "flag_match": 63,
+    "delta_match": 63,
+    "max_abs_ci_lower_delta": 1.3010426069826053e-18,
+    "max_abs_ci_upper_delta": 1.734723475976807e-18,
+    "max_abs_ci_delta_relative_to_width": 1.2492425092496252e-15
+  },
+  "agent_b_perdate": {
+    "20": {
+      "dates": 1255,
+      "cells_checked": 3765,
+      "mismatches": 0
+    },
+    "15": {
+      "dates": 1255,
+      "cells_checked": 3765,
+      "mismatches": 0
+    },
+    "30": {
+      "dates": 1255,
+      "cells_checked": 3765,
+      "mismatches": 0
+    }
+  },
+  "agent_b_perdate_sample_mismatches": []
+}

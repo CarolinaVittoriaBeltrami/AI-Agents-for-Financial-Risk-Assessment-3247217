@@ -1,0 +1,4 @@
+threshold,events_all,events_train,events_validation,rate_train,rate_validation
+-0.02,239,189,50,0.047203,0.039714
+-0.015,417,338,79,0.084416,0.062748
+-0.03,86,64,22,0.015984,0.017474

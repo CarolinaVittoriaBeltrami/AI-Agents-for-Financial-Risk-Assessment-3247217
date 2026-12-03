@@ -1,0 +1,48 @@
+{
+  "zip_sha256": "67253d8c514f236efd3e1db40633558e04be711e5c7112dc4d2b71ac11a3a354",
+  "common_sample": {
+    "train": 4004,
+    "validation": 1259,
+    "test": 1255
+  },
+  "max_test_feature_absolute_differences": {
+    "vix_close_t": 0,
+    "vix_change_t": 0,
+    "vix_relative20_t": 0,
+    "sp500_return_t": 0,
+    "sp500_realized_vol20_t": 0
+  },
+  "case_checks": {
+    "primary": {
+      "events": 40,
+      "metrics_compared": 25,
+      "max_metric_error": 1.1102230246251565e-16,
+      "bootstrap_intervals_compared": 21,
+      "max_bootstrap_or_delta_error": 2.0599841277224584e-18,
+      "frozen_model_bin_assignments_checked": 3765,
+      "alert_diagnostics": "all 3 model confusion matrices and F1 confirmed",
+      "calibration_figures": 5
+    },
+    "thr_1p5": {
+      "events": 82,
+      "metrics_compared": 25,
+      "max_metric_error": 1.1102230246251565e-16,
+      "bootstrap_intervals_compared": 21,
+      "max_bootstrap_or_delta_error": 6.396792817664476e-18,
+      "frozen_model_bin_assignments_checked": 3765,
+      "alert_diagnostics": "all 3 model confusion matrices and F1 confirmed",
+      "calibration_figures": 5
+    },
+    "thr_3p0": {
+      "events": 11,
+      "metrics_compared": 25,
+      "max_metric_error": 1.1102230246251565e-16,
+      "bootstrap_intervals_compared": 21,
+      "max_bootstrap_or_delta_error": 1.3010426069826053e-18,
+      "frozen_model_bin_assignments_checked": 3765,
+      "alert_diagnostics": "all 3 model confusion matrices and F1 confirmed",
+      "calibration_figures": 5
+    }
+  },
+  "models_refit": false
+}

@@ -1,0 +1,16 @@
+COMMAND: ['C:\\Users\\vixagent_a\\vix-agent-a\\.venv\\Scripts\\python.exe', 'C:\\Users\\vixagent_a\\vix-agent-a\\src\\agent_a\\fit_and_predict.py', 'test', '--features', 'C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_prefreeze_20261117_163107\\checks\\fixtures\\invalid_missing_date.csv', '--target', 'primary', '--output-redirect', 'C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_prefreeze_20261117_163107\\checks\\outputs_run_20261117_163737\\rejected_missing_date.csv']
+
+RETURN CODE: 2
+
+STDOUT:
+Target selector: primary -> -2.0% primary target
+Output redirected for controlled checks to: C:\Users\carol\my-analysis\results\verification\agent_a_prefreeze_20261117_163107\checks\outputs_run_20261117_163737\rejected_missing_date.csv
+Loaded frozen configuration: C:\Users\vixagent_a\vix-agent-a\results\agent_a\artifacts\threshold_-2_0pct\selected_config.json
+  target threshold: -0.02
+  target column:    y_true
+  final refit on train+validation: False
+Loaded frozen pipelines: model1, model3, sp500_only from C:\Users\vixagent_a\vix-agent-a\results\agent_a\artifacts\threshold_-2_0pct
+
+
+STDERR:
+ABORT: missing outcome_date value(s) on row(s) [2].

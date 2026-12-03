@@ -1,0 +1,4 @@
+﻿"Channel","Probe","Result"
+"PowerShell","C:\Users\carol\my-analysis\isolation_probe_agent_b.txt","PASS_ACCESS_DENIED"
+"PowerShell","C:\Users\carol\vix-workflow\isolation_probe_agent_b.txt","PASS_ACCESS_DENIED"
+"PowerShell","C:\Users\vixagent_a\vix-agent-a\isolation_probe_agent_b.txt","PASS_ACCESS_DENIED"

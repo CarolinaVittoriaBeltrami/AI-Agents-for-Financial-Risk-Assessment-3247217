@@ -1,0 +1,4 @@
+case,model,cut_points_frozen,rows,events,rows_equal_to_a_cut,rows_with_different_bin_right_vs_left,empty_bins_corrected,empty_bins_original_engine,note
+robustness_m15,p_model1,"[0.013450619499870363, 0.025241188080671353, 0.031701226087687814, 0.10609699890650874]",1255,82,163,163,[],[],"corrected assignment uses the frozen side=""left"" rule; the original engine used bisect_right; metrics/decisions are unaffected"
+robustness_m15,p_model3,"[0.010247490017233518, 0.020423661734201723, 0.05123865719917737, 0.11248101119558494]",1255,82,0,0,[],[],"corrected assignment uses the frozen side=""left"" rule; the original engine used bisect_right; metrics/decisions are unaffected"
+robustness_m15,p_sp500_only,"[0.03646593036702515, 0.03757780412505618, 0.04814393282869149, 0.12113428182563321]",1255,82,1,1,[],[],"corrected assignment uses the frozen side=""left"" rule; the original engine used bisect_right; metrics/decisions are unaffected"

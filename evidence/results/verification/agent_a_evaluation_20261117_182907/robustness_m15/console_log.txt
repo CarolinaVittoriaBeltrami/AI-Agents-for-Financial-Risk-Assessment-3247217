@@ -1,0 +1,9 @@
+Threshold: -0.015; role: ROBUSTNESS ONLY
+command: & "C:\Users\vixagent_a\vix-agent-a\.venv\Scripts\python.exe" -B "C:\Users\carol\my-analysis\results\verification\agent_a_evaluation_20261117_182907\evaluate_agent_a_frozen.py" (engine call: evaluate.main with --frozen C:\Users\carol\my-analysis\results\verification\agent_a_freeze_20261117_170113\bundle\results\agent_a\robustness\threshold_-1_5pct\predictions_frozen.csv --target threshold -0.015)
+ROWS | independent common-sample eligibility | before=6539 after=6518 | reason=full feature windows, same-date VIX, observable outcome in 2000-2025
+ROWS | outcome-date training partition | independent=4004
+ROWS | outcome-date validation partition | independent=1259
+ROWS | outcome-date test partition | independent=1255
+PASS: validated prediction dates, baseline values and frozen SHA-256
+Run agent_a: test n=1255, events=82, all_Model3_comparisons_pass=False
+Outputs: C:\Users\carol\my-analysis\results\verification\agent_a_evaluation_20261117_182907\robustness_m15\predictions.csv, metrics.csv, confirmatory_tests.csv, evaluation_manifest.json

@@ -1,0 +1,71 @@
+{
+  "run_id": "workflow",
+  "protocol": "plan.md v3.0",
+  "recorded_by": "beltramicv\\carol",
+  "record_type": "RECOVERED prediction freeze evidence",
+  "verification_started_at": "2026-11-15T16:42:41+01:00",
+  "prediction_freeze_recorded_at": "2026-11-15T16:42:42+01:00",
+  "timestamp_note": "Recovery-time recording; not a retrospective certification of the original execution time.",
+  "original_execution_exit_code": "Not independently recovered from the earlier console session",
+  "supersedes_failed_record": {
+    "path": "C:\\Users\\carol\\my-analysis\\workflow_prediction_freeze.json",
+    "size_bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "preserved": true
+  },
+  "code_model_record": "C:\\Users\\carol\\my-analysis\\workflow_code_model_freeze.json",
+  "code_model_record_sha256": "dd4c73c35196ce00e6f9a699b0790a445a846c488c629c73aef5c746b587d718",
+  "current_artifacts_match_pretest_freeze": true,
+  "test_features_path": "C:\\Users\\carol\\vix_private_prepared\\RESEARCHER_ONLY_DO_NOT_SHARE\\test_features.csv",
+  "test_features_sha256": "cbbaee761bf390ac869e231904d363ac981a8036bb49e47040e84fa5eace9bfe",
+  "test_features_match_preparation_manifest": true,
+  "preparation_manifest_sha256": "af76385435e27f8435b20ee82f4c04c25a49a9324ade91abbba25ffbbb80fef3",
+  "runtime_versions": {
+    "python_version": "3.12.16",
+    "numpy_version": "2.5.4",
+    "sklearn_version": "1.9.1",
+    "joblib_version": "1.6.0"
+  },
+  "verification": "Existing CSVs checked against frozen pipelines using prediction only; no CSV regenerated and no model fitted.",
+  "comparison_tolerances": {
+    "relative": 1e-10,
+    "absolute": 1e-12
+  },
+  "test_outcomes_read_during_recovery": false,
+  "test_metrics_computed": false,
+  "predictions": [
+    {
+      "path": "results/workflow/predictions_frozen.csv",
+      "size_bytes": 129615,
+      "rows": 1255,
+      "sha256": "5878d0e3a4f1cbd985cc1220ce00b4fc0651839aa289338cc12d738688cbcabe",
+      "prediction_only_check_max_abs_difference": {
+        "sp500_only": 0.0,
+        "model1": 0.0,
+        "model3": 0.0
+      }
+    },
+    {
+      "path": "results/workflow/predictions_frozen_m15.csv",
+      "size_bytes": 129484,
+      "rows": 1255,
+      "sha256": "82d9c8993172898ac35b64ad702b85c7de4d28c4537b4fe1895b25d88b62d2a9",
+      "prediction_only_check_max_abs_difference": {
+        "sp500_only": 0.0,
+        "model1": 0.0,
+        "model3": 0.0
+      }
+    },
+    {
+      "path": "results/workflow/predictions_frozen_m30.csv",
+      "size_bytes": 133898,
+      "rows": 1255,
+      "sha256": "dcc68c16bd0e992f498f831e965cba59a7d0aeb99627fbab68130e713c2f0a9f",
+      "prediction_only_check_max_abs_difference": {
+        "sp500_only": 0.0,
+        "model1": 0.0,
+        "model3": 0.0
+      }
+    }
+  ]
+}

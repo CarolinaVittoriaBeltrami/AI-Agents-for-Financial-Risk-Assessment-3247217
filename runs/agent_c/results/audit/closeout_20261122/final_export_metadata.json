@@ -1,0 +1,13 @@
+{
+  "session_id": "ses_dfd74b728ffdszEjKga6Nj5ShC",
+  "exported_at": "2026-11-22T23:44:12+01:00",
+  "snapshot_cutoff": "2026-11-22T23:44:12+01:00",
+  "cli": "C:\\Users\\carol\\AppData\\Roaming\\ai.opencode.desktop\\cli\\2.2.5-x64\\opencode-cli.exe",
+  "bytes": 1795938,
+  "sha256": "61dce1faea43b5159f3b0ee38a97ad9d04c57636da009a739eb3b28d196fd636",
+  "records": 242,
+  "tool_entries": 207,
+  "previous_snapshot_records": 204,
+  "missing_previous_ids": 0,
+  "scope": "Final closeout export of this one Agent C session; every record ID from the previous snapshot is retained. The snapshot cutoff is the exported_at instant; assistant messages produced after that instant (e.g. the final closeout report) are not included. This export is not a claim of complete API request capture; no comparison against the live store was used as a completeness proof."
+}

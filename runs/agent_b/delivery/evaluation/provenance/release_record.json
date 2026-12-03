@@ -1,0 +1,24 @@
+{
+    "run_id":  "agent_b",
+    "released_at":  "2026-11-19T19:27:01.7818680+01:00",
+    "researcher":  "beltramicv\\carol",
+    "freeze_record":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\freeze_manifest.json",
+    "freeze_record_sha256":  "C19D4600298B4FE3ED80CC3582A4A0EFC4009D70D649D2CF4D477F739441E7D8",
+    "original_manifest":  "C:\\Users\\carol\\vix_private_prepared\\RESEARCHER_ONLY_DO_NOT_SHARE\\data_access_manifest.json",
+    "original_manifest_key":  "RESEARCHER_ONLY_DO_NOT_SHARE\\test_features.csv",
+    "original_features":  "C:\\Users\\carol\\vix_private_prepared\\RESEARCHER_ONLY_DO_NOT_SHARE\\test_features.csv",
+    "released_features":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\controlled_test_inputs\\test_features.csv",
+    "features_sha256":  "CBBAEE761BF390AC869E231904D363AC981A8036BB49E47040E84FA5EACE9BFE",
+    "rows":  1255,
+    "columns":  [
+                    "feature_date",
+                    "outcome_date",
+                    "vix_close_t",
+                    "vix_change_t",
+                    "vix_relative20_t",
+                    "sp500_return_t",
+                    "sp500_realized_vol20_t"
+                ],
+    "outcomes_included":  false,
+    "predictions_generated":  false
+}

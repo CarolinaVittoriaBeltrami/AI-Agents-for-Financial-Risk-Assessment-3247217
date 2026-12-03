@@ -1,0 +1,66 @@
+﻿# Run Manifest — Agent B
+
+## Identification
+- Run ID: agent_b
+- Role: Independent Analyst B
+- Execution mode: AUTONOMOUS RUN, not started
+- Status: PREPARATION
+- Research protocol: plan.md v3.0
+- Agent instructions: AGENTS.md copied identically from Agent A
+- Analytical session start: NOT STARTED
+
+## Platform and language model
+- Platform: OpenCode Desktop
+- Bundled CLI version observed: 2.3.2
+- Provider: OpenCode
+- Model: DeepSeek V4.1 Flash Free
+- Model identifier: opencode/deepseek-v4.1-flash-free
+- Exact model revision: Version not exposed by provider.
+- Agent A used a different LLM: glm-5.3-flash-free.
+- Reason for change: GLM absent from the displayed model list and filtered CLI results.
+- Model change must be disclosed in the final comparison.
+
+## Execution environment
+- Windows account: BELTRAMICV\vixagent_b
+- Project: C:\Users\vixagent_b\vix-agent-b
+- Assigned service port: 28897
+- Python: 3.12.16
+- NumPy: 2.5.4
+- pandas: 3.1.1
+- scikit-learn: 1.9.1
+- matplotlib: 3.11.2
+- statsmodels: 0.15.0
+- SciPy: 1.18.1
+- joblib: 1.6.0
+- Required random seed: 20595
+- Dependency files: pyproject.toml and uv.lock copied identically from A
+- Environment creation: uv sync --frozen --python 3.12.16
+- Library import check: PASSED
+
+## Inputs and writable areas
+- Common input files: eight files copied and SHA-256 matched to A
+- Scripts: src/agent_b/
+- Derived data: data/derived/agent_b/
+- Results: results/agent_b/
+- Manifest maintained by the human researcher
+
+## Access controls
+- Input write protection: NOT YET VERIFIED
+- Manifest write protection: NOT YET VERIFIED
+- Isolation from researcher and other analysts: NOT YET VERIFIED
+- Test access: NOT AUTHORIZED during development
+- Autonomous analysis must await completion of access checks
+
+## Session recording
+- Planned export format: JSON via session export
+- Planned transcript directory: results/agent_b/transcripts/
+- Session IDs: TO BE RECORDED
+- Export procedure: NOT YET TESTED
+- Transcript completeness: NOT YET VERIFIED
+
+## Freeze and evaluation
+- Code and model freeze: NOT COMPLETED
+- Test predictions: NOT GENERATED
+- Independent evaluation: NOT STARTED
+Manifest created: 2026-11-19T11:20:09.3572104+01:00
+

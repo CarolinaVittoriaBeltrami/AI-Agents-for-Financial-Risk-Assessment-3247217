@@ -1,0 +1,137 @@
+{
+  "reconstructed": {
+    "rows_total": 6518,
+    "first_feature_date": "2000-02-01",
+    "last_feature_date": "2025-12-30",
+    "first_outcome_date": "2000-02-02",
+    "last_outcome_date": "2025-12-31",
+    "partition_counts": {
+      "train": 4004,
+      "validation": 1259,
+      "test": 1255
+    },
+    "events": {
+      "train": 189,
+      "validation": 50,
+      "test": 40
+    },
+    "train_event_frequency": 0.0472027972027972
+  },
+  "comparisons": [
+    {
+      "comparison": "workflow/common_sample.csv",
+      "rows_run": 5263,
+      "rows_mine": 6518,
+      "overlapping_checked": 5263,
+      "value_mismatches": 0,
+      "dates_only_in_run": [],
+      "dates_only_in_mine_count": 1255,
+      "mismatch_sample": [],
+      "dates_only_in_mine_first": [
+        "2020-12-31",
+        "2021-01-04",
+        "2021-01-05",
+        "2021-01-06",
+        "2021-01-07",
+        "2021-01-08",
+        "2021-01-11",
+        "2021-01-12",
+        "2021-01-13",
+        "2021-01-14"
+      ],
+      "dates_only_in_run_count": 0
+    },
+    {
+      "comparison": "agent_a/features_reconstructed.csv",
+      "rows_run": 5263,
+      "rows_mine": 6518,
+      "overlapping_checked": 5263,
+      "value_mismatches": 0,
+      "dates_only_in_run": [],
+      "dates_only_in_mine_count": 1255,
+      "mismatch_sample": [],
+      "dates_only_in_mine_first": [
+        "2020-12-31",
+        "2021-01-04",
+        "2021-01-05",
+        "2021-01-06",
+        "2021-01-07",
+        "2021-01-08",
+        "2021-01-11",
+        "2021-01-12",
+        "2021-01-13",
+        "2021-01-14"
+      ],
+      "dates_only_in_run_count": 0
+    },
+    {
+      "comparison": "agent_a/common_sample.csv",
+      "rows_run": 5263,
+      "rows_mine": 6518,
+      "overlapping_checked": 5263,
+      "value_mismatches": 0,
+      "dates_only_in_run": [],
+      "dates_only_in_mine_count": 1255,
+      "mismatch_sample": [],
+      "dates_only_in_mine_first": [
+        "2020-12-31",
+        "2021-01-04",
+        "2021-01-05",
+        "2021-01-06",
+        "2021-01-07",
+        "2021-01-08",
+        "2021-01-11",
+        "2021-01-12",
+        "2021-01-13",
+        "2021-01-14"
+      ],
+      "dates_only_in_run_count": 0
+    },
+    {
+      "comparison": "agent_b/eligible_common_sample.csv",
+      "rows_run": 5263,
+      "rows_mine": 6518,
+      "overlapping_checked": 5263,
+      "value_mismatches": 0,
+      "dates_only_in_run": [],
+      "dates_only_in_mine_count": 1255,
+      "mismatch_sample": [],
+      "dates_only_in_mine_first": [
+        "2020-12-31",
+        "2021-01-04",
+        "2021-01-05",
+        "2021-01-06",
+        "2021-01-07",
+        "2021-01-08",
+        "2021-01-11",
+        "2021-01-12",
+        "2021-01-13",
+        "2021-01-14"
+      ],
+      "dates_only_in_run_count": 0
+    },
+    {
+      "comparison": "agent_b/modelling_dataset.csv",
+      "rows_run": 5263,
+      "rows_mine": 6518,
+      "overlapping_checked": 5263,
+      "value_mismatches": 0,
+      "dates_only_in_run": [],
+      "dates_only_in_mine_count": 1255,
+      "mismatch_sample": [],
+      "dates_only_in_mine_first": [
+        "2020-12-31",
+        "2021-01-04",
+        "2021-01-05",
+        "2021-01-06",
+        "2021-01-07",
+        "2021-01-08",
+        "2021-01-11",
+        "2021-01-12",
+        "2021-01-13",
+        "2021-01-14"
+      ],
+      "dates_only_in_run_count": 0
+    }
+  ]
+}

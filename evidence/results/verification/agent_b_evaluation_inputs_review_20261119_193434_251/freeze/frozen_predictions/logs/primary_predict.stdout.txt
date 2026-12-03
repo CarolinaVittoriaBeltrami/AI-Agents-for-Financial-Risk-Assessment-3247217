@@ -1,0 +1,6 @@
+[input] rows=1255 first_outcome=2021-01-04 last_outcome=2025-12-31
+[predict] sp500_only: family=random_forest calibration=none fit_partitions=['train', 'validation']
+[predict] model1: family=random_forest calibration=none fit_partitions=['train', 'validation']
+[predict] model3: family=random_forest calibration=isotonic fit_partitions=['train', 'validation']
+[save] frozen risk-bin assignment -> C:\Users\carol\my-analysis\results\verification\agent_b_freeze_20261119_185725_337\frozen_predictions\primary\risk_bin_assignments_frozen.csv
+[save] 1255 frozen predictions -> C:\Users\carol\my-analysis\results\verification\agent_b_freeze_20261119_185725_337\frozen_predictions\primary\predictions_frozen.csv

@@ -1,0 +1,809 @@
+{
+  "run_id": "agent_a",
+  "completed_at": "2026-11-17T18:31:53+01:00",
+  "recorded_by": "beltramicv\\carol",
+  "all_watched_input_hashes_unchanged": true,
+  "frozen_prediction_digests_unchanged": true,
+  "primary_H1_decision": "partial evidence",
+  "primary_ordered_comparisons": [
+    {
+      "benchmark": "p_fixed",
+      "delta_bs": "0.001424911108877786",
+      "ci_lower": "0.0004265182773546252",
+      "ci_upper": "0.002554339222423325",
+      "passed": true
+    },
+    {
+      "benchmark": "p_expanding",
+      "delta_bs": "0.001343266327870969",
+      "ci_lower": "0.0003235720943426242",
+      "ci_upper": "0.00253078590694821",
+      "passed": true
+    },
+    {
+      "benchmark": "p_sp500_only",
+      "delta_bs": "0.0002884963893498745",
+      "ci_lower": "-0.000374281572166192",
+      "ci_upper": "0.001071802713560246",
+      "passed": false
+    }
+  ],
+  "decision_rule": "Delta_BS > 0 AND bootstrap 95% CI lower bound > 0; Model 3 in fixed order vs fixed, expanding, S&P-only (plan.md Section 1)",
+  "robustness_does_not_replace_primary_decision": true,
+  "per_case_metrics": {
+    "primary": [
+      {
+        "model": "p_fixed",
+        "n_test": "1255",
+        "test_events": "40",
+        "event_prevalence": "0.03187250996015936",
+        "brier_score": "0.03109167077594069",
+        "average_precision": "0.03187250996015936",
+        "roc_auc": "0.5",
+        "mean_predicted_probability": "0.0472027972027972"
+      },
+      {
+        "model": "p_expanding",
+        "n_test": "1255",
+        "test_events": "40",
+        "event_prevalence": "0.03187250996015936",
+        "brier_score": "0.03101002599493387",
+        "average_precision": "0.03662614312029655",
+        "roc_auc": "0.5348765432098765",
+        "mean_predicted_probability": "0.04454882158873611"
+      },
+      {
+        "model": "p_sp500_only",
+        "n_test": "1255",
+        "test_events": "40",
+        "event_prevalence": "0.03187250996015936",
+        "brier_score": "0.02995525605641277",
+        "average_precision": "0.1189581651961664",
+        "roc_auc": "0.741738683127572",
+        "mean_predicted_probability": "0.03720520353247817"
+      },
+      {
+        "model": "p_model1",
+        "n_test": "1255",
+        "test_events": "40",
+        "event_prevalence": "0.03187250996015936",
+        "brier_score": "0.02986665521691968",
+        "average_precision": "0.09140038494350571",
+        "roc_auc": "0.7868621399176955",
+        "mean_predicted_probability": "0.03442408362794808"
+      },
+      {
+        "model": "p_model3",
+        "n_test": "1255",
+        "test_events": "40",
+        "event_prevalence": "0.03187250996015936",
+        "brier_score": "0.02966675966706291",
+        "average_precision": "0.1131785826818292",
+        "roc_auc": "0.7932510288065844",
+        "mean_predicted_probability": "0.03472633747640946"
+      }
+    ],
+    "robustness_m15": [
+      {
+        "model": "p_fixed",
+        "n_test": "1255",
+        "test_events": "82",
+        "event_prevalence": "0.06533864541832669",
+        "brier_score": "0.06143343643472996",
+        "average_precision": "0.06533864541832669",
+        "roc_auc": "0.5",
+        "mean_predicted_probability": "0.08441558441558442"
+      },
+      {
+        "model": "p_expanding",
+        "n_test": "1255",
+        "test_events": "82",
+        "event_prevalence": "0.06533864541832669",
+        "brier_score": "0.06123589158833849",
+        "average_precision": "0.06656253180703564",
+        "roc_auc": "0.5012891689019192",
+        "mean_predicted_probability": "0.07838577141920065"
+      },
+      {
+        "model": "p_sp500_only",
+        "n_test": "1255",
+        "test_events": "82",
+        "event_prevalence": "0.06533864541832669",
+        "brier_score": "0.05956273508625456",
+        "average_precision": "0.1376498124422574",
+        "roc_auc": "0.6675555694175868",
+        "mean_predicted_probability": "0.07462238910429246"
+      },
+      {
+        "model": "p_model1",
+        "n_test": "1255",
+        "test_events": "82",
+        "event_prevalence": "0.06533864541832669",
+        "brier_score": "0.0590365117929797",
+        "average_precision": "0.1394787810822041",
+        "roc_auc": "0.7189559811199135",
+        "mean_predicted_probability": "0.07109607133013982"
+      },
+      {
+        "model": "p_model3",
+        "n_test": "1255",
+        "test_events": "82",
+        "event_prevalence": "0.06533864541832669",
+        "brier_score": "0.05886778196558411",
+        "average_precision": "0.175194954233665",
+        "roc_auc": "0.7162372902501404",
+        "mean_predicted_probability": "0.07187545639289347"
+      }
+    ],
+    "robustness_m30": [
+      {
+        "model": "p_fixed",
+        "n_test": "1255",
+        "test_events": "11",
+        "event_prevalence": "0.008764940239043825",
+        "brier_score": "0.00874023111626146",
+        "average_precision": "0.008764940239043825",
+        "roc_auc": "0.5",
+        "mean_predicted_probability": "0.01598401598401598"
+      },
+      {
+        "model": "p_expanding",
+        "n_test": "1255",
+        "test_events": "11",
+        "event_prevalence": "0.008764940239043825",
+        "brier_score": "0.008735959556386256",
+        "average_precision": "0.01017037090284777",
+        "roc_auc": "0.4954691610640164",
+        "mean_predicted_probability": "0.01565968629177211"
+      },
+      {
+        "model": "p_sp500_only",
+        "n_test": "1255",
+        "test_events": "11",
+        "event_prevalence": "0.008764940239043825",
+        "brier_score": "0.008531572647346143",
+        "average_precision": "0.05591695521864359",
+        "roc_auc": "0.868386436714411",
+        "mean_predicted_probability": "0.01011648747303781"
+      },
+      {
+        "model": "p_model1",
+        "n_test": "1255",
+        "test_events": "11",
+        "event_prevalence": "0.008764940239043825",
+        "brier_score": "0.008777485488983936",
+        "average_precision": "0.04593945120143698",
+        "roc_auc": "0.8773384975153464",
+        "mean_predicted_probability": "0.00846962853174711"
+      },
+      {
+        "model": "p_model3",
+        "n_test": "1255",
+        "test_events": "11",
+        "event_prevalence": "0.008764940239043825",
+        "brier_score": "0.008596015070722012",
+        "average_precision": "0.05956501628564498",
+        "roc_auc": "0.8841712949429992",
+        "mean_predicted_probability": "0.009432236687171032"
+      }
+    ]
+  },
+  "per_case_confirmatory_tests": {
+    "primary": [
+      {
+        "model": "p_sp500_only",
+        "benchmark": "p_fixed",
+        "n_test": "1255",
+        "test_events": "40",
+        "bs_model": "0.02995525605641278",
+        "bs_benchmark": "0.03109167077594069",
+        "delta_bs": "0.001136414719527912",
+        "brier_skill_score": "0.03655045519159716",
+        "ci_lower": "-4.122167123810045e-05",
+        "ci_upper": "0.002482987028694505",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      },
+      {
+        "model": "p_sp500_only",
+        "benchmark": "p_expanding",
+        "n_test": "1255",
+        "test_events": "40",
+        "bs_model": "0.02995525605641278",
+        "bs_benchmark": "0.03101002599493387",
+        "delta_bs": "0.001054769938521095",
+        "brier_skill_score": "0.0340138359991512",
+        "ci_lower": "-0.0001345872608833347",
+        "ci_upper": "0.00248854039801267",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      },
+      {
+        "model": "p_model1",
+        "benchmark": "p_fixed",
+        "n_test": "1255",
+        "test_events": "40",
+        "bs_model": "0.02986665521691968",
+        "bs_benchmark": "0.03109167077594069",
+        "delta_bs": "0.001225015559021006",
+        "brier_skill_score": "0.03940011998226056",
+        "ci_lower": "0.0004299337309555135",
+        "ci_upper": "0.002141467728312183",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "True"
+      },
+      {
+        "model": "p_model1",
+        "benchmark": "p_expanding",
+        "n_test": "1255",
+        "test_events": "40",
+        "bs_model": "0.02986665521691968",
+        "bs_benchmark": "0.03101002599493387",
+        "delta_bs": "0.001143370778014189",
+        "brier_skill_score": "0.03687100353288908",
+        "ci_lower": "0.0003122892750619865",
+        "ci_upper": "0.002096483751709097",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "True"
+      },
+      {
+        "model": "p_model3",
+        "benchmark": "p_fixed",
+        "n_test": "1255",
+        "test_events": "40",
+        "bs_model": "0.0296667596670629",
+        "bs_benchmark": "0.03109167077594069",
+        "delta_bs": "0.001424911108877786",
+        "brier_skill_score": "0.04582935150530443",
+        "ci_lower": "0.0004265182773546252",
+        "ci_upper": "0.002554339222423325",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "True"
+      },
+      {
+        "model": "p_model3",
+        "benchmark": "p_expanding",
+        "n_test": "1255",
+        "test_events": "40",
+        "bs_model": "0.0296667596670629",
+        "bs_benchmark": "0.03101002599493387",
+        "delta_bs": "0.001343266327870969",
+        "brier_skill_score": "0.04331716226521121",
+        "ci_lower": "0.0003235720943426242",
+        "ci_upper": "0.00253078590694821",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "True"
+      },
+      {
+        "model": "p_model3",
+        "benchmark": "p_sp500_only",
+        "n_test": "1255",
+        "test_events": "40",
+        "bs_model": "0.0296667596670629",
+        "bs_benchmark": "0.02995525605641278",
+        "delta_bs": "0.0002884963893498745",
+        "brier_skill_score": "0.009630910475496135",
+        "ci_lower": "-0.000374281572166192",
+        "ci_upper": "0.001071802713560246",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      }
+    ],
+    "robustness_m15": [
+      {
+        "model": "p_sp500_only",
+        "benchmark": "p_fixed",
+        "n_test": "1255",
+        "test_events": "82",
+        "bs_model": "0.05956273508625456",
+        "bs_benchmark": "0.06143343643472997",
+        "delta_bs": "0.001870701348475404",
+        "brier_skill_score": "0.03045086612504466",
+        "ci_lower": "-2.804710139688992e-05",
+        "ci_upper": "0.003677939700254432",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      },
+      {
+        "model": "p_sp500_only",
+        "benchmark": "p_expanding",
+        "n_test": "1255",
+        "test_events": "82",
+        "bs_model": "0.05956273508625456",
+        "bs_benchmark": "0.06123589158833849",
+        "delta_bs": "0.001673156502083925",
+        "brier_skill_score": "0.0273231344998095",
+        "ci_lower": "-0.0002105377040716388",
+        "ci_upper": "0.003600147659981682",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      },
+      {
+        "model": "p_model1",
+        "benchmark": "p_fixed",
+        "n_test": "1255",
+        "test_events": "82",
+        "bs_model": "0.05903651179297971",
+        "bs_benchmark": "0.06143343643472997",
+        "delta_bs": "0.002396924641750259",
+        "brier_skill_score": "0.03901661344139318",
+        "ci_lower": "0.0006150300357808911",
+        "ci_upper": "0.004506030948342855",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "True"
+      },
+      {
+        "model": "p_model1",
+        "benchmark": "p_expanding",
+        "n_test": "1255",
+        "test_events": "82",
+        "bs_model": "0.05903651179297971",
+        "bs_benchmark": "0.06123589158833849",
+        "delta_bs": "0.00219937979535878",
+        "brier_skill_score": "0.03591651461767265",
+        "ci_lower": "0.0003611826487667366",
+        "ci_upper": "0.004441936623000874",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "True"
+      },
+      {
+        "model": "p_model3",
+        "benchmark": "p_fixed",
+        "n_test": "1255",
+        "test_events": "82",
+        "bs_model": "0.05886778196558411",
+        "bs_benchmark": "0.06143343643472997",
+        "delta_bs": "0.002565654469145855",
+        "brier_skill_score": "0.04176316055299523",
+        "ci_lower": "0.0007391967268288096",
+        "ci_upper": "0.004787622580127137",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "True"
+      },
+      {
+        "model": "p_model3",
+        "benchmark": "p_expanding",
+        "n_test": "1255",
+        "test_events": "82",
+        "bs_model": "0.05886778196558411",
+        "bs_benchmark": "0.06123589158833849",
+        "delta_bs": "0.002368109622754376",
+        "brier_skill_score": "0.03867192199427938",
+        "ci_lower": "0.000476690249749488",
+        "ci_upper": "0.004728012464355931",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "True"
+      },
+      {
+        "model": "p_model3",
+        "benchmark": "p_sp500_only",
+        "n_test": "1255",
+        "test_events": "82",
+        "bs_model": "0.05886778196558411",
+        "bs_benchmark": "0.05956273508625456",
+        "delta_bs": "0.000694953120670451",
+        "brier_skill_score": "0.01166758241816912",
+        "ci_lower": "-0.0002980187871510733",
+        "ci_upper": "0.001850036908703799",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      }
+    ],
+    "robustness_m30": [
+      {
+        "model": "p_sp500_only",
+        "benchmark": "p_fixed",
+        "n_test": "1255",
+        "test_events": "11",
+        "bs_model": "0.008531572647346143",
+        "bs_benchmark": "0.00874023111626146",
+        "delta_bs": "0.0002086584689153168",
+        "brier_skill_score": "0.02387333540037651",
+        "ci_lower": "-0.0001554376837023654",
+        "ci_upper": "0.000616018379295346",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      },
+      {
+        "model": "p_sp500_only",
+        "benchmark": "p_expanding",
+        "n_test": "1255",
+        "test_events": "11",
+        "bs_model": "0.008531572647346143",
+        "bs_benchmark": "0.008735959556386256",
+        "delta_bs": "0.0002043869090401131",
+        "brier_skill_score": "0.02339604570292453",
+        "ci_lower": "-0.000161891483469797",
+        "ci_upper": "0.0006193619477047057",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      },
+      {
+        "model": "p_model1",
+        "benchmark": "p_fixed",
+        "n_test": "1255",
+        "test_events": "11",
+        "bs_model": "0.008777485488983936",
+        "bs_benchmark": "0.00874023111626146",
+        "delta_bs": "-3.72543727224766e-05",
+        "brier_skill_score": "-0.004262401328628984",
+        "ci_lower": "-0.0003745149821963741",
+        "ci_upper": "0.0001639803483682768",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      },
+      {
+        "model": "p_model1",
+        "benchmark": "p_expanding",
+        "n_test": "1255",
+        "test_events": "11",
+        "bs_model": "0.008777485488983936",
+        "bs_benchmark": "0.008735959556386256",
+        "delta_bs": "-4.152593259768023e-05",
+        "brier_skill_score": "-0.004753448356720424",
+        "ci_lower": "-0.0003696004627954693",
+        "ci_upper": "0.0001544287019288109",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      },
+      {
+        "model": "p_model3",
+        "benchmark": "p_fixed",
+        "n_test": "1255",
+        "test_events": "11",
+        "bs_model": "0.008596015070722012",
+        "bs_benchmark": "0.00874023111626146",
+        "delta_bs": "0.000144216045539448",
+        "brier_skill_score": "0.01650025538468081",
+        "ci_lower": "-0.0001648960535182163",
+        "ci_upper": "0.0005135666376834211",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      },
+      {
+        "model": "p_model3",
+        "benchmark": "p_expanding",
+        "n_test": "1255",
+        "test_events": "11",
+        "bs_model": "0.008596015070722012",
+        "bs_benchmark": "0.008735959556386256",
+        "delta_bs": "0.0001399444856642444",
+        "brier_skill_score": "0.0160193605248482",
+        "ci_lower": "-0.0001746222792427724",
+        "ci_upper": "0.0005228832963884304",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      },
+      {
+        "model": "p_model3",
+        "benchmark": "p_sp500_only",
+        "n_test": "1255",
+        "test_events": "11",
+        "bs_model": "0.008596015070722012",
+        "bs_benchmark": "0.008531572647346143",
+        "delta_bs": "-6.444242337586871e-05",
+        "brier_skill_score": "-0.00755340498634971",
+        "ci_lower": "-0.0002831856872819871",
+        "ci_upper": "0.0001825152692119098",
+        "bootstrap_valid": "2000",
+        "bootstrap_block_length": "20",
+        "bootstrap_seed": "20595",
+        "passed": "False"
+      }
+    ]
+  },
+  "per_case_alert_threshold_performance": {
+    "primary": [
+      {
+        "model": "model1",
+        "frozen_threshold": "0.1246440830789679",
+        "rule": "p >= threshold (frozen, validation-selected)",
+        "n_test": "1255",
+        "test_events": "40",
+        "n_alerted": "33",
+        "true_positives": "4",
+        "precision": "0.1212121212121212",
+        "recall": "0.1"
+      },
+      {
+        "model": "model3",
+        "frozen_threshold": "0.1618554851201942",
+        "rule": "p >= threshold (frozen, validation-selected)",
+        "n_test": "1255",
+        "test_events": "40",
+        "n_alerted": "7",
+        "true_positives": "2",
+        "precision": "0.2857142857142857",
+        "recall": "0.05"
+      },
+      {
+        "model": "sp500_only",
+        "frozen_threshold": "0.1248866418128601",
+        "rule": "p >= threshold (frozen, validation-selected)",
+        "n_test": "1255",
+        "test_events": "40",
+        "n_alerted": "60",
+        "true_positives": "7",
+        "precision": "0.1166666666666667",
+        "recall": "0.175"
+      }
+    ],
+    "robustness_m15": [
+      {
+        "model": "model1",
+        "frozen_threshold": "0.1779167570742098",
+        "rule": "p >= threshold (frozen, validation-selected)",
+        "n_test": "1255",
+        "test_events": "82",
+        "n_alerted": "56",
+        "true_positives": "10",
+        "precision": "0.1785714285714286",
+        "recall": "0.1219512195121951"
+      },
+      {
+        "model": "model3",
+        "frozen_threshold": "0.1357700494494005",
+        "rule": "p >= threshold (frozen, validation-selected)",
+        "n_test": "1255",
+        "test_events": "82",
+        "n_alerted": "198",
+        "true_positives": "25",
+        "precision": "0.1262626262626263",
+        "recall": "0.3048780487804878"
+      },
+      {
+        "model": "sp500_only",
+        "frozen_threshold": "0.1931641742564662",
+        "rule": "p >= threshold (frozen, validation-selected)",
+        "n_test": "1255",
+        "test_events": "82",
+        "n_alerted": "18",
+        "true_positives": "3",
+        "precision": "0.1666666666666667",
+        "recall": "0.03658536585365853"
+      }
+    ],
+    "robustness_m30": [
+      {
+        "model": "model1",
+        "frozen_threshold": "0.2458396082174159",
+        "rule": "p >= threshold (frozen, validation-selected)",
+        "n_test": "1255",
+        "test_events": "11",
+        "n_alerted": "2",
+        "true_positives": "0",
+        "precision": "0",
+        "recall": "0"
+      },
+      {
+        "model": "model3",
+        "frozen_threshold": "0.1647005522594438",
+        "rule": "p >= threshold (frozen, validation-selected)",
+        "n_test": "1255",
+        "test_events": "11",
+        "n_alerted": "3",
+        "true_positives": "0",
+        "precision": "0",
+        "recall": "0"
+      },
+      {
+        "model": "sp500_only",
+        "frozen_threshold": "0.104578095746638",
+        "rule": "p >= threshold (frozen, validation-selected)",
+        "n_test": "1255",
+        "test_events": "11",
+        "n_alerted": "11",
+        "true_positives": "1",
+        "precision": "0.09090909090909091",
+        "recall": "0.09090909090909091"
+      }
+    ]
+  },
+  "case_summaries": [
+    {
+      "label": "20",
+      "threshold": -0.02,
+      "target_column": "y_true",
+      "role": "PRIMARY",
+      "risk_edges_source": "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_freeze_20261117_170113\\bundle\\results\\agent_a\\artifacts\\threshold_-2_0pct\\selected_config.json",
+      "risk_bin_assignment": "right-on-ties (bisect_right); upper edge closed",
+      "frozen_edge_verification": "engine-computed validation quantiles equal the bundle's frozen per-model cut points",
+      "empty_test_bins": {
+        "p_fixed": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "p_model1": [
+          "1"
+        ]
+      },
+      "p_fixed_bin_note": "constant p_fixed assigns every test row to bin 5 (degenerate but correct); reported as diagnostic only",
+      "alert_threshold_rule": "p >= frozen validation-selected threshold",
+      "csv_validator": "PASS",
+      "summary": {
+        "run_id": "agent_a",
+        "sha256_frozen": "6534332c48a270cd3ec693ea89a0b6394b1cd453a267a75b91fc7cfc617c5b96",
+        "n_train": 4004,
+        "n_test": 1255,
+        "test_events": 40,
+        "fixed_baseline": 0.0472027972027972,
+        "method": "paired overlapping moving-block bootstrap",
+        "block_length": 20,
+        "resamples": 2000,
+        "seed": 20595,
+        "risk_bins_complete": true,
+        "test_access_limitation": "Hash alone cannot prove analyst was denied test outcomes.",
+        "strong_H1_support": false
+      }
+    },
+    {
+      "label": "15",
+      "threshold": -0.015,
+      "target_column": "y15",
+      "role": "ROBUSTNESS ONLY",
+      "risk_edges_source": "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_freeze_20261117_170113\\bundle\\results\\agent_a\\artifacts\\threshold_-1_5pct\\selected_config.json",
+      "risk_bin_assignment": "right-on-ties (bisect_right); upper edge closed",
+      "frozen_edge_verification": "engine-computed validation quantiles equal the bundle's frozen per-model cut points",
+      "empty_test_bins": {
+        "p_fixed": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "p_expanding": [
+          "5"
+        ]
+      },
+      "p_fixed_bin_note": "constant p_fixed assigns every test row to bin 5 (degenerate but correct); reported as diagnostic only",
+      "alert_threshold_rule": "p >= frozen validation-selected threshold",
+      "csv_validator": "PASS",
+      "summary": {
+        "run_id": "agent_a",
+        "sha256_frozen": "549af247a059a28f95b7a506df4482ba581ceb14f5f72c84f6d4fc6a23bb612f",
+        "n_train": 4004,
+        "n_test": 1255,
+        "test_events": 82,
+        "fixed_baseline": 0.08441558441558442,
+        "method": "paired overlapping moving-block bootstrap",
+        "block_length": 20,
+        "resamples": 2000,
+        "seed": 20595,
+        "risk_bins_complete": true,
+        "test_access_limitation": "Hash alone cannot prove analyst was denied test outcomes.",
+        "strong_H1_support": false
+      }
+    },
+    {
+      "label": "30",
+      "threshold": -0.03,
+      "target_column": "y30",
+      "role": "ROBUSTNESS ONLY",
+      "risk_edges_source": "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_a_freeze_20261117_170113\\bundle\\results\\agent_a\\artifacts\\threshold_-3_0pct\\selected_config.json",
+      "risk_bin_assignment": "right-on-ties (bisect_right); upper edge closed",
+      "frozen_edge_verification": "engine-computed validation quantiles equal the bundle's frozen per-model cut points",
+      "empty_test_bins": {
+        "p_fixed": [
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "p_expanding": [
+          "1",
+          "2"
+        ],
+        "p_model1": [
+          "1",
+          "2"
+        ]
+      },
+      "p_fixed_bin_note": "constant p_fixed assigns every test row to bin 5 (degenerate but correct); reported as diagnostic only",
+      "alert_threshold_rule": "p >= frozen validation-selected threshold",
+      "csv_validator": "PASS",
+      "summary": {
+        "run_id": "agent_a",
+        "sha256_frozen": "84153806e9f03f3c24eeec6baa97aa027dae6c1b10c98bdd036b632eadec9f9f",
+        "n_train": 4004,
+        "n_test": 1255,
+        "test_events": 11,
+        "fixed_baseline": 0.015984015984015984,
+        "method": "paired overlapping moving-block bootstrap",
+        "block_length": 20,
+        "resamples": 2000,
+        "seed": 20595,
+        "risk_bins_complete": true,
+        "test_access_limitation": "Hash alone cannot prove analyst was denied test outcomes.",
+        "strong_H1_support": false
+      }
+    }
+  ],
+  "generated_file_sha256": {
+    "archive/evaluate.py": "253cac6975fa9da9fada93e782a717229d4e14b9def1d7f78cae2887ff93380a",
+    "archive/evaluate_workflow_frozen_workflow_reference.py": "b9a2b35726569d531e97e058ab7b13adcf1197bd6e69e717e0f3ff7b1776288b",
+    "archive/validate_predictions.py": "b13d98e7079ce8a9c313618360a9776c3c8ec92fc1ff7606e2935f0ee7ce7e32",
+    "evaluate_agent_a_frozen.py": "75fa47b81b83b3f00e15141f645e32bd3f400ef1770929f4dc6ca0a449397a3d",
+    "evaluation_execution_record.json": "887febfd6d59314a57ad9780b58b568eeb60d1598ad56c8e92ef68ad2aab1dde",
+    "primary/alert_threshold_performance.csv": "51f14de5390b62c36e5f150984ae94a5ed36b0ddae3dfb974e0d642d2d1ad12b",
+    "primary/confirmatory_tests.csv": "bf63eb042c30ba2a0bd6d0e60bb216e84f3948d3cb529d2bc22dd855cedc8022",
+    "primary/console_log.txt": "dc34bad1a2b5fb81cee23194838f6d50714b5ab747296ab3c8cc78c4f598e931",
+    "primary/evaluation_manifest.json": "ac8cd1aaca74420196c260524da4e45abcc9b6d7dedb4207986972cfe05a6920",
+    "primary/figures/calibration_p_expanding.png": "8479f2b5962afcdd2b78757ef4ef66f9b5fead570d516a25776f84d93bebcd91",
+    "primary/figures/calibration_p_fixed.png": "211b757b1076296e0fa2b4c19ff43c6c41f2e4b195c517a27f4eb27250a5cf95",
+    "primary/figures/calibration_p_model1.png": "45ec6e191629358b40b11cb134f6b39504f5e438cf7d2e544ddc91d2a6f1cb5e",
+    "primary/figures/calibration_p_model3.png": "d6e6b2a58f10399d30afc03f3e629fe2f215a19389e9b19a91cd31bdc169bc77",
+    "primary/figures/calibration_p_sp500_only.png": "093c757342eef64233a46e98799ee4f8808bc9c998f993dc42c7606648c728f4",
+    "primary/metrics.csv": "95ec28dd212441aa753c85c9b7af52d668d5591d6cd0e6d1808e6b58780d1948",
+    "primary/predictions.csv": "c4ff19ef1441b5a002b5052fda4df12c44661c159959206b792c4b5ecb77dd7a",
+    "primary/risk_bins.csv": "a606e0b645b09beada58ad97d40663bcad388e445a3b7b4f46b443d2b2bd0a48",
+    "primary/threshold_context.json": "2e2ce1d5622b07f11cacd7182c9c96268238f2014dcb180e512d4c681f49b0d4",
+    "robustness_m15/alert_threshold_performance.csv": "c8d55ddaa8893e3ebca448033f48e800131e41b241c8532e46ed179dcb8d3fba",
+    "robustness_m15/confirmatory_tests.csv": "107206f38a903f325762842ca0eed420f3287ae0576533bcf4311a8db028d28a",
+    "robustness_m15/console_log.txt": "8b336e92f5f413db22a3768cf896a5152780d12df8ed288013ff440c58d6bd98",
+    "robustness_m15/evaluation_manifest.json": "a67dfa713dee9738c01b0cafa0acabd2a69a788c59f920c8d1e289b8aa1129f6",
+    "robustness_m15/figures/calibration_p_expanding.png": "19e22afff8f0a32b16bb74b3b479eeef1147e815d043a7a25db228b7615fec91",
+    "robustness_m15/figures/calibration_p_fixed.png": "77cd2072ddeb63800e53ac242ba2a71fc4b2cf845a7324912e3370c254599e15",
+    "robustness_m15/figures/calibration_p_model1.png": "dd2e3d1c8388957e12eede9db5680d6eaab4025ac852883b66210e1529707f0a",
+    "robustness_m15/figures/calibration_p_model3.png": "37733e9252d4c4ccef8357eee7bd8ebf93837b2d86636c52d2713f642677a13e",
+    "robustness_m15/figures/calibration_p_sp500_only.png": "03b7a178424b17b07f14a30232710331de2ddc1b5e167683233c9b7ff15ee991",
+    "robustness_m15/metrics.csv": "66d4d0fb9f78c49dd8de457c6bdf2e02485f05bd58b87ab0d59584522f7dc389",
+    "robustness_m15/predictions.csv": "19fa7d9daf6771833deef1e58381e233e1f07471c2751ed26f05855a6ba17f23",
+    "robustness_m15/risk_bins.csv": "cf63633a961aad8b2950746e3b5a01a4a5c603662859a9bc7594c3cbee8559e0",
+    "robustness_m15/threshold_context.json": "bda5d797faf6686dc2b0626f773ce96ab86fb6a7cba989c9bc4b37431d675184",
+    "robustness_m30/alert_threshold_performance.csv": "8f7621c42e3d75b21d367b61f56c789e1a62f2a7086cf9a423085ae6f7f995d3",
+    "robustness_m30/confirmatory_tests.csv": "41adae36c56e57cdb2288e5b712443bfc9a2e108662d427353ebdd62a40807d0",
+    "robustness_m30/console_log.txt": "aa904f6ce2f472dbe856861b7fb7cabce97c4b81d48ec3af8740d7c88c6d8d29",
+    "robustness_m30/evaluation_manifest.json": "c2b032f8d30524a551a0adccc24bf1ca46d7781d9842602258b743d06a3cb397",
+    "robustness_m30/figures/calibration_p_expanding.png": "0c68ff4c022307d780e4317063a2894411a356b8fa970589c625251204c9eb91",
+    "robustness_m30/figures/calibration_p_fixed.png": "209b51851bf01a8481f2696ccf3e27d3e964c2b015bb208607b9bf7e1f977d32",
+    "robustness_m30/figures/calibration_p_model1.png": "e137f014098f97c90c3c6fc8397a3842f0a5acdb539c7b542166a00c90f30844",
+    "robustness_m30/figures/calibration_p_model3.png": "099b76502fda3e5eb909bf8e231946bd458029d12b098dbf98c3188875dd81e9",
+    "robustness_m30/figures/calibration_p_sp500_only.png": "c94089f01a688715db8e85abf05b2382a0430b2b7ea87b083ce032dd317206e0",
+    "robustness_m30/metrics.csv": "bf13438987d3d767ccbeef91d72381378cd05f66765567852550bc5adda51d34",
+    "robustness_m30/predictions.csv": "f77fcf6bff27f7c1cc2427136c387974c8377d028709f081d9dfe8c4e3d2d2eb",
+    "robustness_m30/risk_bins.csv": "1cae937ce3a2631a15fc4c67b59bd77d18910d6d3f512a97b9f73a488aaf2ee6",
+    "robustness_m30/threshold_context.json": "12eeab49d87dab2d3336af9f6dbf7bcea45d91644eac40eedc6043cca448ff3e"
+  }
+}

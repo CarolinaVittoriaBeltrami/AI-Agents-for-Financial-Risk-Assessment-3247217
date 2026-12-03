@@ -1,0 +1,46 @@
+{
+  "created_utc": "2026-11-10T17:55:10.547177+00:00",
+  "research_protocol": "plan.md v3.0",
+  "raw_source_hashes_sha256_before_and_after_identical": {
+    "sp500.xls": "cdf569ff50b57f31a5ea15eb14c0447452953d63c9bd4c21b215d652e5f58958",
+    "VIX_History.csv": "89d2c4f6015903fa1c86f0ace7d37393d2eb9fd037183688eb35bdeb25b2f0b7"
+  },
+  "source_rows": {
+    "sp500": 6539,
+    "vix": 9310
+  },
+  "eligibility": {
+    "rows": 6518,
+    "exclusions_from_sp500_feature_dates": {
+      "insufficient_sp500_history": 20,
+      "missing_vix_date": 0,
+      "insufficient_vix_history": 0,
+      "outcome_outside_period": 1
+    }
+  },
+  "partitions": {
+    "train": 4004,
+    "validation": 1259,
+    "test": 1255
+  },
+  "first_last_outcome": [
+    "2000-02-02",
+    "2025-12-31"
+  ],
+  "outputs_sha256": {
+    "analyst_inputs\\INPUTS_README.md": "7a4b059a9c9eb9d0a7b0794c2d8a503f25e227d44cd8272f810d761bd4a8ca01",
+    "analyst_inputs\\sp500_history_to_2020.csv": "09c014045d78ced39b8da76c49a71e2b0ed534574e94f86e7706a0787e3f2ad7",
+    "analyst_inputs\\train_validation.csv": "8cfbba0b43832266ddcfb7c7759641ef987b425775e16d6e2542766a633e1bb5",
+    "analyst_inputs\\vix_history_to_2020.csv": "a784430a9bb4c9dfdd180f61020ea793ae71b9277fb74669d9d95d314f401715",
+    "RESEARCHER_ONLY_DO_NOT_SHARE\\test_features.csv": "cbbaee761bf390ac869e231904d363ac981a8036bb49e47040e84fa5eace9bfe",
+    "RESEARCHER_ONLY_DO_NOT_SHARE\\test_outcomes.csv": "6c6cbb19d21071a40caa9b56b72e110b37ee2c0d213fbca1a21658b71ed0bc2b",
+    "analyst_inputs.zip": "112c4440c9629c0331bf6f31aa3761659219e97b2bcd7c37c165ff636d483de9"
+  },
+  "analyst_zip_contents": [
+    "analyst_inputs/INPUTS_README.md",
+    "analyst_inputs/sp500_history_to_2020.csv",
+    "analyst_inputs/train_validation.csv",
+    "analyst_inputs/vix_history_to_2020.csv"
+  ],
+  "caution": "ZIP packaging does not enforce filesystem access restrictions. Do not give analysts full-period raw S&P prices or full test features before code freeze."
+}

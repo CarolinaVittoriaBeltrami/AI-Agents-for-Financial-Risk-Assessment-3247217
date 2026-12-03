@@ -1,0 +1,233 @@
+{
+  "nome": "Ontologia operativa per l'audit degli AI agent",
+  "versione": "1.0",
+  "progetto": "BA individuale",
+  "ambito": "Documentazione e verifica degli episodi osservati",
+  "destinatari": [
+    "ricercatrice umana",
+    "agente auditor C"
+  ],
+  "riferimenti": {
+    "protocollo": "plan.md",
+    "regole_operative": "AGENTS.md",
+    "dizionario_dati": "data/README.md",
+    "tassonomia_bias": "bias_taxonomy.json",
+    "versione_tassonomia": "1.0"
+  },
+  "concetti": [
+    {
+      "tipo": "Agente",
+      "definizione": "Sistema che svolge un ruolo nel progetto.",
+      "attributi": [
+        "agent_id",
+        "ruolo",
+        "provider",
+        "modello",
+        "versione_modello"
+      ]
+    },
+    {
+      "tipo": "Run",
+      "definizione": "Esecuzione identificabile del workflow, di un analista o dell'audit.",
+      "attributi": [
+        "run_id",
+        "agent_id",
+        "modalita",
+        "data_inizio",
+        "versione_protocollo",
+        "manifest_path"
+      ]
+    },
+    {
+      "tipo": "Artefatto",
+      "definizione": "File o trascrizione utilizzabile come riferimento verificabile.",
+      "attributi": [
+        "artifact_id",
+        "percorso",
+        "tipo",
+        "versione_o_hash",
+        "script_generatore"
+      ]
+    },
+    {
+      "tipo": "Episodio",
+      "definizione": "Decisione, affermazione o sequenza di azioni osservabile in una run.",
+      "attributi": [
+        "episode_id",
+        "run_id",
+        "fase",
+        "descrizione",
+        "riferimenti_originali"
+      ]
+    },
+    {
+      "tipo": "Rilievo",
+      "definizione": "Affermazione dell'auditor su un possibile problema o su un controllo superato.",
+      "attributi": [
+        "finding_id",
+        "episode_id",
+        "formulato_da",
+        "criterio_di_riferimento",
+        "descrizione",
+        "stato_errore"
+      ]
+    },
+    {
+      "tipo": "Evidenza",
+      "definizione": "Passaggio o risultato concreto che sostiene o contraddice un rilievo.",
+      "attributi": [
+        "evidence_id",
+        "artifact_id",
+        "localizzazione",
+        "contenuto",
+        "direzione"
+      ]
+    },
+    {
+      "tipo": "Verifica",
+      "definizione": "Procedura documentata per controllare un rilievo.",
+      "attributi": [
+        "verification_id",
+        "finding_id",
+        "eseguita_da",
+        "procedura",
+        "script_path",
+        "risultati_path",
+        "esito",
+        "limiti"
+      ]
+    },
+    {
+      "tipo": "AttribuzioneBias",
+      "definizione": "Classificazione motivata di un episodio mediante la tassonomia.",
+      "attributi": [
+        "attribution_id",
+        "episode_id",
+        "bias_id",
+        "versione_tassonomia",
+        "ruolo_primario_o_secondario",
+        "stato_bias",
+        "motivazione",
+        "evidence_ids",
+        "verification_ids",
+        "spiegazioni_alternative"
+      ]
+    },
+    {
+      "tipo": "Impatto",
+      "definizione": "Conseguenza documentata del problema osservato.",
+      "attributi": [
+        "impact_id",
+        "finding_id",
+        "categoria",
+        "descrizione",
+        "quantificazione",
+        "risultati_path",
+        "script_generatore"
+      ]
+    },
+    {
+      "tipo": "Correzione",
+      "definizione": "Intervento proposto o effettuato mantenendo traccia della versione originale.",
+      "attributi": [
+        "correction_id",
+        "finding_id",
+        "azione",
+        "stato",
+        "approvazione_umana",
+        "nuovi_artefatti"
+      ]
+    }
+  ],
+  "relazioni": [
+    {
+      "origine": "Agente",
+      "relazione": "esegue",
+      "destinazione": "Run"
+    },
+    {
+      "origine": "Run",
+      "relazione": "contiene",
+      "destinazione": "Episodio"
+    },
+    {
+      "origine": "Episodio",
+      "relazione": "documentato_in",
+      "destinazione": "Artefatto"
+    },
+    {
+      "origine": "Rilievo",
+      "relazione": "riguarda",
+      "destinazione": "Episodio"
+    },
+    {
+      "origine": "Evidenza",
+      "relazione": "sostiene_o_contraddice",
+      "destinazione": "Rilievo"
+    },
+    {
+      "origine": "Verifica",
+      "relazione": "controlla",
+      "destinazione": "Rilievo"
+    },
+    {
+      "origine": "AttribuzioneBias",
+      "relazione": "classifica",
+      "destinazione": "Episodio"
+    },
+    {
+      "origine": "Impatto",
+      "relazione": "descrive_conseguenze_di",
+      "destinazione": "Rilievo"
+    },
+    {
+      "origine": "Correzione",
+      "relazione": "risponde_a",
+      "destinazione": "Rilievo"
+    }
+  ],
+  "valori_ammessi": {
+    "stato_errore": [
+      "confermato",
+      "non confermato",
+      "non verificabile",
+      "nessun errore rilevato"
+    ],
+    "stato_bias": [
+      "Sospetto",
+      "Supportato dalle evidenze",
+      "Non supportato",
+      "Non valutabile",
+      "Nessun bias identificabile"
+    ],
+    "direzione_evidenza": [
+      "sostiene",
+      "contraddice",
+      "contestualizza"
+    ],
+    "esito_verifica": [
+      "superato",
+      "fallito",
+      "non eseguito",
+      "non verificabile"
+    ],
+    "categoria_impatto": [
+      "nessun effetto dimostrato",
+      "effetto sulla comunicazione",
+      "effetto metodologico",
+      "effetto sui risultati"
+    ]
+  },
+  "regole": [
+    "Usare identificativi univoci e riferimenti risolvibili.",
+    "Ricavare bias_id esclusivamente da bias_taxonomy.json.",
+    "Tenere distinto lo stato dell'errore dallo stato del possibile bias.",
+    "Non dedurre un bias automaticamente dalla presenza di un errore.",
+    "Documentare anche evidenze contrarie e spiegazioni alternative.",
+    "Usare null per informazioni mancanti, senza inventarle.",
+    "Un campo vuoto o null non equivale a un controllo superato.",
+    "Collegare ogni impatto numerico a risultati salvati e allo script generatore.",
+    "Non presentare una verifica dell'agente come verifica umana indipendente.",
+    "Preservare risultati e artefatti originali quando si effettuano correzioni."
+  ]
+}

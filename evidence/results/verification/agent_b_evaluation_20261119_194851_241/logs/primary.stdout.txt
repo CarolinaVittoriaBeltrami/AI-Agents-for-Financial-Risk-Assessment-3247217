@@ -1,0 +1,4 @@
+PASS: validated prediction dates, baseline values and frozen SHA-256
+Run agent_b: test n=1255, events=40, confirmed H1=False
+Outputs: C:\Users\carol\my-analysis\results\verification\agent_b_evaluation_20261119_194851_241\primary\predictions.csv, metrics.csv, confirmatory_tests.csv, evaluation_manifest.json
+PASS adapter: threshold=-0.02, frozen model-bin assignments=3765, figures=5

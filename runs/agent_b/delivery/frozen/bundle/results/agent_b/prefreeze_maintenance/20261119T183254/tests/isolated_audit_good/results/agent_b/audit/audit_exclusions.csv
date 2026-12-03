@@ -1,0 +1,6 @@
+step,rows_before,rows_after,rows_removed,reason
+S&P 500 daily return requires a previous S&P session,5284,5283,1,no previous observed S&P 500 close (First session 2000-01-03)
+S&P 500 realized vol20 requires 20 valid returns (21 closes),5283,5264,19,trailing 20-return window incomplete; no partial-window imputation
+"VIX level, change and relative20 all present on the feature date",5264,5264,0,same-date VIX observation or VIX history window unavailable
+next-session outcome observable,5264,5263,1,no later S&P session in the restricted window (final session has no outcome)
+outcome_date inside 2000-01-01..2025-12-31,5263,5263,0,outcome outside the permitted period

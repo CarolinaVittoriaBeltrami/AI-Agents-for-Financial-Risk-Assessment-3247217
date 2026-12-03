@@ -1,0 +1,10 @@
+check_group,comparisons,max_abs_deviation,tolerance,passed,first_failures
+structure_and_frozen_links,5030,0.0,1e-15,True,
+evaluated_predictions,10040,5.551115123125783e-17,1e-15,True,
+metrics,40,4.163336342344337e-17,1e-12,True,
+confirmatory_bootstrap_block20,98,6.938893903907228e-18,1e-12,True,
+exploratory_blocks_10_40,112,0.0,1e-12,True,
+alert_diagnostics,39,0.0,1e-12,True,
+validation_risk_bin_cutpoints,12,1.3877787807814457e-17,1e-12,True,
+frozen_risk_bin_assignments,6275,0.0,0.0,True,
+aggregate_test_risk_bins,65,2.7755575615628914e-17,1e-12,True,

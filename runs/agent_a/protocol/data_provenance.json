@@ -1,0 +1,38 @@
+{
+  "prepared_utc": "2026-11-10T17:55:10.547177+00:00",
+  "research_protocol": "plan.md v3.0",
+  "raw_source_sha256_before_and_after_identical": {
+    "sp500.xls": "cdf569ff50b57f31a5ea15eb14c0447452953d63c9bd4c21b215d652e5f58958",
+    "VIX_History.csv": "89d2c4f6015903fa1c86f0ace7d37393d2eb9fd037183688eb35bdeb25b2f0b7"
+  },
+  "source_rows": {
+    "sp500": 6539,
+    "vix": 9310
+  },
+  "eligibility": {
+    "rows": 6518,
+    "exclusions_from_sp500_feature_dates": {
+      "insufficient_sp500_history": 20,
+      "missing_vix_date": 0,
+      "insufficient_vix_history": 0,
+      "outcome_outside_period": 1
+    }
+  },
+  "partitions": {
+    "train": 4004,
+    "validation": 1259,
+    "test": 1255
+  },
+  "first_last_outcome": [
+    "2000-02-02",
+    "2025-12-31"
+  ],
+  "analyst_inputs": [
+    "analyst_inputs/INPUTS_README.md",
+    "analyst_inputs/sp500_history_to_2020.csv",
+    "analyst_inputs/train_validation.csv",
+    "analyst_inputs/vix_history_to_2020.csv"
+  ],
+  "note": "The raw source files and the test feature matrix are retained by the researcher and are not redistributed in this submission. The hashes above identify the exact sources used for preparation.",
+  "derived_from": "data_access_manifest.json (researcher-only preparation record)"
+}

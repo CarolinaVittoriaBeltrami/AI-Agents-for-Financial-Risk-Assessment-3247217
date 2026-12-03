@@ -1,0 +1,10 @@
+{
+    "executable":  "C:\\Users\\vixagent_b\\vix-agent-b\\.venv\\Scripts\\python.exe",
+    "arguments":  [
+                      "-B",
+                      "-c",
+                      "import importlib.metadata as m, json, platform\nexpected = {\u0027numpy\u0027:\u00272.5.4\u0027,\u0027pandas\u0027:\u00273.1.1\u0027,\u0027scikit-learn\u0027:\u00271.9.1\u0027,\u0027matplotlib\u0027:\u00273.11.2\u0027,\u0027statsmodels\u0027:\u00270.15.0\u0027,\u0027scipy\u0027:\u00271.18.1\u0027,\u0027joblib\u0027:\u00271.6.0\u0027}\nactual = {name: m.version(name) for name in expected}\nif platform.python_version() != \u00273.12.16\u0027 or actual != expected:\n    raise RuntimeError(\u0027Runtime differs from the verified Agent B environment: \u0027 + repr(actual))\nprint(json.dumps({\u0027python\u0027:platform.python_version(),\u0027packages\u0027:actual}))"
+                  ],
+    "working_directory":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\bundle",
+    "started_at":  "2026-11-19T19:30:52.1475847+01:00"
+}

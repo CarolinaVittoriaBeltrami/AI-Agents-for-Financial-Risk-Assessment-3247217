@@ -1,0 +1,17 @@
+{
+    "run_id":  "agent_b",
+    "status":  "ANALYTICAL_RUN_VERIFIED_REGISTERED_AND_ARCHIVED",
+    "completed_at":  "2026-11-22T09:11:12.8876956+01:00",
+    "researcher":  "beltramicv\\carol",
+    "archive":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_closeout_20261122_091105_245\\agent_b_delivery_20261122_091105_245.zip",
+    "archive_sha256":  "29989ACA386F649C29AF5E69FE6173128116F4D69938A6535BC682187C81C176",
+    "files_in_inventory":  331,
+    "human_manifest":  "C:\\Users\\vixagent_b\\vix-agent-b\\results\\agent_b\\run_manifest.md",
+    "human_manifest_sha256":  "81FCBE21E26A38934FD738513A9BDCF2FF97ED58CEE1C811DC6ACA23DB090136",
+    "historical_byte_prefix_preserved":  true,
+    "frozen_artifacts_unchanged":  190,
+    "independent_evaluation":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241",
+    "primary_h1_supported":  false,
+    "code_models_refit_during_closeout":  false,
+    "publication_status":  "NOT_PERFORMED_BY_THIS_SCRIPT"
+}

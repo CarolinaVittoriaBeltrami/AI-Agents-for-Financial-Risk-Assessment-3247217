@@ -1,0 +1,51 @@
+test,passed,detail
+alert_synthetic_classification_at_0.8,True,tp=2 fp=2 fn=1
+alert_synthetic_f1_at_0.8_is_4_over_7,True,f1=0.571428571429 (4/7=0.571428571429)
+alert_synthetic_selects_0.8,True,threshold=0.8 f1=0.571429
+alert_synthetic_no_forbidden_0.6,True,the old cumulative-prefix helper selected 0.6
+alert_tie_block_metric_is_reachable,True,reported=0.5 recomputed=0.500000 at thr=0.8
+alert_model3_primary_f1_matches_confusion,True,reported=0.31068 exact=0.310679612 (32/103)
+alert_model3_primary_is_32_over_103,True,f1=0.31068 (32/103=0.310679612)
+alert_all_saved_metrics_reachable,True,9 model-threshold pairs consistent
+frozen_strict_rejects_validation_dates,True,outcome_date before 2021-01-01 is not a test-period outcome (first: 2016-01-04); use --allow-non-test-dates only for mechanics tests
+frozen_rejected_run_writes_no_file,True,exists=False
+frozen_accepts_2020-12-31_feature_and_2021_outcome,True,completed
+frozen_boundary_output_has_contract_columns,True,"feature_date,outcome_date,p_fixed,p_sp500_only,p_model1,p_model3"
+frozen_boundary_output_has_no_outcome_or_expanding,True,no y_true / p_expanding
+frozen_rejects_future_even_in_mechanics_mode,True,outcome_date after 2025-12-31 is not permitted (first: 2026-01-05)
+frozen_refuses_existing_output,True,primary output already exists and will not be overwritten: results\agent_b\prefreeze_maintenance\20261119T183254\tests\contract_scratch\existing_output.csv
+frozen_existing_output_unchanged,True,content intact
+frozen_rejects_output_aliasing_input,True,path alias detected: primary output and input features resolve to the same file (results\agent_b\prefreeze_maintenance\20261119T183254\tests\contract_scratch\features_boundary.csv)
+frozen_rejects_risk_bins_aliasing_input,True,path alias detected: risk-bin output and input features resolve to the same file (results\agent_b\prefreeze_maintenance\20261119T183254\tests\contract_scratch\features_boundary.csv)
+frozen_rejects_output_aliasing_risk_bins_output,True,path alias detected: risk-bin output and primary output resolve to the same file (results\agent_b\prefreeze_maintenance\20261119T183254\tests\contract_scratch\same.csv)
+frozen_rejects_unsupported_threshold,True,"unsupported threshold -0.0123; expected one of [-0.03, -0.02, -0.015]"
+frozen_rejects_missing_column,True,"input schema mismatch: missing=['vix_close_t'], unexpected=[], expected exactly ['feature_date', 'outcome_date', 'vix_close_t', 'vix_change_t', 'vix_relative20_t', 'sp500_return_t', 'sp500_realized_vol20_t']"
+frozen_rejects_extra_column,True,"input schema mismatch: missing=[], unexpected=['unexpected_feature'], expected exactly ['feature_date', 'outcome_date', 'vix_close_t', 'vix_change_t', 'vix_relative20_t', 'sp500_return_t', 'sp500_realized_vol20_t']"
+frozen_rejects_outcome_column,True,"input schema mismatch: missing=[], unexpected=['y_true'], expected exactly ['feature_date', 'outcome_date', 'vix_close_t', 'vix_change_t', 'vix_relative20_t', 'sp500_return_t', 'sp500_realized_vol20_t']"
+frozen_rejects_empty_file,True,input feature file is empty: results\agent_b\prefreeze_maintenance\20261119T183254\tests\contract_scratch\features_empty.csv
+frozen_rejects_header_only_file,True,input feature file contains no rows
+frozen_rejects_duplicate_column_names,True,duplicate column names in input: ['sp500_realized_vol20_t']
+frozen_rejects_infinite_feature,True,column vix_change_t contains non-finite values (inf/-inf)
+frozen_rejects_missing_feature_value,True,column vix_change_t has 12 non-numeric or missing value(s)
+frozen_rejects_non_numeric_feature,True,column vix_change_t has 12 non-numeric or missing value(s)
+frozen_rejects_duplicate_feature_date,True,duplicate feature_date values in input
+frozen_rejects_feature_date_not_before_outcome,True,12 row(s) where feature_date is not before outcome_date
+frozen_rejects_output_aliasing_frozen_config,True,path alias detected: frozen configuration and primary output resolve to the same file (C:\Users\vixagent_b\vix-agent-b\results\agent_b\pipeline_config.json)
+frozen_rejects_output_aliasing_frozen_model,True,path alias detected: frozen artefact p_model3 and primary output resolve to the same file (C:\Users\vixagent_b\vix-agent-b\results\agent_b\models\model3.joblib)
+frozen_rejects_output_aliasing_frozen_risk_bins,True,path alias detected: frozen risk bins and primary output resolve to the same file (C:\Users\vixagent_b\vix-agent-b\results\agent_b\risk_bins_frozen.json)
+audit_good_frame_passes,True,no failures
+audit_good_alignment_passes,True,no failures
+audit_detects_duplicate_date_pair,True,"duplicate_date_pair,duplicate_feature_date,duplicate_outcome_date,unsorted_outcome_date"
+audit_detects_missing_column,True,missing_columns
+audit_detects_non_finite_feature,True,non_finite_feature
+audit_detects_illegal_partition,True,illegal_partition
+audit_detects_non_binary_target,True,non_binary_target
+audit_detects_empty_frame,True,empty_frame
+audit_detects_date_pair_only_in_package,True,date_pairs_only_in_package
+audit_detects_date_pair_only_in_recomputation,True,date_pairs_only_in_recomputation
+audit_detects_feature_discrepancy,True,feature_discrepancy
+audit_detects_target_mismatch,True,target_mismatch
+audit_detects_partition_mismatch,True,partition_mismatch
+audit_integration_clean_inputs_pass,True,exit=0; Audit complete. Artefacts in results/agent_b/audit/
+audit_integration_duplicate_package_aborts_before_derived_write,True,"exit=1; checks=['duplicate_date_pair', 'duplicate_feature_date', 'duplicate_outcome_date', 'unsorted_outcome_date']"
+build_dataset_aborts_on_bad_package_before_write,True,exit=1; failure evidence=True

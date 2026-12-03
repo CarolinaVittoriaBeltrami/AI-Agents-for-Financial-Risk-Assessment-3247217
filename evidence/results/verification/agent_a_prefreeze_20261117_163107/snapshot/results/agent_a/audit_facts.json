@@ -1,0 +1,89 @@
+{
+  "seed": 20595,
+  "sp500_header_rows": [
+    "Price,Adj Close,Close,High,Low,Open,Volume",
+    "Ticker,^GSPC,^GSPC,^GSPC,^GSPC,^GSPC,^GSPC",
+    "Date,,,,,,"
+  ],
+  "sp500_rows_raw": 5284,
+  "sp500_rows_clean": 5284,
+  "sp500_duplicate_dates": 0,
+  "sp500_dates_monotonic": true,
+  "sp500_nonpositive_closes": 0,
+  "sp500_min_date": "2000-01-03",
+  "sp500_max_date": "2020-12-31",
+  "sp500_missing_close": 0,
+  "vix_columns_raw": [
+    "DATE",
+    "OPEN",
+    "HIGH",
+    "LOW",
+    "CLOSE"
+  ],
+  "vix_rows_raw": 7809,
+  "vix_rows_clean": 7809,
+  "vix_duplicate_dates": 0,
+  "vix_dates_monotonic": true,
+  "vix_nonpositive_closes": 0,
+  "vix_min_date": "1990-01-02",
+  "vix_max_date": "2020-12-31",
+  "vix_missing_close": 0,
+  "vix_pre2000_rows": 2524,
+  "vix_ohlc_anomalies_total_restricted": 47,
+  "vix_ohlc_anomalies_2000_2020": 4,
+  "vix_ohlc_anomaly_dates_2000_2020": [
+    "2002-09-11",
+    "2004-10-26",
+    "2004-11-08",
+    "2006-02-08"
+  ],
+  "sp_dates_without_vix": 0,
+  "sp_dates_without_vix_list": [],
+  "first_eligible_feature_date": "2000-02-01",
+  "last_eligible_feature_date_restricted": "2020-12-30",
+  "supplied_rows": 5263,
+  "supplied_duplicate_outcome_dates": 0,
+  "supplied_partition_counts": {
+    "train": 4004,
+    "validation": 1259
+  },
+  "merge_supplied_vs_reconstructed": {
+    "both": 5263,
+    "left_only": 0,
+    "right_only": 0
+  },
+  "max_abs_feature_deviation": {
+    "vix_close_t": 0.0,
+    "vix_change_t": 0.0,
+    "vix_relative20_t": 4.440892098500626e-16,
+    "sp500_return_t": 0.0,
+    "sp500_realized_vol20_t": 1.2750217548429532e-16
+  },
+  "y_true_matches": 5263,
+  "y_true_mismatches": 0,
+  "outcome_date_matches": 5263,
+  "outcome_date_mismatches": 0,
+  "reconstructed_only_rows": 0,
+  "supplied_only_rows": 0,
+  "supplied_only_feature_dates": [],
+  "supplied_partition_assignments_correct": 5263,
+  "common_sample_feature_deviation": {
+    "vix_close_t": 0.0,
+    "vix_change_t": 0.0,
+    "vix_relative20_t": 4.440892098500626e-16,
+    "sp500_return_t": 0.0,
+    "sp500_realized_vol20_t": 1.2750217548429532e-16
+  },
+  "common_sample_rows": 5263,
+  "robustness_sample_rows": 5263,
+  "common_sample_train_rows": 4004,
+  "common_sample_validation_rows": 1259,
+  "train_events_y2": 189,
+  "validation_events_y2": 50,
+  "train_event_rate_y2": 0.0472027972027972,
+  "validation_event_rate_y2": 0.03971405877680699,
+  "train_events_y15": 338,
+  "train_events_y30": 64,
+  "validation_events_y15": 79,
+  "validation_events_y30": 22
+}
