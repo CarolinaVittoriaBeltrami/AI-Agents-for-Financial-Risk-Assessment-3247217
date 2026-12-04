@@ -34,14 +34,31 @@ from datetime import date, datetime
 from importlib import metadata
 from pathlib import Path
 
-FREEZE_DIR = Path(r"C:\Users\carol\my-analysis\results\verification\agent_a_freeze_20261117_170113")
+# Curated-layout path adaptation (2026-12-05): historical absolute paths are
+# replaced by curated-layout locations with environment overrides. Only path
+# resolution changed; no evaluation logic was modified. This file is not
+# byte-identical to its historical source. See code/README.md.
+# - VIX_AGENT_A_FREEZE_DIR: freeze directory holding bundle/ plus the freeze
+#   records; rebuild it from the curated tree with
+#   code/verification/materialize_agent_a_bundle.py (default below points at
+#   the curated freeze records, whose bundle/ subdirectory the materializer
+#   creates).
+# - VIX_AGENT_A_PREPARED: the researcher-held prepared-data directory
+#   (data_access_manifest.json); this material is researcher-only and is not
+#   distributed with the curated submission (documented limitation).
+# - VIX_AGENT_A_EVAL_OUT: fresh output root; defaults to local_checks/.
+_REPO = Path(__file__).resolve().parents[3]
+FREEZE_DIR = Path(os.environ.get(
+    "VIX_AGENT_A_FREEZE_DIR",
+    str(_REPO / "local_checks" / "agent_a_freeze_dir")))
 BUNDLE = FREEZE_DIR / "bundle"
-OUT_ROOT = Path(r"C:\Users\carol\my-analysis\results\verification\agent_a_evaluation_20261117_182907")
-PREPARED = Path(r"C:\Users\carol\vix_private_prepared\RESEARCHER_ONLY_DO_NOT_SHARE")
-SP500 = Path(r"C:\Users\carol\my-analysis\data\raw\sp500.xls")
-VIX = Path(r"C:\Users\carol\my-analysis\data\raw\VIX_History.csv")
-ENGINE = Path(r"C:\Users\carol\my-analysis\src\verification\evaluate.py")
-VALIDATOR = Path(r"C:\Users\carol\my-analysis\src\verification\validate_predictions.py")
+OUT_ROOT = Path(os.environ.get(
+    "VIX_AGENT_A_EVAL_OUT", str(_REPO / "local_checks" / "agent_a_evaluation")))
+PREPARED = Path(os.environ["VIX_AGENT_A_PREPARED"])
+SP500 = _REPO / "data" / "raw" / "sp500.xls"
+VIX = _REPO / "data" / "raw" / "VIX_History.csv"
+ENGINE = _REPO / "code" / "workflow" / "verification" / "evaluate.py"
+VALIDATOR = _REPO / "code" / "workflow" / "verification" / "validate_predictions.py"
 MANIFEST = FREEZE_DIR / "hash_manifest.csv"
 MANIFEST_DIGEST = "8985973f63d4cd7db8d310abefc832940c8d9a9b3e2a1781fef5f11095f67cdb"
 FREEZE_RECORD = FREEZE_DIR / "freeze_record.json"

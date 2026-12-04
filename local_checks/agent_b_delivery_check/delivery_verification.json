@@ -1,0 +1,17 @@
+{
+  "delivery_root": "C:\\Users\\carol\\final_submission_3247217\\repo\\local_checks\\agent_b_delivery",
+  "inventory_rows": 331,
+  "files_on_disk_excluding_inventory_csv": 331,
+  "matched_ok": 331,
+  "missing": 0,
+  "sha_mismatches": 0,
+  "size_mismatches": 0,
+  "extra_files_not_in_inventory": [],
+  "run_manifest_byte_prefix": {
+    "before_bytes": 5019,
+    "after_bytes": 6420,
+    "prefix_preserved": true,
+    "appended_bytes": 1401
+  },
+  "passed": true
+}

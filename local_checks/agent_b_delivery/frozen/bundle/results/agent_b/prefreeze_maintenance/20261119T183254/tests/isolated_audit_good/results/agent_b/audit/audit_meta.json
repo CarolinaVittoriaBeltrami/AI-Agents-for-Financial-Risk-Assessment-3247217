@@ -1,0 +1,19 @@
+{
+  "run_id": "agent_b",
+  "stage": "data_audit",
+  "seed": 20595,
+  "tolerance": 1e-09,
+  "files_read": [
+    "analyst_inputs/sp500_history_to_2020.csv",
+    "analyst_inputs/vix_history_to_2020.csv",
+    "analyst_inputs/train_validation.csv"
+  ],
+  "files_written": [
+    "data/derived/agent_b/features_all_restricted_sessions.csv",
+    "data/derived/agent_b/eligible_common_sample.csv",
+    "results/agent_b/audit/audit_summary.csv",
+    "results/agent_b/audit/audit_exclusions.csv",
+    "results/agent_b/audit/audit_feature_comparison.csv",
+    "results/agent_b/audit/audit_threshold_event_counts.csv"
+  ]
+}

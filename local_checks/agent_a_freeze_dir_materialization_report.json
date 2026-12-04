@@ -1,0 +1,14 @@
+{
+  "baseline_commit": "1cfc0aa6f642fc022d15f424b3b8d1be3a4cd055",
+  "what": "agent-a-bundle",
+  "files_materialized": 56,
+  "hash_mismatches": 0,
+  "records_copied_from_curated_tree": [
+    "hash_manifest.csv",
+    "freeze_record.json",
+    "prediction_freeze_record.json",
+    "scoring_report.md",
+    "submission_bundle_mapping.csv"
+  ],
+  "output_dir": "C:\\Users\\carol\\final_submission_3247217\\repo\\local_checks\\agent_a_freeze_dir"
+}

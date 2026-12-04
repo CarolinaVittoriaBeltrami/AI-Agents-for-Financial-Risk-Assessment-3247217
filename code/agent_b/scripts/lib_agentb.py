@@ -12,6 +12,7 @@ Nothing here fits, selects, recalibrates or thresholds a model.
 from __future__ import annotations
 
 import csv
+import os
 import hashlib
 import math
 import random
@@ -70,6 +71,19 @@ def repo_root() -> Path:
 
 
 def delivery_dir() -> Path:
+    """Location of Agent B's historical delivery layout.
+
+    Curated-layout adaptation (2026-12-05): the historical path was
+    repo_root()/delivery (the Agent B snapshot layout). In the curated
+    repository the delivery tree is not packaged; set VIX_AGENT_B_DELIVERY to
+    a reconstructed delivery directory (see
+    code/verification/materialize_agent_b_delivery.py, which rebuilds it from
+    this repository's Git history into a fresh local_checks/ directory).
+    Statistical and checking logic are unchanged; this file is not
+    byte-identical to its historical source."""
+    override = os.environ.get("VIX_AGENT_B_DELIVERY")
+    if override:
+        return Path(override)
     return repo_root() / "delivery"
 
 

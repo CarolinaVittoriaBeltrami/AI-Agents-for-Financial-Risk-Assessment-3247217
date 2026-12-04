@@ -20,6 +20,7 @@ All outputs are written exclusively (no overwrite). Assignments under the
 original right-rule are recomputed ONLY for the explicit comparison.
 """
 import bisect
+import os
 import csv
 import hashlib
 import json
@@ -31,10 +32,21 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-FREEZE = Path(r"C:\Users\carol\my-analysis\results\verification\agent_a_freeze_20261117_170113")
+# Curated-layout path adaptation (2026-12-05): historical absolute paths are
+# replaced by curated-layout locations with environment overrides. Only path
+# resolution changed; no correction logic was modified. This file is not
+# byte-identical to its historical source. See code/README.md.
+# - VIX_AGENT_A_FREEZE_DIR: freeze directory with bundle/ (materialize with
+#   code/verification/materialize_agent_a_bundle.py).
+# - VIX_AGENT_A_CORR_OUT: fresh output directory; defaults to local_checks/.
+_REPO = Path(__file__).resolve().parents[3]
+FREEZE = Path(os.environ.get(
+    "VIX_AGENT_A_FREEZE_DIR",
+    str(_REPO / "local_checks" / "agent_a_freeze_dir")))
 BUNDLE = FREEZE / "bundle"
-EVALDIR = Path(r"C:\Users\carol\my-analysis\results\verification\agent_a_evaluation_20261117_182907")
-OUT = Path(r"C:\Users\carol\my-analysis\results\verification\agent_a_diagnostic_correction_20261117_184237")
+EVALDIR = _REPO / "results" / "agent_a" / "evaluation"
+OUT = Path(os.environ.get(
+    "VIX_AGENT_A_CORR_OUT", str(_REPO / "local_checks" / "agent_a_diagnostic_correction")))
 CASES = [
     ("primary", "threshold_-2_0pct", "results/agent_a/predictions_frozen.csv"),
     ("robustness_m15", "threshold_-1_5pct", "results/agent_a/robustness/threshold_-1_5pct/predictions_frozen.csv"),

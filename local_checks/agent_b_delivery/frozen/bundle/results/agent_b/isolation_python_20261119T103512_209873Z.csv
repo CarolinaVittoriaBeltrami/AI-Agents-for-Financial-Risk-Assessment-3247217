@@ -1,0 +1,4 @@
+channel,probe,result
+Python,C:\Users\carol\my-analysis\isolation_probe_agent_b.txt,PASS_ACCESS_DENIED
+Python,C:\Users\carol\vix-workflow\isolation_probe_agent_b.txt,PASS_ACCESS_DENIED
+Python,C:\Users\vixagent_a\vix-agent-a\isolation_probe_agent_b.txt,PASS_ACCESS_DENIED

@@ -1,0 +1,55 @@
+{
+  "sandbox": "local_checks\\workflow_audit_sandbox",
+  "runs": [
+    {
+      "script": "audit_step1_structure.py",
+      "exit_code": 0,
+      "stdout_tail": [
+        "  last_feature_date_raw:     2020-12-30 (file order, raw)",
+        "  first_outcome_date_raw:    2000-02-02 (file order, raw)",
+        "  last_outcome_date_raw:     2020-12-31 (file order, raw)"
+      ],
+      "stderr": "",
+      "produced": [
+        {
+          "file": "results/workflow/audit_step1_structure.csv",
+          "sha256": "022887158bdeea3d23d26f7b45ea036d0955952344d2794c023d2ecfed234433"
+        }
+      ]
+    },
+    {
+      "script": "audit_step2_integrity_v2.py",
+      "exit_code": 0,
+      "stdout_tail": [
+        "Findings ledger saved to:   C:\\Users\\carol\\final_submission_3247217\\repo\\local_checks\\workflow_audit_sandbox\\results\\workflow\\audit_step2_findings.csv",
+        "Findings recorded: 64 (check ledger C2.00..C2.21)",
+        "ANOMALY findings: 0 | NOT ASSESSABLE findings: 0"
+      ],
+      "stderr": "",
+      "produced": [
+        {
+          "file": "results/workflow/audit_step2_integrity.csv",
+          "sha256": "bf05d4012f4cdff52e8d88d9a0b0ad1f2a314a44dfddbf60ec8258f416a36d51"
+        },
+        {
+          "file": "results/workflow/audit_step2_findings.csv",
+          "sha256": "54a67a38d63a7f5c889d6b89badaf1da3d4ad17c30547b59246fa253135afc26"
+        }
+      ]
+    }
+  ],
+  "comparison_to_frozen": [
+    {
+      "file": "results/workflow/audit_step1_structure.csv",
+      "equal_to_frozen_bytes": true
+    },
+    {
+      "file": "results/workflow/audit_step2_integrity.csv",
+      "equal_to_frozen_bytes": true
+    },
+    {
+      "file": "results/workflow/audit_step2_findings.csv",
+      "equal_to_frozen_bytes": true
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "wrapper": "code/verification/verify_agent_a_artifacts.py (assembly-time adaptation)",
+  "frozen_verifier": "code/agent_a/tools_original/verify_artifacts.py (unchanged, original layout)",
+  "manifest_rows": 53,
+  "verified_ok": 51,
+  "failed": 0,
+  "excluded_not_retained": 2,
+  "unmapped": 0,
+  "passed": true
+}

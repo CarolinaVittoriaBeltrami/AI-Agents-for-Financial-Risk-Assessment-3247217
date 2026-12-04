@@ -12,8 +12,18 @@ import csv
 import json
 import os
 
-AUD = r"C:\Users\carol\vix-agent-c\results\audit\C_authorized_20261122_172107"
-ONTOLOGY = r"C:\Users\carol\vix-agent-c\audit_ontology.json"
+# Curated-layout path adaptation (2026-12-05): the historical absolute audit
+# workspace path (originally 'C:\\Users\\carol\\vix-agent-c') is now resolved from the VIX_AUDIT_ROOT
+# environment variable, defaulting to this repository's root. Only path
+# resolution changed; no check logic was modified. Executing these scripts
+# requires the archived historical C workspace layout documented in
+# results/audit/audit_run_manifest.md; see code/README.md.
+ROOT = os.environ.get("VIX_AUDIT_ROOT") or os.path.abspath(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
+AUD = os.path.join(ROOT, "results", "audit", "C_authorized_20261122_172107")
+ONTOLOGY = os.environ.get("VIX_AUDIT_ONTOLOGY") or os.path.join(
+    ROOT, "audit_ontology.json" if os.path.isfile(os.path.join(ROOT, "audit_ontology.json"))
+    else os.path.join("protocol", "audit_ontology.json"))
 OUT = os.path.join(AUD, "outputs")
 HEADER = ["check_id", "criterion", "run", "check", "esito_verifica",
           "stato_errore", "note"]

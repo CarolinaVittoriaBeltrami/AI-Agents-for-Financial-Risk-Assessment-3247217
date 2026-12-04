@@ -1,0 +1,15 @@
+{
+  "run_id": "agent_b",
+  "sha256_frozen": "d8efa503d5aa047ef1cb453b88f4f73912714a057504db11f4959f6db90e0356",
+  "n_train": 4004,
+  "n_test": 1255,
+  "test_events": 82,
+  "fixed_baseline": 0.08441558441558442,
+  "method": "paired overlapping moving-block bootstrap",
+  "block_length": 20,
+  "resamples": 2000,
+  "seed": 20595,
+  "risk_bins_complete": true,
+  "test_access_limitation": "Hash alone cannot prove analyst was denied test outcomes.",
+  "strong_H1_support": false
+}

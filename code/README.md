@@ -6,72 +6,171 @@ historical environments. Each role keeps its own environment; no common
 dependency version is imposed, because a different library version can change
 saved-model behaviour.
 
-Unless stated otherwise, the code under `code/<role>/` is copied unchanged
-from the original repositories at the pinned commits; the curated file
-locations differ from the historical snapshot layout, and that packaging
-adaptation is recorded in [`results/verification/SOURCES.csv`](../results/verification/SOURCES.csv).
-No statistical algorithm, decision rule, threshold or seed was changed.
+Scripts resolve their inputs relative to their own file location or to the
+repository root; none requires this repository to sit at a specific path or
+user directory, except where explicitly noted below. Adapted files are
+**not** byte-identical to their historical sources; per-file original
+locations, hashes and adaptation notes are in
+[`results/verification/SOURCES.csv`](../results/verification/SOURCES.csv),
+and the historical bytes remain in this repository's Git history (baseline
+commit `1cfc0aa6f642fc022d15f424b3b8d1be3a4cd055`). No statistical method,
+feature definition, threshold, calibration choice, seed or saved numerical
+result was changed by any adaptation.
 
-| Component | Entry points (run from the directory shown) | Environment | Key inputs | Key outputs |
+## Command categories used in this guide
+
+1. **Verified in the curated layout** — executed during this revision with
+   fresh output directories; results recorded in
+   [`results/verification/README.md`](../results/verification/README.md).
+2. **Runnable; requires an additional environment or archived material** —
+   the command works from a fresh clone once the noted prerequisite is
+   present; it was **not** executed during this revision.
+3. **Historical scripts** — retained unchanged for provenance; they expect
+   the historical working layout (documented per case) and are not presented
+   as directly runnable here.
+
+## Entry points per role
+
+| Component | Entry points (script-relative roots; see notes) | Environment | Key inputs | Key outputs |
 |---|---|---|---|---|
-| **Workflow** (`code/workflow/`) | `build_common_sample.py`, then `fit_and_predict.py --stage dev`; frozen-test stage is internal to `fit_and_predict.py` and only loads saved pipelines | Python 3.12.16, pinned in `pyproject.toml`/`uv.lock` (numpy 2.5.4, pandas 3.1.1, scikit-learn 1.9.1, statsmodels 0.15.0, matplotlib 3.11.2, joblib 1.6.0) | `data/development/` (audited analyst inputs), `data/raw/`, and — for the frozen-test stage only — `data/test_features/test_features.csv` | `data/development/common_sample.csv` (builder output); development outputs and frozen predictions as configured in the scripts (the historical copies are under `results/workflow/`) |
-| **Agent A** (`code/agent_a/`) | `audit_and_build.py`, `develop_models.py`, `fit_and_predict.py` (development and frozen-test stages); helper `model_lib.py`; post-evaluation correction in `correction/correct_risk_bins.py`; evaluation wrapper `verification/evaluate_agent_a_frozen.py` | Python 3.12.16, pinned in `environment/pyproject.toml` + `environment/uv.lock` (numpy 2.5.4, pandas 3.1.1, scikit-learn 1.9.1, statsmodels 0.15.0, matplotlib 3.11.2, joblib 1.6.0) | `data/development/` (approved analyst inputs); `data/test_features/test_features.csv` for the frozen-test stage | A's saved pipelines live in `results/agent_a/artifacts/`; A's validation/evaluation outputs in `results/agent_a/` |
-| **Agent B** (`code/agent_b/`) | `src_agent_b/01_data_audit.py` … `06_maintenance_regression_tests.py` (Stage 1 pipeline: audit → dataset → develop → smoke test → thresholds → regression tests); frozen-stage helper `fit_and_predict.py`; researcher-side checks in `scripts/` (`verify_delivery.py`, `reproduce_evaluation.py`, `apply_frozen_models.py`, `summarise_results.py`, `lib_agentb.py`, `verify_agent_b_independently.py`) | Python 3.12.16, pinned in `pyproject.toml`/`uv.lock` (numpy 2.5.4, pandas 3.1.1, scikit-learn 1.9.1, statsmodels 0.15.0, scipy 1.18.1, matplotlib 3.11.2, joblib 1.6.0). Run scripts with `uv run --frozen python …` from this directory (or activate `.venv` first) | `data/development/`, `data/raw/`, and for reapplication `data/test_features/test_features.csv` | B's models in `results/agent_b/models/`, predictions and metrics in `results/agent_b/` |
-| **Agent C** (`code/agent_c/`) | `audit_scripts/a01…a16_*.py` (main audit checks, stdlib only); `s1_scripts/b01…b05_*.py` (S1 supplement: budget/config accounting, calibration reconciliation, coverage matrices, bias matrix, consolidated comparison table) | Python 3.10+ standard library only | The frozen artifacts and evaluation outputs under `results/` | C's reports and structured records under `results/audit/` |
-| **Verification** (`code/verification/`) | `verify_saved_results.py` (see command below); `verify_agent_a_artifacts.py`; `apply_agent_b_frozen_models.py` (needs B's pinned environment) | Standard library (except the B reapplication wrapper) | `results/`, `data/` | Fresh output directory only (never written into `results/`) |
-| **Reporting** (`code/reporting/`) | `build_readme_figures.py` (see command below); dependency in `requirements.txt` (matplotlib 3.11.0) | Separate plotting environment; historical forecasting environments are not reused | `results/audit/saved_comparisons.csv`, `results/audit/saved_metrics.csv`, `results/audit/model3_risk_groups.csv` | `assets/figures/*.png` and `*.svg` |
+| **Workflow** (`code/workflow/`) | `audit_step1_structure.py`, `audit_step2_integrity_v2.py` (stdlib audits); `build_common_sample.py`; `fit_and_predict.py --stage dev` (fits models — excluded from verification); frozen-test stage inside `fit_and_predict.py` (loads saved pipelines only) | Python 3.12.16 pins in `pyproject.toml`/`uv.lock` (numpy 2.5.4, pandas 3.1.1, scikit-learn 1.9.1, statsmodels 0.15.0, matplotlib 3.11.2, joblib 1.6.0); the two audit scripts are stdlib-only | `analyst_inputs/` — **provided by the audit sandbox** from `data/development/`; `data/raw/` | Audit CSVs; development outputs and frozen predictions (historical copies under `results/workflow/`) |
+| **Agent A** (`code/agent_a/`) | `audit_and_build.py`, `develop_models.py`, `fit_and_predict.py`, `model_lib.py`; correction `correction/correct_risk_bins.py`; evaluation wrapper `verification/evaluate_agent_a_frozen.py` | Same pinned environment (`environment/uv.lock`) | `analyst_inputs/` (provided by a sandbox built the same way as the workflow's); `data/test_features/test_features.csv` for the frozen-test stage | Saved pipelines in `results/agent_a/artifacts/`; outputs in `results/agent_a/` |
+| **Agent B** (`code/agent_b/`) | `src_agent_b/01_data_audit.py` … `06_maintenance_regression_tests.py`; frozen-stage helper `fit_and_predict.py`; researcher checks `scripts/verify_delivery.py`, `scripts/reproduce_evaluation.py`, `scripts/apply_frozen_models.py`, `scripts/summarise_results.py`, `scripts/verify_agent_b_independently.py` | Pinned environment (`pyproject.toml`/`uv.lock`); run with `uv run --frozen python …` from this directory; `scripts/verify_delivery.py` is stdlib-only | Sandbox `analyst_inputs/` from `data/development/`; `data/test_features/test_features.csv` for reapplication | Models in `results/agent_b/models/`; predictions/metrics in `results/agent_b/` |
+| **Agent C** (`code/agent_c/`) | `audit_scripts/a01…a16_*.py`; `s1_scripts/b01…b05_*.py` (all stdlib-only) | Python 3.10+ standard library | Historical C workspace layout — **archived material** (see below) | Audit outputs (delivered under `results/audit/`) |
+| **Verification** (`code/verification/`) | see commands below | standard library (except B reapplication) | `results/`, `data/`, Git history for materializers | fresh `local_checks/` directories only |
+| **Reporting** (`code/reporting/`) | `build_readme_figures.py`; `requirements.txt` (matplotlib 3.11.0) | separate plotting environment | `results/audit/*.csv` | `assets/figures/` |
 
-## Consolidated verification (from the repository root)
+## 1. Commands verified in the curated layout
 
-Python 3.10 or later, standard library only. **Each run needs a new output
-directory**; the script refuses an existing one:
+All commands run from the repository root, Python 3.10+ (assembly used
+CPython 3.14.6). Every output directory is fresh; `local_checks/` is
+gitignored and never committed.
 
 ```bash
 python code/verification/verify_saved_results.py --repo-root . --output-dir local_checks/reader_check
 ```
 
-This recomputes 45 Brier Scores from the saved evaluated predictions and
+Recomputes 45 Brier Scores from the saved evaluated predictions and
 reconciles all 63 comparison rows against C's consolidated table
-(`results/audit/saved_comparisons.csv`, a byte-preserving copy of the original
-saved source). It does not rerun the bootstrap, reconstruct labels from raw
-prices, fit models or certify historical isolation. Generated `local_checks/`
-directories are not committed.
-
-Additional checks, each with its own fresh output directory:
+(`results/audit/saved_comparisons.csv`). Not a model reapplication, not a
+fitting rerun, no bootstrap rerun, no label reconstruction.
 
 ```bash
 python code/verification/verify_agent_a_artifacts.py --repo-root . --output-dir local_checks/agent_a_artifacts
 ```
 
-verifies Agent A's 53 frozen-bundle rows against its original freeze manifest,
-translated to the curated layout (51 verified; the two maintenance-reference
-duplicates are excluded by the manifest itself).
+Re-verifies Agent A's 53-row original freeze manifest against the curated
+layout (51 verified; 2 maintenance-reference duplicates excluded by the
+manifest itself).
 
 ```bash
-cd code/agent_b
-uv run --frozen python ..\verification\apply_agent_b_frozen_models.py --repo-root ..\.. --output-dir ..\..\local_checks\agent_b_models
+python code/verification/run_workflow_audit_sandbox.py --repo-root . --output-dir local_checks/workflow_audit_sandbox
 ```
 
-re-applies B's saved models to the released test features without fitting
-(numerical equivalence, tolerance 1e-12). This is a saved-model application
-check, not a metric recomputation and not a fitting rerun. It requires the
-pinned B environment and was not executed during packaging; the historical
-delivery's own reapplication record remains in B's frozen records.
+Builds a fresh compatibility sandbox (`analyst_inputs/` copied from
+`data/development/`, frozen workflow scripts copied unchanged into
+`src/workflow/`) and executes `audit_step1_structure.py` and
+`audit_step2_integrity_v2.py` there with the current interpreter. The fresh
+audit CSVs are compared with the frozen originals under `results/workflow/`
+(they matched byte-for-byte at packaging time). Stdlib only; no fitting.
 
-## What is adapted, and what is not
+```bash
+python code/verification/materialize_historical_layout.py agent-b-delivery --repo-root . --output-dir local_checks/agent_b_delivery
+set VIX_AGENT_B_DELIVERY=%CD%\local_checks\agent_b_delivery
+python code/agent_b/scripts/verify_delivery.py --output local_checks/agent_b_delivery_check
+```
 
-- Path constants inside `code/verification/verify_saved_results.py` and
-  `code/reporting/build_readme_figures.py` were translated to the curated
-  layout; their logic, tolerances and expected values are unchanged. Neither
-  file is byte-identical to its original; both note the adaptation in their
-  docstrings.
-- `code/verification/verify_agent_a_artifacts.py` and
-  `code/verification/apply_agent_b_frozen_models.py` are new thin wrappers
-  around Agent A's frozen manifest and Agent B's frozen application logic;
-  the frozen originals are retained unchanged under `code/agent_a/tools_original/`
-  and `code/agent_b/scripts/`.
-- Everything else under `code/` is byte-identical to the pinned source commits
-  (per-file hashes in `results/verification/SOURCES.csv`).
-- Historical execution details (absolute paths, original working directories)
-  are part of the frozen evidence and are documented in each role's decision
-  logs and run manifests; they were not rewritten for portability.
+Materializes Agent B's historical `delivery/` tree byte-for-byte from Git
+history (baseline commit `1cfc0aa6f642fc022d15f424b3b8d1be3a4cd055`; 331
+inventoried files) and re-runs B's frozen inventory verifier unchanged
+(result at packaging: 331/331 matched, run-manifest prefix preserved,
+PASSED). Requires Git; stdlib only.
+
+```bash
+python code/reporting/build_readme_figures.py --project-root . --results-dir results
+```
+
+Regenerates the README figures (PNG + SVG) from `results/audit/`.
+
+## 2. Runnable; requires an additional environment or archived material
+
+These commands work from a fresh clone but need the pinned historical
+environment and/or researcher-held archived inputs. They were **not**
+executed during this revision and must not be described as verified.
+
+- **Agent A / Agent B / workflow development stages (fitting):**
+  `build_common_sample.py`, `fit_and_predict.py --stage dev`,
+  A's `develop_models.py`, B's `03_develop_models.py` etc. These fit models;
+  running them is a new analysis, not a verification, and is excluded. A
+  sandbox for them is built exactly like the audit sandbox above (copy the
+  role's scripts into `local_checks/<role>_sandbox/src/...`, provide
+  `analyst_inputs/` from `data/development/`, and run inside the pinned
+  environment with fresh output paths).
+- **Saved-model reapplication (no fitting)** —
+  `python code/verification/apply_agent_b_frozen_models.py --repo-root .
+  --output-dir local_checks/agent_b_models` requires B's pinned environment
+  (`cd code/agent_b && uv sync --frozen`). It re-applies the saved pipelines
+  to `data/test_features/test_features.csv` (released in this repository)
+  and compares with the frozen probabilities (tolerance 1e-12). Not executed
+  during packaging; the historical delivery's own reapplication record
+  (max deviation ≈ 2.6e-15) is in B's frozen records in Git history.
+- **Agent A's evaluation wrapper / diagnostic correction** —
+  `code/agent_a/verification/evaluate_agent_a_frozen.py` and
+  `code/agent_a/correction/correct_risk_bins.py` (pinned A environment):
+  materialize the historical freeze bundle first with
+  `python code/verification/materialize_historical_layout.py agent-a-bundle
+  --repo-root . --output-dir local_checks/agent_a_freeze_dir` (56 files,
+  hashes verified at packaging), then set `VIX_AGENT_A_FREEZE_DIR` and — for
+  the evaluator only — `VIX_AGENT_A_PREPARED` pointing at the
+  **researcher-held** prepared-data directory (`data_access_manifest.json`),
+  which is not distributed (documented limitation since the original
+  delivery). Outputs default to fresh `local_checks/` directories.
+- **Agent B's historical evaluation/model-application scripts**
+  (`scripts/reproduce_evaluation.py`, `scripts/apply_frozen_models.py`,
+  `scripts/verify_agent_b_independently.py`): runnable against a sandbox
+  delivery built as above (set `VIX_AGENT_B_DELIVERY`), inside the pinned B
+  environment; not executed here.
+- **Workflow frozen-test stage** (`fit_and_predict.py` with test features):
+  loads saved pipelines only; requires the pinned workflow environment; not
+  executed here.
+
+## 3. Historical scripts (retained unchanged; not directly runnable here)
+
+- **Agent C's audit scripts** (`code/agent_c/audit_scripts/`,
+  `code/agent_c/s1_scripts/`): the actual scripts that produced the delivered
+  audit. Their historical absolute workspace path
+  (`C:\Users\carol\vix-agent-c`) was replaced (2026-12-05) by a
+  repository-relative root with an override: set `VIX_AUDIT_ROOT` to a
+  directory containing the archived historical C workspace layout
+  (`audit_ontology.json`, `results/audit/C_authorized_20261122_172107/…`,
+  `results/audit/S1_supplement_20261127_124513/…`, `inputs/…`), documented in
+  [`results/audit/audit_run_manifest.md`](../results/audit/audit_run_manifest.md);
+  `VIX_AUDIT_ONTOLOGY` can point directly at the curated
+  [`protocol/audit_ontology.json`](../protocol/audit_ontology.json). With the
+  default (repository root) they fail with clear missing-file errors. Several
+  required inputs (analyst workspaces, session databases) exist only in the
+  archived materials. `a16_structured_records_v3.py` embeds the historical
+  workspace directory string inside its generated record as historical
+  provenance; that string is data, not a path lookup.
+- **Agent A's original tools** (`code/agent_a/tools_original/`): frozen
+  verifiers for A's original snapshot layout; the curated-layout equivalent
+  is `code/verification/verify_agent_a_artifacts.py` (verified above).
+- **Workflow's `verification/prepare_data_access.py`**: historical
+  researcher tool that built the restricted analyst-input package; kept for
+  provenance (its outputs correspond to the curated `data/development/`).
+- **Agent B's `src_agent_b/05/06` regression-maintenance scripts**: executed
+  historically inside B's sandboxed maintenance workspace; inputs come from
+  the archived materials.
+
+## Notes
+
+- The audit/evaluation outputs of the historical runs are the delivered
+  frozen results; the retained code documents exactly how they were
+  produced. Re-running fitting stages would be new analysis, not
+  verification, and is excluded from this revision's scope.
+- Absolute machine paths survive only inside historical record *data*
+  (e.g. `a16_structured_records_v3.py` embeds the historical workspace
+  directory string in its output record) and in Git-history snapshots; no
+  executed code path depends on them.
+- `code/agent_b/.gitattributes` (`* -text`) preserves byte-exact checkouts
+  for B's subtree; do not add `core.autocrlf=true` for that subtree.

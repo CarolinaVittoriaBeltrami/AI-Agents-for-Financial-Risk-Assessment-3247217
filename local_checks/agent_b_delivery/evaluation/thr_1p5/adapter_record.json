@@ -1,0 +1,36 @@
+{
+  "adapter": "researcher-controlled runtime adapter; shared source files unmodified",
+  "completed_utc": "2026-11-19T18:49:02.716139+00:00",
+  "threshold": -0.015,
+  "primary_target": false,
+  "sha256_frozen": "D8EFA503D5AA047EF1CB453B88F4F73912714A057504DB11F4959F6DB90E0356",
+  "n_test": 1255,
+  "test_events": 82,
+  "strong_support_under_same_criterion": false,
+  "threshold_role": "pre-specified robustness diagnostic",
+  "protected_input_hashes_unchanged": {
+    "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\tools\\engine\\evaluate.py": "253cac6975fa9da9fada93e782a717229d4e14b9def1d7f78cae2887ff93380a",
+    "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\tools\\engine\\validate_predictions.py": "b13d98e7079ce8a9c313618360a9776c3c8ec92fc1ff7606e2935f0ee7ce7e32",
+    "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\inputs\\thr_1p5\\predictions_frozen.csv": "d8efa503d5aa047ef1cb453b88f4f73912714a057504db11f4959f6db90e0356",
+    "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\inputs\\thr_1p5\\risk_bin_assignments_frozen.csv": "ad31afada53a1d9bb1ebcaf18b84a2509875feb6b347c3d7166106e29b121012",
+    "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\inputs\\thr_1p5\\pipeline_config.json": "06845ddbfd6d6cb38ac0851c426bd5828493292d6eda6c984b13aba1358eacd0",
+    "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\inputs\\thr_1p5\\risk_bins_frozen.json": "5322a1121ddfdde7a8e020b614451b4a65ec5ba99df1e0817d0a546c0dc04827",
+    "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\inputs\\thr_1p5\\alert_threshold_frozen.json": "64d6fdcbc161ee9486acd60423e6b6cdfd4518c69b613032f28ba37d3ad63958",
+    "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_evaluation_20261119_194851_241\\inputs\\thr_1p5\\validation_predictions.csv": "d2cece265ef87effa28298c28e6a08b07e3d8f2b52c4288a7fcf87420d6f772b",
+    "C:\\Users\\carol\\my-analysis\\data\\raw\\sp500.xls": "cdf569ff50b57f31a5ea15eb14c0447452953d63c9bd4c21b215d652e5f58958",
+    "C:\\Users\\carol\\my-analysis\\data\\raw\\VIX_History.csv": "89d2c4f6015903fa1c86f0ace7d37393d2eb9fd037183688eb35bdeb25b2f0b7"
+  },
+  "bootstrap": {
+    "primary_block": 20,
+    "exploratory_blocks": [
+      10,
+      40
+    ],
+    "draws": 2000,
+    "seed": 20595
+  },
+  "risk_bin_figures": 5,
+  "frozen_assignment_checks_passed": 3765,
+  "alert_thresholds": "frozen validation thresholds; no test optimisation",
+  "precision_note": "Shared predictions.csv formats floats with 16 significant digits. Original frozen CSVs remain authoritative."
+}

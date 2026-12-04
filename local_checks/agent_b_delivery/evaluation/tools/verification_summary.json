@@ -1,0 +1,69 @@
+{
+  "scope": "Synthetic test-period market data appended only to restricted <=2020 histories. No real test outcomes or model artifacts loaded. Actual frozen probability/bin CSVs used solely for assignment consistency checks.",
+  "checks_passed": 15,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "check": "inclusive threshold -0.02",
+      "passed": true
+    },
+    {
+      "check": "inclusive threshold -0.015",
+      "passed": true
+    },
+    {
+      "check": "inclusive threshold -0.03",
+      "passed": true
+    },
+    {
+      "check": "primary: end-to-end synthetic evaluation, five plots, three bootstrap blocks, alerts, exact frozen bins",
+      "passed": true
+    },
+    {
+      "check": "primary: actual frozen bin assignments, no test outcomes accessed",
+      "passed": true
+    },
+    {
+      "check": "thr_1p5: end-to-end synthetic evaluation, five plots, three bootstrap blocks, alerts, exact frozen bins",
+      "passed": true
+    },
+    {
+      "check": "thr_1p5: actual frozen bin assignments, no test outcomes accessed",
+      "passed": true
+    },
+    {
+      "check": "thr_3p0: end-to-end synthetic evaluation, five plots, three bootstrap blocks, alerts, exact frozen bins",
+      "passed": true
+    },
+    {
+      "check": "thr_3p0: actual frozen bin assignments, no test outcomes accessed",
+      "passed": true
+    },
+    {
+      "check": "guard: existing output",
+      "passed": true
+    },
+    {
+      "check": "guard: wrong frozen hash",
+      "passed": true
+    },
+    {
+      "check": "guard leaves no output: wrong frozen hash",
+      "passed": true
+    },
+    {
+      "check": "guard: wrong target",
+      "passed": true
+    },
+    {
+      "check": "guard leaves no output: wrong target",
+      "passed": true
+    },
+    {
+      "check": "alert cutoff equality, tied groups, exact F1 4/7",
+      "passed": true
+    }
+  ],
+  "runtime": "3.12.14 (main, Aug 25 2026, 14:00:49) [Clang 22.1.3 ]",
+  "powershell_launcher": "Static review only; Windows execution to be verified on researcher PC."
+}

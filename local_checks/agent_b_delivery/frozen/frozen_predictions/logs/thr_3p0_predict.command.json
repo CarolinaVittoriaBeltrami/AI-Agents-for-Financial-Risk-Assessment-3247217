@@ -1,0 +1,18 @@
+{
+    "executable":  "C:\\Users\\vixagent_b\\vix-agent-b\\.venv\\Scripts\\python.exe",
+    "arguments":  [
+                      "-B",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\bundle\\src\\agent_b\\fit_and_predict.py",
+                      "predict-frozen",
+                      "--features",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\controlled_test_inputs\\test_features.csv",
+                      "--threshold",
+                      "-0.03",
+                      "--out",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\frozen_predictions\\thr_3p0\\predictions_frozen.csv",
+                      "--risk-bins-out",
+                      "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\frozen_predictions\\thr_3p0\\risk_bin_assignments_frozen.csv"
+                  ],
+    "working_directory":  "C:\\Users\\carol\\my-analysis\\results\\verification\\agent_b_freeze_20261119_185725_337\\bundle",
+    "started_at":  "2026-11-19T19:31:02.1584115+01:00"
+}
