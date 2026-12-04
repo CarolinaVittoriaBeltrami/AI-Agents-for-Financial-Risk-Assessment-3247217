@@ -1,7 +1,12 @@
 path,bytes,category,hash_reference
 .gitignore,273,repository file,submission/SHA256SUMS.txt
-assets/data/primary_model3_risk_groups.csv,3551,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
+ERROR_ANALYSIS.md,35978,professor-facing English document (supplied),submission/SHA256SUMS.txt
+README.md,15824,professor-facing English document (supplied),submission/SHA256SUMS.txt
+REFLECTION.md,3352,professor-facing English document (supplied),submission/SHA256SUMS.txt
+REFLECTION.pdf,67718,professor-facing English document (supplied),submission/SHA256SUMS.txt
+RESULTS_SUMMARY.md,6673,professor-facing English document (supplied),submission/SHA256SUMS.txt
 assets/data/README.md,4985,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
+assets/data/primary_model3_risk_groups.csv,3551,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
 assets/data/saved_comparisons.csv,13283,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
 assets/data/saved_metrics.csv,9690,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
 assets/figures/incremental_vix_robustness.png,63368,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
@@ -10,7 +15,6 @@ assets/figures/primary_brier_improvement.png,57317,README reporting asset genera
 assets/figures/primary_brier_improvement.svg,51362,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
 assets/figures/primary_model3_calibration.png,111154,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
 assets/figures/primary_model3_calibration.svg,87035,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
-ERROR_ANALYSIS.md,35978,professor-facing English document (supplied),submission/SHA256SUMS.txt
 evidence/audit/C_authorized_20261122_172107/audit_records.json,22475,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
 evidence/audit/C_authorized_20261122_172107/audit_records_v2.json,40482,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
 evidence/audit/C_authorized_20261122_172107/audit_records_v3.json,45607,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
@@ -88,44 +92,7 @@ evidence/audit/C_authorized_20261122_172107/scripts/a16_structured_records_v3.py
 evidence/audit/C_authorized_20261122_172107/scripts/a17_build_review_zip_v3.py,2682,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
 evidence/audit/C_authorized_20261122_172107/transcripts/auditor_session_closeout.json,1683788,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
 evidence/audit/C_authorized_20261122_172107/transcripts/auditor_session_ses_dfd74b728ffdszEjKga6Nj5ShC.json,1523541,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/copy_check_20261122_094904_189/copy_checks.csv,907139,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261122_234255_302/auditor_session_closeout.json,1795938,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261122_234255_302/final_export_metadata.json,854,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261122_234255_302/fresh_download/zipball.zip,1692478,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261122_234255_302/publication_log.md,3385,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261122_234255_302/publication_verified.json,2871,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261122_234255_302/Report_Agent_C_chiusura_approvata.docx,45359,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261122_234255_302/Report_finale_BA_VIX_AI_Agents.docx,45057,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261122_234255_302/researcher_decision.json,5722,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261122_234255_302/researcher_decision.md,3881,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_125352_589665/fresh_download/zipball.zip,2259135,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_125709_097787/a21_finalize_log.txt,174,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_125722_987916/a21_finalize_log.txt,174,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_125747_685566/a21_finalize_log.txt,527,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_125747_685566/fresh_download/zipball.zip,2265517,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_125747_685566/receipt_supplement_s1.json,3113,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_125811_800868/a21_finalize_log.txt,483,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_125811_800868/fresh_download/zipball.zip,2266508,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_125811_800868/receipt_supplement_s1.json,3113,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_223910_119900/a23_publish_log.txt,406,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_223935_141550/a23_publish_log.txt,584,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_223935_141550/fresh_download/zipball.zip,2309240,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261127_223935_141550/receipt_s1_correction.json,3159,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261128_103139_642335/a24_publish_log.txt,871,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261128_103139_642335/fresh_download/zipball.zip,2341411,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_20261128_103139_642335/receipt_s1_v3_reporting.json,3343,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_scripts/__pycache__/pubgh.cpython-312.pyc,6395,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_scripts/a21_console.txt,1056,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_scripts/a21_console2.txt,968,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_scripts/a23_console.txt,3114,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_scripts/a23_console2.txt,1170,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_scripts/a24_console.txt,1744,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_scripts/pub01_verify_manifest.py,2420,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_scripts/pub02_gh_identity.py,1506,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_scripts/pub03_staging_export.py,8643,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_scripts/pub04_publish_verify.py,14284,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_scripts/pub05_verify_receipt.py,10865,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/publication_scripts/pubgh.py,3900,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/S1_supplement_20261127_124513.zip,569204,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
 evidence/audit/S1_supplement_20261127_124513/audit_addendum.md,11884,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
 evidence/audit/S1_supplement_20261127_124513/audit_addendum_v2.md,7875,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
 evidence/audit/S1_supplement_20261127_124513/audit_addendum_v3.md,3282,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
@@ -176,7 +143,44 @@ evidence/audit/S1_supplement_20261127_124513/scripts/b05_saved_comparisons_table
 evidence/audit/S1_supplement_20261127_124513/scripts/b05b_dump.py,838,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
 evidence/audit/S1_supplement_20261127_124513/transcripts/auditor_session_closeout_s1.json,2183254,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
 evidence/audit/S1_supplement_20261127_124513/transcripts/final_export_metadata_s1.json,929,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
-evidence/audit/S1_supplement_20261127_124513.zip,569204,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/copy_check_20261122_094904_189/copy_checks.csv,907139,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261122_234255_302/Report_Agent_C_chiusura_approvata.docx,45359,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261122_234255_302/Report_finale_BA_VIX_AI_Agents.docx,45057,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261122_234255_302/auditor_session_closeout.json,1795938,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261122_234255_302/final_export_metadata.json,854,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261122_234255_302/fresh_download/zipball.zip,1692478,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261122_234255_302/publication_log.md,3385,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261122_234255_302/publication_verified.json,2871,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261122_234255_302/researcher_decision.json,5722,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261122_234255_302/researcher_decision.md,3881,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_125352_589665/fresh_download/zipball.zip,2259135,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_125709_097787/a21_finalize_log.txt,174,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_125722_987916/a21_finalize_log.txt,174,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_125747_685566/a21_finalize_log.txt,527,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_125747_685566/fresh_download/zipball.zip,2265517,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_125747_685566/receipt_supplement_s1.json,3113,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_125811_800868/a21_finalize_log.txt,483,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_125811_800868/fresh_download/zipball.zip,2266508,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_125811_800868/receipt_supplement_s1.json,3113,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_223910_119900/a23_publish_log.txt,406,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_223935_141550/a23_publish_log.txt,584,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_223935_141550/fresh_download/zipball.zip,2309240,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261127_223935_141550/receipt_s1_correction.json,3159,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261128_103139_642335/a24_publish_log.txt,871,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261128_103139_642335/fresh_download/zipball.zip,2341411,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_20261128_103139_642335/receipt_s1_v3_reporting.json,3343,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_scripts/__pycache__/pubgh.cpython-312.pyc,6395,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_scripts/a21_console.txt,1056,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_scripts/a21_console2.txt,968,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_scripts/a23_console.txt,3114,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_scripts/a23_console2.txt,1170,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_scripts/a24_console.txt,1744,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_scripts/pub01_verify_manifest.py,2420,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_scripts/pub02_gh_identity.py,1506,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_scripts/pub03_staging_export.py,8643,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_scripts/pub04_publish_verify.py,14284,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_scripts/pub05_verify_receipt.py,10865,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
+evidence/audit/publication_scripts/pubgh.py,3900,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
 evidence/audit/setup_20261122_094415/copied_files_sha256.csv,421636,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
 evidence/audit/setup_20261122_094415/copy_agent_a.log,2,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
 evidence/audit/setup_20261122_094415/copy_agent_b.log,2,extracted audit.zip member (audit and S1 evidence),submission/SHA256SUMS.txt
@@ -281,9 +285,9 @@ evidence/results/verification/agent_a_evaluation_20261117_182907/robustness_m30/
 evidence/results/verification/agent_a_evaluation_20261117_182907/valutazione_indipendente.md,7985,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_a_evaluation_20261117_182907/verification_and_commands.md,8263,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_a_evaluation_20261117_182907/verify_headline_briers.py,2917,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_a_freeze_20261117_170113/bundle/_maintenance_reference/maintenance_report.md,14491,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_a_freeze_20261117_170113/bundle/_maintenance_reference/README.md,863,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_a_freeze_20261117_170113/bundle/AGENTS.md,19839,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_a_freeze_20261117_170113/bundle/_maintenance_reference/README.md,863,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_a_freeze_20261117_170113/bundle/_maintenance_reference/maintenance_report.md,14491,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_a_freeze_20261117_170113/bundle/clarifications.md,1573,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_a_freeze_20261117_170113/bundle/data/README.md,24252,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_a_freeze_20261117_170113/bundle/environment_versions.txt,232,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -754,11 +758,11 @@ evidence/results/verification/agent_a_submission_checks_20261118_160744/evaluati
 evidence/results/verification/agent_a_submission_checks_20261118_160744/evaluation/metrics_primary.csv,686,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_a_submission_checks_20261118_160744/evaluation/reproduction_report.json,15647,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/delivery_inventory.csv,49478,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/documentation/README.txt,2565,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/documentation/Report_Agent_B_procedimento_risultati.docx,43571,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/documentation/agent_b_final_verification.json,1566,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/documentation/close_agent_b.ps1,9478,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/documentation/kit_manifest.json,926,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/documentation/README.txt,2565,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/documentation/Report_Agent_B_procedimento_risultati.docx,43571,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/documentation/verify_agent_b_independently.py,7071,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/evaluation_inventory.csv,9585,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/evaluation_run_record.json,5038,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -842,11 +846,11 @@ evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_deliv
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/thr_3p0/metrics.csv,693,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/thr_3p0/predictions.csv,161365,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/thr_3p0/risk_bins.csv,3363,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/tools/README.txt,3207,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/tools/engine/evaluate.py,16691,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/tools/engine/validate_predictions.py,9193,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/tools/evaluate_agent_b.py,13366,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/tools/kit_manifest.json,709,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/tools/README.txt,3207,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/tools/run_agent_b_evaluation.ps1,14355,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/evaluation/tools/verification_summary.json,2025,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/AGENTS.md,19839,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -855,6 +859,7 @@ evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_deliv
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/analyst_inputs/train_validation.csv,690637,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/analyst_inputs/vix_history_to_2020.csv,398002,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/clarifications.md,1573,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/data/README.md,24252,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/data/derived/agent_b/eligible_common_sample.csv,1365449,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/data/derived/agent_b/features_all_restricted_sessions.csv,1321844,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/data/derived/agent_b/modelling_dataset.csv,788351,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -866,7 +871,6 @@ evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_deliv
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/data/derived/agent_b/smoke_test/predictions_smoke_thr_2p0.csv,131230,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/data/derived/agent_b/smoke_test/predictions_smoke_thr_3p0.csv,138064,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/data/derived/agent_b/smoke_test/smoke_test_report.csv,615,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/data/README.md,24252,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/plan.md,19047,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/pyproject.toml,300,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/alert_threshold_frozen.json,2918,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -943,19 +947,43 @@ evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_deliv
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/contract_scratch/features_valid_validation_dates.csv,1447,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/contract_scratch/features_with_y.csv,1478,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/contract_scratch/predictions_boundary.csv,170,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/analyst_inputs/sp500_history_to_2020.csv,576981,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/analyst_inputs/train_validation.csv,642889,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/analyst_inputs/vix_history_to_2020.csv,398002,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/results/agent_b/audit/audit_exclusions.csv,674,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/results/agent_b/audit/audit_feature_comparison.csv,341,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/results/agent_b/audit/audit_summary.csv,1797,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/results/agent_b/audit/audit_vix_ohlc_anomalies.csv,1703,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/results/agent_b/audit_failures/audit_failures.csv,333,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/results/agent_b/audit_failures/build_dataset_failures.csv,333,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/01_data_audit.py,18379,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/02_build_dataset.py,6132,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/03_develop_models.py,27059,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/04_frozen_stage_smoke_test.py,5098,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/05_recompute_alert_thresholds.py,5128,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/06_maintenance_regression_tests.py,23440,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/alert_thresholds.py,3918,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/audit_checks.py,7636,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/calibration_utils.py,1874,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/fit_and_predict.py,16777,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/run_common.py,14100,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/analyst_inputs/sp500_history_to_2020.csv,576981,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/analyst_inputs/train_validation.csv,690637,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/analyst_inputs/vix_history_to_2020.csv,398002,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/data/derived/agent_b/eligible_common_sample.csv,1365449,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/data/derived/agent_b/features_all_restricted_sessions.csv,1321844,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/results/agent_b/audit/audit_exclusions.csv,674,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/results/agent_b/audit/audit_feature_comparison.csv,340,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/results/agent_b/audit/audit_meta.json,628,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/results/agent_b/audit/audit_summary.csv,2392,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/results/agent_b/audit/audit_threshold_event_counts.csv,187,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/results/agent_b/audit/audit_vix_ohlc_anomalies.csv,1703,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/01_data_audit.py,18379,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/02_build_dataset.py,6132,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/03_develop_models.py,27059,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/04_frozen_stage_smoke_test.py,5098,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/05_recompute_alert_thresholds.py,5128,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/06_maintenance_regression_tests.py,23440,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/alert_thresholds.py,3918,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/audit_checks.py,7636,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/bundle/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/calibration_utils.py,1874,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1056,8 +1084,8 @@ evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_deliv
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/frozen_predictions/thr_3p0/predictions_frozen.csv,137017,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/frozen_predictions/thr_3p0/risk_bin_assignments_frozen.csv,36480,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/frozen/frozen_predictions/validate_predictions.py,9193,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/researcher_raw/sp500.xls,711391,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/researcher_raw/VIX_History.csv,474553,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/researcher_raw/sp500.xls,711391,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/researcher_records/closeout_staging_record.json,825,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/researcher_records/run_manifest_after_closeout.md,6420,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_closeout_20261122_091105_245/agent_b_delivery/researcher_records/run_manifest_before_closeout.md,5019,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1147,14 +1175,15 @@ evidence/results/verification/agent_b_evaluation_20261119_194851_241/thr_3p0/fro
 evidence/results/verification/agent_b_evaluation_20261119_194851_241/thr_3p0/metrics.csv,693,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_20261119_194851_241/thr_3p0/predictions.csv,161365,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_20261119_194851_241/thr_3p0/risk_bins.csv,3363,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_evaluation_20261119_194851_241/tools/README.txt,3207,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_20261119_194851_241/tools/engine/evaluate.py,16691,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_20261119_194851_241/tools/engine/validate_predictions.py,9193,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_20261119_194851_241/tools/evaluate_agent_b.py,13366,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_20261119_194851_241/tools/kit_manifest.json,709,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_b_evaluation_20261119_194851_241/tools/README.txt,3207,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_20261119_194851_241/tools/run_agent_b_evaluation.ps1,14355,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_20261119_194851_241/tools/verification_summary.json,2025,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_20261119_194851_241_review.zip,1108956,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_evaluation_inputs_review_20261119_193434_251.zip,503032,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_inputs_review_20261119_193434_251/freeze/bundle/AGENTS.md,19839,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_inputs_review_20261119_193434_251/freeze/bundle/clarifications.md,1573,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_inputs_review_20261119_193434_251/freeze/bundle/plan.md,19047,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1237,13 +1266,13 @@ evidence/results/verification/agent_b_evaluation_inputs_review_20261119_193434_2
 evidence/results/verification/agent_b_evaluation_inputs_review_20261119_193434_251/researcher/evaluate.py,16691,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_inputs_review_20261119_193434_251/researcher/validate_predictions.py,9193,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_evaluation_inputs_review_20261119_193434_251/review_inventory.csv,21270,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_b_evaluation_inputs_review_20261119_193434_251.zip,503032,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/AGENTS.md,19839,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/analyst_inputs/INPUTS_README.md,2106,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/analyst_inputs/sp500_history_to_2020.csv,576981,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/analyst_inputs/train_validation.csv,690637,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/analyst_inputs/vix_history_to_2020.csv,398002,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/clarifications.md,1573,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/data/README.md,24252,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/data/derived/agent_b/eligible_common_sample.csv,1365449,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/data/derived/agent_b/features_all_restricted_sessions.csv,1321844,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/data/derived/agent_b/modelling_dataset.csv,788351,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1255,7 +1284,6 @@ evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/data/der
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/data/derived/agent_b/smoke_test/predictions_smoke_thr_2p0.csv,131230,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/data/derived/agent_b/smoke_test/predictions_smoke_thr_3p0.csv,138064,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/data/derived/agent_b/smoke_test/smoke_test_report.csv,615,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/data/README.md,24252,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/plan.md,19047,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/pyproject.toml,300,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_freeze_20261119_185725_337/bundle/results/agent_b/alert_threshold_frozen.json,2918,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1474,6 +1502,7 @@ evidence/results/verification/agent_b_isolation_20261119_113356_127/probe_invent
 evidence/results/verification/agent_b_launch_20261119_114345_528/preflight_utf8_20261119_114140_954.json,26501,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_launch_20261119_114345_528/run_manifest_before_launch.md,2195,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_launch_20261119_114345_528/run_manifest_launch_authorized.md,4319,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_maintenance_review_20261119_185134_456.zip,21249068,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/agent_b_maintenance_review.zip,10652038,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/AGENTS.md,19839,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/analyst_inputs/INPUTS_README.md,2106,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1481,6 +1510,7 @@ evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/pro
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/analyst_inputs/train_validation.csv,690637,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/analyst_inputs/vix_history_to_2020.csv,398002,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/clarifications.md,1573,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/data/README.md,24252,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/data/derived/agent_b/eligible_common_sample.csv,1365449,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/data/derived/agent_b/features_all_restricted_sessions.csv,1321844,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/data/derived/agent_b/modelling_dataset.csv,788351,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1492,7 +1522,6 @@ evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/pro
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/data/derived/agent_b/smoke_test/predictions_smoke_thr_2p0.csv,131230,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/data/derived/agent_b/smoke_test/predictions_smoke_thr_3p0.csv,138064,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/data/derived/agent_b/smoke_test/smoke_test_report.csv,615,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/data/README.md,24252,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/plan.md,19047,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/pyproject.toml,300,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/alert_threshold_frozen.json,2918,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1577,12 +1606,14 @@ evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/pro
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/results/agent_b/audit/audit_summary.csv,1797,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/results/agent_b/audit/audit_vix_ohlc_anomalies.csv,1703,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/results/agent_b/audit_failures/audit_failures.csv,333,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/results/agent_b/audit_failures/build_dataset_failures.csv,333,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/01_data_audit.py,18379,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/02_build_dataset.py,6132,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/03_develop_models.py,27059,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/04_frozen_stage_smoke_test.py,5098,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/05_recompute_alert_thresholds.py,5128,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/06_maintenance_regression_tests.py,23440,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/__pycache__/audit_checks.cpython-312.pyc,11222,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/__pycache__/run_common.cpython-312.pyc,19972,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/alert_thresholds.py,3918,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_bad/src/agent_b/audit_checks.py,7636,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1593,15 +1624,21 @@ evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/pro
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/analyst_inputs/train_validation.csv,690637,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/analyst_inputs/vix_history_to_2020.csv,398002,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/data/derived/agent_b/eligible_common_sample.csv,1365449,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/data/derived/agent_b/features_all_restricted_sessions.csv,1321844,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/results/agent_b/audit/audit_exclusions.csv,674,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/results/agent_b/audit/audit_feature_comparison.csv,340,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/results/agent_b/audit/audit_meta.json,628,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/results/agent_b/audit/audit_summary.csv,2392,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/results/agent_b/audit/audit_threshold_event_counts.csv,187,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/results/agent_b/audit/audit_vix_ohlc_anomalies.csv,1703,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/01_data_audit.py,18379,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/02_build_dataset.py,6132,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/03_develop_models.py,27059,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/04_frozen_stage_smoke_test.py,5098,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/05_recompute_alert_thresholds.py,5128,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/06_maintenance_regression_tests.py,23440,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/__pycache__/audit_checks.cpython-312.pyc,11223,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/__pycache__/run_common.cpython-312.pyc,19973,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/alert_thresholds.py,3918,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/audit_checks.py,7636,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/results/agent_b/prefreeze_maintenance/20261119T183254/tests/isolated_audit_good/src/agent_b/calibration_utils.py,1874,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1673,9 +1710,9 @@ evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/pro
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/src/agent_b/run_common.py,14100,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/project/uv.lock,166107,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_maintenance_review_20261119_185134_456/review_inventory.csv,31694,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_b_maintenance_review_20261119_185134_456.zip,21249068,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_permissions_20261119_112217_102/owners_before_20261119_112624_045.csv,3042724,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_permissions_20261119_112217_102/permissions_before.txt,3313944,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503.zip,16373166,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/agent_b_prefreeze_review.zip,8213402,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/AGENTS.md,19839,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/analyst_inputs/INPUTS_README.md,2106,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1683,6 +1720,7 @@ evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/proje
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/analyst_inputs/train_validation.csv,690637,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/analyst_inputs/vix_history_to_2020.csv,398002,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/clarifications.md,1573,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
+evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/data/README.md,24252,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/data/derived/agent_b/eligible_common_sample.csv,1365449,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/data/derived/agent_b/features_all_restricted_sessions.csv,1321844,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/data/derived/agent_b/modelling_dataset.csv,788351,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1694,7 +1732,6 @@ evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/proje
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/data/derived/agent_b/smoke_test/predictions_smoke_thr_2p0.csv,131211,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/data/derived/agent_b/smoke_test/predictions_smoke_thr_3p0.csv,137964,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/data/derived/agent_b/smoke_test/smoke_test_report.csv,615,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/data/README.md,24252,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/plan.md,19047,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/pyproject.toml,300,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/results/agent_b/alert_threshold_frozen.json,1245,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1771,7 +1808,6 @@ evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/proje
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/src/agent_b/run_common.py,14100,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/project/uv.lock,166107,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503/review_inventory.csv,11660,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
-evidence/results/verification/agent_b_prefreeze_review_20261119_182117_503.zip,16373166,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_publication_20261122_092127_287/logs/inventory_check.csv,75732,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_publication_20261122_092127_287/logs/inventory_check.log,736,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/verification/agent_b_publication_20261122_092127_287/logs/inventory_check_publication_copy.log,674,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
@@ -1849,6 +1885,7 @@ evidence/results/workflow_independent_evaluation/robustness_m30/predictions.csv,
 evidence/results/workflow_independent_evaluation/robustness_m30/risk_bins.csv,3349,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 evidence/results/workflow_independent_evaluation/robustness_m30/threshold_context.json,769,extracted results.zip member (saved evaluation/verification evidence),submission/SHA256SUMS.txt
 protocol/AGENTS.md,19839,common protocol/data dictionary/taxonomy (byte-identical historical originals),submission/SHA256SUMS.txt
+protocol/SKILL.md,4457,common protocol/data dictionary/taxonomy (byte-identical historical originals),submission/SHA256SUMS.txt
 protocol/audit_ontology.json,6187,common protocol/data dictionary/taxonomy (byte-identical historical originals),submission/SHA256SUMS.txt
 protocol/audit_protocol.md,7140,common protocol/data dictionary/taxonomy (byte-identical historical originals),submission/SHA256SUMS.txt
 protocol/bias_taxonomy.json,28164,common protocol/data dictionary/taxonomy (byte-identical historical originals),submission/SHA256SUMS.txt
@@ -1856,15 +1893,11 @@ protocol/bias_taxonomy.md,18708,common protocol/data dictionary/taxonomy (byte-i
 protocol/clarifications.md,1573,common protocol/data dictionary/taxonomy (byte-identical historical originals),submission/SHA256SUMS.txt
 protocol/data_README.md,24252,common protocol/data dictionary/taxonomy (byte-identical historical originals),submission/SHA256SUMS.txt
 protocol/plan.md,19047,common protocol/data dictionary/taxonomy (byte-identical historical originals),submission/SHA256SUMS.txt
-protocol/SKILL.md,4457,common protocol/data dictionary/taxonomy (byte-identical historical originals),submission/SHA256SUMS.txt
-README.md,15824,professor-facing English document (supplied),submission/SHA256SUMS.txt
-REFLECTION.md,3352,professor-facing English document (supplied),submission/SHA256SUMS.txt
-REFLECTION.pdf,67718,professor-facing English document (supplied),submission/SHA256SUMS.txt
 replay/final_saved_results_check/verification_summary.json,12554,committed saved-results verifier output,submission/SHA256SUMS.txt
 replay/final_saved_results_check/verified_comparisons.csv,32047,committed saved-results verifier output,submission/SHA256SUMS.txt
 requirements-figures.txt,284,plotting environment pin (new reporting tooling),submission/SHA256SUMS.txt
-RESULTS_SUMMARY.md,6673,professor-facing English document (supplied),submission/SHA256SUMS.txt
 runs/agent_a/.gitattributes,129,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_a/README.md,8506,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/artifacts/selected_config.json,2968,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/artifacts/threshold_-1_5pct/model1.joblib,131169,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/artifacts/threshold_-1_5pct/model3.joblib,1885874,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -1978,11 +2011,11 @@ runs/agent_a/historical/superseded_diagnostics/robustness_m30/figures/calibratio
 runs/agent_a/historical/superseded_diagnostics/robustness_m30/figures/calibration_p_model3.png,46506,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/historical/superseded_diagnostics/robustness_m30/figures/calibration_p_sp500_only.png,46748,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/historical/superseded_diagnostics/robustness_m30/risk_bins.csv,3349,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_a/maintenance/README.md,1243,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/maintenance/bundle_maintenance_reference_README.md,863,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/maintenance/maintenance_report.md,14491,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/maintenance/post_maintenance_hashes.csv,9775,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/maintenance/pre_correction_hashes.csv,9773,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_a/maintenance/README.md,1243,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/maintenance/script_hashes_before_after.csv,738,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/predictions/evaluated/m15.csv,155402,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/predictions/evaluated/m30.csv,159918,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -1991,12 +2024,11 @@ runs/agent_a/predictions/frozen/m15.csv,128497,"source repository snapshot at pi
 runs/agent_a/predictions/frozen/m30.csv,134550,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/predictions/frozen/primary.csv,128858,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/protocol/AGENTS.md,19839,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_a/protocol/INPUTS_README.md,2106,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/protocol/clarifications.md,1573,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/protocol/data_dictionary.md,24252,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/protocol/data_provenance.json,1298,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_a/protocol/INPUTS_README.md,2106,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/protocol/plan.md,19047,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_a/README.md,8506,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/records/decisions.md,61148,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/records/frozen/decisions.md,27004,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/records/frozen/run_manifest.md,11124,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2004,9 +2036,9 @@ runs/agent_a/records/run_manifest.md,23043,"source repository snapshot at pinned
 runs/agent_a/records/session/agent_a_sessions.json,507741,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/records/session/agent_a_transcript.md,359877,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/records/session/export_record.json,1830,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_a/reports/README.md,1247,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/reports/agent_a_report.md,14589,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/reports/historical/valutazione_indipendente.md,7985,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_a/reports/README.md,1247,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/reports/valutazione_indipendente_v2.md,9298,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/submission_manifest.csv,20351,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/tools/export_session_records.py,9291,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2039,12 +2071,15 @@ runs/agent_a/validation/primary/validation_bootstrap.csv,3163,"source repository
 runs/agent_a/validation/primary/validation_metrics.csv,2154,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/validation/primary/validation_predictions.csv,210562,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/.gitattributes,495,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_b/PROVENANCE.md,8594,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_b/README.md,12312,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_b/REPRODUCIBILITY.md,5934,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/delivery_inventory.csv,49478,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_b/delivery/documentation/README.txt,2565,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_b/delivery/documentation/Report_Agent_B_procedimento_risultati.docx,43571,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/documentation/agent_b_final_verification.json,1566,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/documentation/close_agent_b.ps1,9478,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/documentation/kit_manifest.json,926,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_b/delivery/documentation/README.txt,2565,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_b/delivery/documentation/Report_Agent_B_procedimento_risultati.docx,43571,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/documentation/verify_agent_b_independently.py,7071,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/evaluation/evaluation_inventory.csv,9585,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/evaluation/evaluation_run_record.json,5038,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2128,11 +2163,11 @@ runs/agent_b/delivery/evaluation/thr_3p0/frozen_bins_verification.json,1263,"sou
 runs/agent_b/delivery/evaluation/thr_3p0/metrics.csv,693,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/evaluation/thr_3p0/predictions.csv,161365,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/evaluation/thr_3p0/risk_bins.csv,3363,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_b/delivery/evaluation/tools/README.txt,3207,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/evaluation/tools/engine/evaluate.py,16691,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/evaluation/tools/engine/validate_predictions.py,9193,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/evaluation/tools/evaluate_agent_b.py,13366,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/evaluation/tools/kit_manifest.json,709,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_b/delivery/evaluation/tools/README.txt,3207,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/evaluation/tools/run_agent_b_evaluation.ps1,14355,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/evaluation/tools/verification_summary.json,2025,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/bundle/AGENTS.md,19839,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2141,6 +2176,7 @@ runs/agent_b/delivery/frozen/bundle/analyst_inputs/sp500_history_to_2020.csv,576
 runs/agent_b/delivery/frozen/bundle/analyst_inputs/train_validation.csv,690637,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/bundle/analyst_inputs/vix_history_to_2020.csv,398002,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/bundle/clarifications.md,1573,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_b/delivery/frozen/bundle/data/README.md,24252,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/bundle/data/derived/agent_b/eligible_common_sample.csv,1365449,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/bundle/data/derived/agent_b/features_all_restricted_sessions.csv,1321844,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/bundle/data/derived/agent_b/modelling_dataset.csv,788351,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2152,7 +2188,6 @@ runs/agent_b/delivery/frozen/bundle/data/derived/agent_b/smoke_test/predictions_
 runs/agent_b/delivery/frozen/bundle/data/derived/agent_b/smoke_test/predictions_smoke_thr_2p0.csv,131230,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/bundle/data/derived/agent_b/smoke_test/predictions_smoke_thr_3p0.csv,138064,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/bundle/data/derived/agent_b/smoke_test/smoke_test_report.csv,615,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_b/delivery/frozen/bundle/data/README.md,24252,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/bundle/plan.md,19047,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/bundle/pyproject.toml,300,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/bundle/results/agent_b/alert_threshold_frozen.json,2918,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2366,19 +2401,16 @@ runs/agent_b/delivery/frozen/frozen_predictions/thr_1p5/risk_bin_assignments_fro
 runs/agent_b/delivery/frozen/frozen_predictions/thr_3p0/predictions_frozen.csv,137017,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/frozen_predictions/thr_3p0/risk_bin_assignments_frozen.csv,36480,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/frozen/frozen_predictions/validate_predictions.py,9193,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_b/delivery/researcher_raw/sp500.xls,711391,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/researcher_raw/VIX_History.csv,474553,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_b/delivery/researcher_raw/sp500.xls,711391,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/researcher_records/closeout_staging_record.json,825,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/researcher_records/run_manifest_after_closeout.md,6420,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/delivery/researcher_records/run_manifest_before_closeout.md,5019,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/docs/Agent_B_publication_update.docx,6205,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_b/docs/h1_decision.json,2885,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/docs/PUBLICATION_UPDATE.md,6582,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_b/docs/h1_decision.json,2885,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/docs/results_summary.csv,4380,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_b/PROVENANCE.md,8594,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/pyproject.toml,300,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_b/README.md,12312,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_b/REPRODUCIBILITY.md,5934,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/scripts/apply_frozen_models.py,7871,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/scripts/lib_agentb.py,12193,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/scripts/reproduce_evaluation.py,17934,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2386,20 +2418,20 @@ runs/agent_b/scripts/summarise_results.py,4632,"source repository snapshot at pi
 runs/agent_b/scripts/verify_delivery.py,5451,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/uv.lock,166107,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/.gitattributes,8,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/MANIFEST.sha256,12478,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/README.md,8499,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/docs/Report_Agent_C_chiusura_approvata.docx,45359,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/docs/Report_Agent_C_preapprovazione.docx,45347,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/docs/Report_finale_BA_VIX_AI_Agents.docx,45057,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/governance/AGENTS.md,19839,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/governance/Report_Agent_A_procedimento_risultati.docx,50612,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/governance/Report_workflow_VIX_italiano.docx,44111,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/governance/SKILL.md,4457,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/governance/audit_ontology.json,6187,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/governance/bias_taxonomy.json,28164,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/governance/clarifications.md,1573,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/governance/data_README.md,24252,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/governance/plan.md,19047,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/governance/Report_Agent_A_procedimento_risultati.docx,50612,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/governance/Report_workflow_VIX_italiano.docx,44111,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/governance/SKILL.md,4457,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/MANIFEST.sha256,12478,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/README.md,8499,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/results/audit/C_authorized_20261122_172107/audit_protocol.md,7140,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/results/audit/C_authorized_20261122_172107/audit_records.json,22475,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/results/audit/C_authorized_20261122_172107/audit_records_v2.json,40482,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2474,14 +2506,6 @@ runs/agent_c/results/audit/C_authorized_20261122_172107/scripts/a16_structured_r
 runs/agent_c/results/audit/C_authorized_20261122_172107/scripts/a17_build_review_zip_v3.py,2682,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/results/audit/C_authorized_20261122_172107/transcripts/auditor_session_closeout.json,1795938,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/results/audit/C_authorized_20261122_172107/transcripts/auditor_session_ses_dfd74b728ffdszEjKga6Nj5ShC.json,1523541,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/results/audit/closeout_20261122/a18_project_comparison.py,1956,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/results/audit/closeout_20261122/export_stderr.txt,0,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/results/audit/closeout_20261122/final_export_metadata.json,854,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/results/audit/closeout_20261122/project_comparison.csv,2087,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/results/audit/closeout_20261122/publication_preparation_checks.json,741,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/results/audit/closeout_20261122/researcher_decision.json,5722,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/results/audit/closeout_20261122/researcher_decision.md,3881,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/agent_c/results/audit/closeout_20261122/source_package.json,264,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/results/audit/S1_supplement_20261127_124513/audit_addendum.md,11884,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/results/audit/S1_supplement_20261127_124513/audit_addendum_v2.md,7875,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/results/audit/S1_supplement_20261127_124513/audit_addendum_v3.md,3282,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2532,18 +2556,31 @@ runs/agent_c/results/audit/S1_supplement_20261127_124513/scripts/b05_saved_compa
 runs/agent_c/results/audit/S1_supplement_20261127_124513/scripts/b05b_dump.py,838,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/results/audit/S1_supplement_20261127_124513/transcripts/auditor_session_closeout_s1.json,2183254,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/results/audit/S1_supplement_20261127_124513/transcripts/final_export_metadata_s1.json,929,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/results/audit/closeout_20261122/a18_project_comparison.py,1956,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/results/audit/closeout_20261122/export_stderr.txt,0,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/results/audit/closeout_20261122/final_export_metadata.json,854,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/results/audit/closeout_20261122/project_comparison.csv,2087,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/results/audit/closeout_20261122/publication_preparation_checks.json,741,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/results/audit/closeout_20261122/researcher_decision.json,5722,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/results/audit/closeout_20261122/researcher_decision.md,3881,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/results/audit/closeout_20261122/source_package.json,264,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/AGENTS.md,19839,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/ARCHIVE_NOTES.md,7511,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/DATA_REDISTRIBUTION_NOTE.md,2127,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/MISSING_ITEMS.md,4456,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/README.md,13092,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/RETROSPECTIVE_MISTAKES.md,6027,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/SUBMISSION_CHECKLIST.md,6769,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/SUBMISSION_INVENTORY.csv,65205,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/analyst_inputs/INPUTS_README.md,2106,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/analyst_inputs/sp500_history_to_2020.csv,576981,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/analyst_inputs/train_validation.csv,690637,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/analyst_inputs/vix_history_to_2020.csv,398002,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/workflow/ARCHIVE_NOTES.md,7511,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/clarifications.md,1573,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/workflow/data/derived/workflow/common_sample.csv,838898,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/workflow/data/raw/sp500.xls,711391,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/workflow/data/raw/VIX_History.csv,474553,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/data/README.md,24252,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/workflow/DATA_REDISTRIBUTION_NOTE.md,2127,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/data/derived/workflow/common_sample.csv,838898,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/data/raw/VIX_History.csv,474553,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/data/raw/sp500.xls,711391,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/evidence/agent_a_access_probe.txt,33,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/evidence/audit_ontology.json,6187,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/evidence/bias_taxonomy.json,28164,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2557,10 +2594,8 @@ runs/workflow/evidence/researcher_tools_env/uv.lock,78177,"source repository sna
 runs/workflow/evidence/workflow_code_model_freeze.json,6799,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/evidence/workflow_prediction_freeze.json,0,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/evidence/workflow_prediction_freeze_recovered.json,2803,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/workflow/MISSING_ITEMS.md,4456,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/plan.md,19047,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/pyproject.toml,300,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/workflow/README.md,13092,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/results/workflow/audit_step1_structure.csv,2454,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/results/workflow/audit_step2_findings.csv,9810,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/results/workflow/audit_step2_integrity.csv,2206,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2667,7 +2702,6 @@ runs/workflow/results/workflow_independent_evaluation/robustness_m30/metrics.csv
 runs/workflow/results/workflow_independent_evaluation/robustness_m30/predictions.csv,158827,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/results/workflow_independent_evaluation/robustness_m30/risk_bins.csv,3349,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/results/workflow_independent_evaluation/robustness_m30/threshold_context.json,769,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/workflow/RETROSPECTIVE_MISTAKES.md,6027,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/src/my_analysis/__init__.py,57,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/src/verification/evaluate.py,16691,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/src/verification/prepare_data_access.py,15925,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2677,14 +2711,12 @@ runs/workflow/src/workflow/audit_step2_integrity.py,53351,"source repository sna
 runs/workflow/src/workflow/audit_step2_integrity_v2.py,64988,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/src/workflow/build_common_sample.py,14322,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/src/workflow/fit_and_predict.py,35025,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/workflow/SUBMISSION_CHECKLIST.md,6769,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/workflow/SUBMISSION_INVENTORY.csv,65205,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/submission_tooling/build_archive.ps1,9649,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/submission_tooling/copy_log.csv,59549,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/uv.lock,166107,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/workflow_final_package/README_IT.md,3263,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_final_package/delivery_manifest.json,8199,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_final_package/install_final_reports.py,5154,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/workflow/workflow_final_package/README_IT.md,3263,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_final_package/researcher_tools/evaluate_workflow_frozen.py,17024,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_final_package/researcher_tools/make_primary_ci_plot.py,2057,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_final_package/researcher_tools/verify_evaluation_archive.py,15311,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2730,14 +2762,13 @@ runs/workflow/workflow_final_package/results/workflow/robustness_m30/predictions
 runs/workflow/workflow_final_package/results/workflow/robustness_m30/risk_bins.csv,3349,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_final_package/results/workflow/robustness_m30/threshold_context.json,769,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_final_package/results/workflow/threshold_context.json,750,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/workflow_preparation_transcripts.zip,228293,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_preparation_transcripts/carol_sessions_index.json,1423,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_preparation_transcripts/ses_e246c956dffeZRDgGaXA3dCGsb.json,42901,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_preparation_transcripts/ses_e391da687ffeXHuR5o5tFTDP28.json,544855,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_preparation_transcripts/ses_e3941ecaaffeHrKKyHycK4Wf52.json,170925,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_preparation_transcripts/ses_e4e025372ffe8PMUXW01hlxVdK.json,170444,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-runs/workflow/workflow_preparation_transcripts.zip,228293,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 scripts/build_readme_figures.py,17267,new reporting script,submission/SHA256SUMS.txt
-submission/check_c_table_against_archives.py,4218,submission verification/documentation,submission/SHA256SUMS.txt
 submission/DOCUMENT_BUILD_CHECKS.json,1106,submission verification/documentation,submission/SHA256SUMS.txt
 submission/DOCUMENT_C_TABLE_CHECK.json,2040,submission verification/documentation,submission/SHA256SUMS.txt
 submission/DOCUMENT_NUMERICAL_CHECKS.json,12234,submission verification/documentation,submission/SHA256SUMS.txt
@@ -2745,6 +2776,7 @@ submission/DOCUMENT_REVIEW.md,3981,submission verification/documentation,submiss
 submission/DOCUMENT_VERIFIED_COMPARISONS.csv,32047,submission verification/documentation,submission/SHA256SUMS.txt
 submission/PROVENANCE.md,8848,submission verification/documentation,submission/SHA256SUMS.txt
 submission/REPRODUCTION.md,5279,submission verification/documentation,submission/SHA256SUMS.txt
-submission/SOURCE_MAP.csv,1066122,submission verification/documentation,submission/SHA256SUMS.txt
+submission/SOURCE_MAP.csv,1081236,submission verification/documentation,submission/SHA256SUMS.txt
 submission/VERIFICATION.md,5815,submission verification/documentation,submission/SHA256SUMS.txt
+submission/check_c_table_against_archives.py,4218,submission verification/documentation,submission/SHA256SUMS.txt
 submission/verify_saved_results.py,17710,submission verification/documentation,submission/SHA256SUMS.txt
