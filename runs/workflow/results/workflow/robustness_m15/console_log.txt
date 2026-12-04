@@ -1,8 +1,0 @@
-Threshold: -0.015; role: ROBUSTNESS ONLY
-ROWS | independent common-sample eligibility | before=6539 after=6518 | reason=full feature windows, same-date VIX, observable outcome in 2000-2025
-ROWS | outcome-date training partition | before=6518 after=4004
-ROWS | outcome-date validation partition | before=6518 after=1259
-ROWS | outcome-date test partition | before=6518 after=1255
-PASS: validated prediction dates, baseline values and frozen SHA-256
-Run workflow: test n=1255, events=82, all_Model3_comparisons_pass=False
-Outputs: C:\Users\carol\my-analysis\results\workflow_independent_evaluation\robustness_m15\predictions.csv, metrics.csv, confirmatory_tests.csv, evaluation_manifest.json

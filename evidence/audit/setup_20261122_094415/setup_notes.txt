@@ -1,5 +1,0 @@
-﻿Preparazione delle copie per Agent C.
-Gli hash descrivono i file copiati adesso: non provano il congelamento storico.
-La completezza delle consegne, delle trascrizioni e delle valutazioni deve ancora essere verificata.
-Non sono stati eseguiti script analitici né installati pacchetti.
-Le cartelle sorgenti non sono state modificate.

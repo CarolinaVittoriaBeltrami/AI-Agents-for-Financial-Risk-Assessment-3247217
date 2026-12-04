@@ -1,2 +1,0 @@
-drifted files: ['a20_log.txt', 'a20_publish_supplement.py', 'a21_finalize_delivery.py', 'delivery_inventory.json', 'delivery_manifest.sha256']
-paths outside supplement: 98

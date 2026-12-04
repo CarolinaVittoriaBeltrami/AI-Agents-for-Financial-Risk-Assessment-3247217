@@ -1,5 +1,0 @@
-# Hashed evidence must keep its exact bytes through staging and checkout.
-* -text
-*.joblib binary
-*.png binary
-*.zip binary

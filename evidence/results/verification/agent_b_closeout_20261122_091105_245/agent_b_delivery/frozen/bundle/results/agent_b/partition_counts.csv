@@ -1,7 +1,0 @@
-threshold,partition,rows,events,event_rate
-y_1p5,train,4004,338,0.084416
-y_1p5,validation,1259,79,0.062748
-y_2p0,train,4004,189,0.047203
-y_2p0,validation,1259,50,0.039714
-y_3p0,train,4004,64,0.015984
-y_3p0,validation,1259,22,0.017474

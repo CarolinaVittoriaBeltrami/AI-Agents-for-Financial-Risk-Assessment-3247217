@@ -1,7 +1,7 @@
-# Narrow ignore list: local work artifacts only. All committed evidence is tracked.
-# Anchored to the repository root so that historical .gitignore/.pyc files inside
-# the imported snapshots and archives remain tracked evidence.
-/__pycache__/
-/.venv/
-/Thumbs.db
-/.DS_Store
+# Local check outputs and build artifacts only. All delivered content is tracked.
+local_checks/
+__pycache__/
+*.pyc
+.venv/
+Thumbs.db
+.DS_Store

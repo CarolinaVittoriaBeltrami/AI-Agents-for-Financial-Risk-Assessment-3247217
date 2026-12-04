@@ -1,5 +1,0 @@
-check,detail,rows
-duplicate_date_pair,"analyst package: 1 duplicate (feature_date, outcome_date) rows",1
-duplicate_feature_date,analyst package: 1 duplicate feature_date values,1
-duplicate_outcome_date,analyst package: 1 duplicate outcome_date values,1
-unsorted_outcome_date,analyst package: outcome_date is not chronological,0

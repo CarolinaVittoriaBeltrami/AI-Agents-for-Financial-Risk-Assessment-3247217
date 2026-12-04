@@ -1,6 +1,0 @@
-data/derived/agent_a/sp500_clean.csv: IDENTICAL
-data/derived/agent_a/vix_clean.csv: IDENTICAL
-data/derived/agent_a/features_reconstructed.csv: IDENTICAL
-data/derived/agent_a/common_sample.csv: IDENTICAL
-results/agent_a/data_integrity_report.md: IDENTICAL
-results/agent_a/audit_facts.json: IDENTICAL

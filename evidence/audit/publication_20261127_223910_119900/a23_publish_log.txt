@@ -1,2 +1,0 @@
-drifted/missing payload files: ['a22_log.txt', 'a22_records_addendum_v2.py', 'a23_publish_correction.py', 'audit_addendum_v2.md', 'audit_records_addendum_v2.json', 'b04_bias_coverage_v2.py', 'b04_log.txt', 'bias_coverage_v2.csv', 'decisions.md', 'delivery_inventory.json', 'delivery_manifest.sha256', 'methodological_comparison_v2.md']
-correction commit created: 1918947427e1b320257a80158f8c6ebf3aac80ae

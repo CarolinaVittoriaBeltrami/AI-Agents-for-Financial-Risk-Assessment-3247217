@@ -1,4 +1,0 @@
-model,alert_threshold_frozen_on_validation,classification_rule,n,events,flagged,true_positives,false_positives,false_negatives,true_negatives,precision,recall,f1
-p_sp500_only,0.12834868765200688,p >= frozen threshold,1255,40,46,5,41,35,1174,0.10869565217391304,0.125,0.11627906976744186
-p_model1,0.1435695814524634,p >= frozen threshold,1255,40,32,4,28,36,1187,0.125,0.1,0.1111111111111111
-p_model3,0.17777777777777778,p >= frozen threshold,1255,40,43,5,38,35,1177,0.11627906976744186,0.125,0.12048192771084337

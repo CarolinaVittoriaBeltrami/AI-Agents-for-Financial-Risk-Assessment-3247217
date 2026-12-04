@@ -1,8 +1,0 @@
-# Narrow ignore list: local environment and OS artifacts only.
-# Results, CSV files, figures, saved models, reports and transcripts are
-# deliberately NOT ignored — they are the archival evidence.
-.venv/
-__pycache__/
-*.py[cod]
-.DS_Store
-Thumbs.db

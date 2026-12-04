@@ -1,6 +1,0 @@
-# Figure-rendering environment for scripts/build_readme_figures.py
-#
-# This is a separate reporting-only environment, deliberately distinct from the
-# historical forecasting/evaluation environments of the runs (which keep their
-# own pyproject.toml/uv.lock files).
-matplotlib==3.11.0

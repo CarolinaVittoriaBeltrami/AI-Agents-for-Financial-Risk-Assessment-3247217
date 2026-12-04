@@ -1,4 +1,0 @@
-model,frozen_threshold,rule,n_test,test_events,n_alerted,true_positives,precision,recall
-model1,0.1246440830789679,"p >= threshold (frozen, validation-selected)",1255,40,33,4,0.12121212121212122,0.1
-model3,0.1618554851201942,"p >= threshold (frozen, validation-selected)",1255,40,7,2,0.2857142857142857,0.05
-sp500_only,0.12488664181286012,"p >= threshold (frozen, validation-selected)",1255,40,60,7,0.11666666666666667,0.175

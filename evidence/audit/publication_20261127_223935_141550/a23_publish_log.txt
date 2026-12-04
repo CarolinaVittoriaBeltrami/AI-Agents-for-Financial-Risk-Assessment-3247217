@@ -1,7 +1,0 @@
-drifted/missing payload files: ['a23_publish_correction.py', 'delivery_inventory.json', 'delivery_manifest.sha256']
-correction commit created: 0073aa377edf38ef78749e7ef9cf3bea4dfadc0d
-remote tree == local delivery exactly; only S1-dir paths (and README) changed
-fresh zipball verified: 37/37 manifest rows hash-verified; 0 unexpected payload files
-RECEIPT: C:\Users\carol\vix-agent-c\results\audit\publication_20261127_223935_141550\receipt_s1_correction.json
-COMMIT: 0073aa377edf38ef78749e7ef9cf3bea4dfadc0d
-REPO: https://github.com/CarolinaVittoriaBeltrami/vix-agent-c-audit
