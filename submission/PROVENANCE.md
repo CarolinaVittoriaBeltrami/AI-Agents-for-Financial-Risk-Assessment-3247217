@@ -85,6 +85,33 @@ intentionally does not embed the source repositories as Git submodules or
 attach their histories: the professor must be able to read everything
 anonymously from one public place.
 
+## Assembly repairs and policy (4 December 2026 update)
+
+- **Snapshot `.gitignore` restoration.** The original assembly step skipped
+  files named `.gitignore` while copying the pinned-commit working trees into
+  `runs/`, so the four snapshot-root `.gitignore` files (workflow, A, B, C)
+  were missing. Agent A's `submission_manifest.csv` lists its `.gitignore`,
+  which made its snapshot completeness check flag exactly that entry. The
+  exact bytes were restored from the pinned source clones
+  (`vix-workflow-supervised@f40693d2…`, `vix-agent-a@718e63b8…`,
+  `vix-agent-b-autonomous@30a97c7…`, `vix-agent-c-audit@3fbe2f4…`) and
+  verified byte-identical. The historical manifests were left unchanged.
+  This affects Git metadata only; no analytical artifact changed.
+- **Byte-preserving reporting copy.** `assets/data/saved_comparisons.csv` is
+  now a byte-identical copy (including UTF-8 BOM) of C's consolidated table;
+  the earlier copy had stripped the BOM. The generator was corrected so
+  regeneration preserves bytes.
+- **Deliberate non-deletion.** The tree intentionally retains superseded
+  versions, nested historical archives and duplicated evidence chains (for
+  example, evaluated outputs inside both the extracted archives and the run
+  snapshots, and review/fresh-download ZIPs inside historical publication
+  records). Deleting them could break historical manifests, references and
+  provenance, so instead of risky deletion the repository provides concise
+  navigation from the root README ("Where to start reading") and the
+  current-versus-superseded guidance there. No historical file was deleted
+  in this update, and no new exclusion was introduced beyond those listed
+  above.
+
 ## Intentional duplications (kept deliberately)
 
 Some evaluated outputs exist both in `evidence/` (extracted from the supplied

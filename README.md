@@ -36,9 +36,9 @@ The Brier Score is the mean squared error of the predicted probabilities; **lowe
 
 ![Primary Model 3 paired Brier improvements with saved 95% intervals: workflow and A pass both frequency comparisons; all three runs fail the incremental S&P-only comparison.](assets/figures/primary_brier_improvement.png)
 
-**How to read the figure.** Each dot is `Delta_BS = BS(benchmark) - BS(Model 3)` within that run. Positive values favor Model 3. The horizontal lines are saved 95% paired moving-block bootstrap intervals. A comparison passes only when the improvement and the interval's lower endpoint are strictly positive. Strong support for H1 requires all three comparisons to pass, in the order shown. Some but not all passing gives partial evidence.
+**How to read the figure.** Each dot is `Delta_BS = BS(benchmark) - BS(Model 3)` within that run. Positive values favor Model 3. The vertical lines are the saved 95% paired moving-block bootstrap intervals. A comparison passes only when the improvement and the interval's lower endpoint are strictly positive. Strong support for H1 requires all three comparisons to pass, in the order shown. Some but not all passing gives partial evidence.
 
-The right-hand panel is decisive for the **additional value of VIX information beyond the included S&P features**: all three intervals include zero. The first two panels show an advantage over simpler frequency forecasts for workflow and A, but that is a different claim. These are not confidence intervals for differences between agents. The axis multiplies Brier differences by 1,000 for readability; it does not show probability percentage points or returns.
+The rightmost comparison group is decisive for the **additional value of VIX information beyond the included S&P features**: all three intervals include zero. The first two comparison groups show an advantage over simpler frequency forecasts for workflow and A, but that is a different claim. These are not confidence intervals for differences between agents. The axis multiplies Brier differences by 1,000 for readability; it does not show probability percentage points or returns.
 
 ### 2. Robustness checks do not confirm the incremental claim
 
@@ -94,6 +94,20 @@ The sources are daily S&P 500 price-index observations from Yahoo Finance/yfinan
 
 The confirmatory intervals use paired squared-error differences, overlapping 20-session blocks, 2,000 resamples and seed `20595`. The plots display those saved intervals; they do not rerun or alter the procedure. Calibration and alert diagnostics do not replace the Brier-based decision rule.
 
+## Human oversight and verification
+
+The supervised workflow was conducted **step by step under human supervision**. The researcher reviewed each proposal, made or approved the substantive decisions and authorized stages of the work before execution; the decision log records verbatim researcher authorizations for script creation and execution, the modelling plan and the freeze and evaluation arrangements (`runs/workflow/results/workflow/decisions.md`, DEC-001 through DEC-013, and the closure record). In that run, the language model proposed and wrote code, while approvals, substantive choices and stage authorizations were human.
+
+The two autonomous agents worked differently by design: A and B operated autonomously inside authorized workspaces and access restrictions, with the researcher arranging evaluations, requesting maintenance and approving deliveries (see the [human-oversight summary](submission/HUMAN_OVERSIGHT.md)).
+
+Three verification activities are kept distinct throughout this repository:
+
+1. **Human procedural oversight and approval** — documented for the workflow (decision log and closure) and for the researcher-managed evaluation, maintenance and delivery stages of A and B.
+2. **Numerical checks executed through scripts or AI-assisted tools** — the workflow's synthetic audit checks, the independent evaluator, C's recomputation and the later document checks.
+3. **A separate numerical recomputation personally performed by the researcher** — the recorded confirmation that three report claims were manually checked exists in the closure section, but the checklist notes that no separate evidence file documents that check.
+
+The limitation stated in [Verification and reproduction](#verification-and-reproduction) and in the [error analysis](ERROR_ANALYSIS.md) concerns activity 3 specifically. It does not mean the project lacked human control: activity 1 is documented. Conversely, documented oversight is not upgraded into evidence of an independently recomputed headline Brier Score.
+
 ## Agent code and repository map
 
 The language model directs work and writes code; statistical estimators in Python produce the financial probabilities. Model 1 and Model 3 are feature-set names, not algorithm names.
@@ -116,6 +130,25 @@ The language model directs work and writes code; statistical estimators in Pytho
 | `assets/data/` | Plotted values, source paths and original-source SHA-256 hashes |
 | `scripts/build_readme_figures.py` | Reproducible figure generation from saved data |
 | `submission/` | Verification scripts, document-review records, source map and assembly/reproduction documentation |
+
+### Where to start reading
+
+Current principal entry points and authoritative records (relative links; the snapshots under `runs/` keep their own historical introductions, which may refer to the original private repositories):
+
+| What | Where |
+|---|---|
+| Workflow analysis entry point (final fit/predict stage) | [`runs/workflow/src/workflow/fit_and_predict.py`](runs/workflow/src/workflow/fit_and_predict.py) |
+| Workflow report and decision log | [`runs/workflow/results/workflow/report.md`](runs/workflow/results/workflow/report.md) · [`decisions.md`](runs/workflow/results/workflow/decisions.md) |
+| Agent A analytical scripts and final report | [`runs/agent_a/code/agent_a/`](runs/agent_a/code/agent_a/) · [`runs/agent_a/final_report.md`](runs/agent_a/final_report.md) |
+| Agent B analytical scripts and delivery guide | [`runs/agent_b/delivery/frozen/bundle/src/agent_b/03_develop_models.py`](runs/agent_b/delivery/frozen/bundle/src/agent_b/03_develop_models.py) · [`runs/agent_b/REPRODUCIBILITY.md`](runs/agent_b/REPRODUCIBILITY.md) |
+| Agent C **main audit** (authoritative) | [`evidence/audit/C_authorized_20261122_172107/audit_report_v3.md`](evidence/audit/C_authorized_20261122_172107/audit_report_v3.md) · [`audit_records_v3.json`](evidence/audit/C_authorized_20261122_172107/audit_records_v3.json) |
+| Corrected test reporting (current) | [`methodological_comparison_v3.md`](evidence/audit/S1_supplement_20261127_124513/methodological_comparison_v3.md) · [`audit_addendum_v3.md`](evidence/audit/S1_supplement_20261127_124513/audit_addendum_v3.md) |
+| Detailed methodology retained by reference | [`methodological_comparison_v2.md`](evidence/audit/S1_supplement_20261127_124513/methodological_comparison_v2.md), Sections 1–7 and 9 |
+| Current bias matrix and supplementary records | [`bias_coverage_v2.csv`](evidence/audit/S1_supplement_20261127_124513/bias_coverage_v2.csv) · [`audit_records_addendum_v3.json`](evidence/audit/S1_supplement_20261127_124513/audit_records_addendum_v3.json) |
+| Consolidated 63-comparison table | [`b05_saved_comparisons_table.csv`](evidence/audit/S1_supplement_20261127_124513/outputs/b05_saved_comparisons_table.csv) |
+| Human oversight summary | [`submission/HUMAN_OVERSIGHT.md`](submission/HUMAN_OVERSIGHT.md) |
+
+**Current versus superseded.** The main audit is `audit_report_v3.md` with `audit_records_v3.json`. S1's `methodological_comparison_v3.md` and `audit_addendum_v3.md` correct the supplement's test reporting; Sections 1–7 and 9 of methodological v2 remain operative by explicit reference. `bias_coverage_v2.csv` and the v3 addendum records are current. Older versions (`audit_report.md`/`_v2`, methodological v1, `bias_coverage.csv`, addendum v1/v2 records) are retained as historical evidence with their original status and must not displace the corrected results. Each snapshot directory under `runs/` contains its own status notes (for example, Agent A's distinction between authoritative and superseded diagnostics).
 
 ## What the agent audit found
 

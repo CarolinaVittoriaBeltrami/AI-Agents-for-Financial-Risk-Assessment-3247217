@@ -1,0 +1,19 @@
+# Local environments, caches and regenerated outputs are never published.
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Reproduction output goes to a fresh directory on every run and is not part
+# of the delivery. Commit only the stable snapshots under docs/.
+verification_output/
+
+# Editor and OS noise
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

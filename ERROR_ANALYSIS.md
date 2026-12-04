@@ -57,6 +57,8 @@ The account distinguishes four evidential situations:
 
 Detection was also distributed across agent self-checks, researcher-requested maintenance, C's audit and subsequent AI-assisted document checks. These are not interchangeable with independent human numerical verification. Authorization, execution and verification must remain separately attributed.
 
+One attribution deserves emphasis. The supervised workflow was not an unsupervised run: the researcher reviewed proposals, made or approved the substantive decisions and authorized each stage before execution, with verbatim authorizations recorded in the workflow's decision log (`runs/workflow/results/workflow/decisions.md`, DEC-001 through DEC-013) and summarized in the closure record and in [submission/HUMAN_OVERSIGHT.md](submission/HUMAN_OVERSIGHT.md). Agents A and B, by contrast, worked autonomously inside authorized workspaces, with the researcher arranging evaluations, requesting maintenance and approving deliveries. The limitation stated below about "independent human numerical verification" therefore refers to one specific activity — the absence of separately evidenced numerical recomputation personally performed by the researcher — and not to the absence of human oversight, which is documented. Conversely, the recorded oversight, and the researcher-confirmed manual check of the three report claims (for which no separate evidence file was saved), are not counted here as an independently recomputed headline Brier Score.
+
 During preparation of the English submission, 45 Brier Scores were recomputed from saved evaluated predictions across nine datasets. The 63 comparison rows were reconciled with C's final consolidated source; a direct comparison covered 441 numerical fields without conflict. The saved-result verification script also checks dates, counts, probabilities and decision flags. It does not reconstruct labels from raw prices, rerun the bootstrap or prove historical isolation. [REVIEW]
 
 The episodes are deliberately not converted into an error rate: a defective helper, a missing transcript and a transcription mistake are different units, and the components faced different amounts of scrutiny.
@@ -249,7 +251,7 @@ Corrections to A's groups, B's F1 maintenance and C's final reporting did not ch
 | C's transcript | The included S1 export stops at 27 November 2026, 12:52:42 Italian time and does not include every later correction or provider API call |
 | Full pipeline reproduction | C's a07 fitting-pipeline rerun was not performed |
 | Historical date-level groups | Workflow/A aggregates reconcile, but C lacked the complete historical per-date counterpart for V35; B had one |
-| Human verification | Researcher approval of delivery and limitations is not independent human numerical recomputation |
+| Human verification | Documented human procedural oversight (workflow decision log, closure record; researcher-arranged evaluations, maintenance and deliveries for A and B) is distinct from a separately evidenced numerical recomputation personally performed by the researcher; the latter is the specific gap, and the closure's researcher-confirmed manual check of three report claims has no separate evidence file |
 
 These limitations have different causes. Some concern records that were not preserved and cannot be recreated retrospectively. Others concern checks outside the completed scope. A closure decision may accept a documented limitation; it cannot convert an unperformed or unverifiable check into a successful one.
 

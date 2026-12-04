@@ -1,16 +1,16 @@
 path,bytes,category,hash_reference
 .gitignore,273,repository file,submission/SHA256SUMS.txt
-ERROR_ANALYSIS.md,35978,professor-facing English document (supplied),submission/SHA256SUMS.txt
-README.md,15824,professor-facing English document (supplied),submission/SHA256SUMS.txt
-REFLECTION.md,3352,professor-facing English document (supplied),submission/SHA256SUMS.txt
-REFLECTION.pdf,67718,professor-facing English document (supplied),submission/SHA256SUMS.txt
-RESULTS_SUMMARY.md,6673,professor-facing English document (supplied),submission/SHA256SUMS.txt
-assets/data/README.md,4985,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
+ERROR_ANALYSIS.md,37423,professor-facing English document (supplied),submission/SHA256SUMS.txt
+README.md,20866,professor-facing English document (supplied),submission/SHA256SUMS.txt
+REFLECTION.md,3460,professor-facing English document (supplied),submission/SHA256SUMS.txt
+REFLECTION.pdf,43876,professor-facing English document (supplied),submission/SHA256SUMS.txt
+RESULTS_SUMMARY.md,7003,professor-facing English document (supplied),submission/SHA256SUMS.txt
+assets/data/README.md,5065,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
 assets/data/primary_model3_risk_groups.csv,3551,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
-assets/data/saved_comparisons.csv,13283,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
+assets/data/saved_comparisons.csv,13286,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
 assets/data/saved_metrics.csv,9690,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
-assets/figures/incremental_vix_robustness.png,63368,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
-assets/figures/incremental_vix_robustness.svg,67808,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
+assets/figures/incremental_vix_robustness.png,65822,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
+assets/figures/incremental_vix_robustness.svg,68677,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
 assets/figures/primary_brier_improvement.png,57317,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
 assets/figures/primary_brier_improvement.svg,51362,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
 assets/figures/primary_model3_calibration.png,111154,README reporting asset generated from saved evidence,submission/SHA256SUMS.txt
@@ -1895,8 +1895,11 @@ protocol/data_README.md,24252,common protocol/data dictionary/taxonomy (byte-ide
 protocol/plan.md,19047,common protocol/data dictionary/taxonomy (byte-identical historical originals),submission/SHA256SUMS.txt
 replay/final_saved_results_check/verification_summary.json,12554,committed saved-results verifier output,submission/SHA256SUMS.txt
 replay/final_saved_results_check/verified_comparisons.csv,32047,committed saved-results verifier output,submission/SHA256SUMS.txt
+replay/update_check_20261204/verification_summary.json,12554,committed saved-results verifier output,submission/SHA256SUMS.txt
+replay/update_check_20261204/verified_comparisons.csv,32047,committed saved-results verifier output,submission/SHA256SUMS.txt
 requirements-figures.txt,284,plotting environment pin (new reporting tooling),submission/SHA256SUMS.txt
 runs/agent_a/.gitattributes,129,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_a/.gitignore,50,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/README.md,8506,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/artifacts/selected_config.json,2968,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/artifacts/threshold_-1_5pct/model1.joblib,131169,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2071,6 +2074,7 @@ runs/agent_a/validation/primary/validation_bootstrap.csv,3163,"source repository
 runs/agent_a/validation/primary/validation_metrics.csv,2154,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_a/validation/primary/validation_predictions.csv,210562,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/.gitattributes,495,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_b/.gitignore,388,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/PROVENANCE.md,8594,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/README.md,12312,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/REPRODUCIBILITY.md,5934,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2418,6 +2422,7 @@ runs/agent_b/scripts/summarise_results.py,4632,"source repository snapshot at pi
 runs/agent_b/scripts/verify_delivery.py,5451,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_b/uv.lock,166107,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/.gitattributes,8,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/agent_c/.gitignore,70,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/MANIFEST.sha256,12478,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/README.md,8499,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/docs/Report_Agent_C_chiusura_approvata.docx,45359,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2564,6 +2569,7 @@ runs/agent_c/results/audit/closeout_20261122/publication_preparation_checks.json
 runs/agent_c/results/audit/closeout_20261122/researcher_decision.json,5722,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/results/audit/closeout_20261122/researcher_decision.md,3881,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/agent_c/results/audit/closeout_20261122/source_package.json,264,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
+runs/workflow/.gitignore,249,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/AGENTS.md,19839,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/ARCHIVE_NOTES.md,7511,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/DATA_REDISTRIBUTION_NOTE.md,2127,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
@@ -2768,15 +2774,17 @@ runs/workflow/workflow_preparation_transcripts/ses_e246c956dffeZRDgGaXA3dCGsb.js
 runs/workflow/workflow_preparation_transcripts/ses_e391da687ffeXHuR5o5tFTDP28.json,544855,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_preparation_transcripts/ses_e3941ecaaffeHrKKyHycK4Wf52.json,170925,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
 runs/workflow/workflow_preparation_transcripts/ses_e4e025372ffe8PMUXW01hlxVdK.json,170444,"source repository snapshot at pinned commit (code, configs, artifacts, records)",submission/SHA256SUMS.txt
-scripts/build_readme_figures.py,17267,new reporting script,submission/SHA256SUMS.txt
+scripts/build_readme_figures.py,17637,new reporting script,submission/SHA256SUMS.txt
 submission/DOCUMENT_BUILD_CHECKS.json,1106,submission verification/documentation,submission/SHA256SUMS.txt
 submission/DOCUMENT_C_TABLE_CHECK.json,2040,submission verification/documentation,submission/SHA256SUMS.txt
 submission/DOCUMENT_NUMERICAL_CHECKS.json,12234,submission verification/documentation,submission/SHA256SUMS.txt
 submission/DOCUMENT_REVIEW.md,3981,submission verification/documentation,submission/SHA256SUMS.txt
 submission/DOCUMENT_VERIFIED_COMPARISONS.csv,32047,submission verification/documentation,submission/SHA256SUMS.txt
-submission/PROVENANCE.md,8848,submission verification/documentation,submission/SHA256SUMS.txt
-submission/REPRODUCTION.md,5279,submission verification/documentation,submission/SHA256SUMS.txt
-submission/SOURCE_MAP.csv,1081236,submission verification/documentation,submission/SHA256SUMS.txt
-submission/VERIFICATION.md,5815,submission verification/documentation,submission/SHA256SUMS.txt
+submission/HUMAN_OVERSIGHT.md,4764,submission verification/documentation,submission/SHA256SUMS.txt
+submission/PROVENANCE.md,10560,submission verification/documentation,submission/SHA256SUMS.txt
+submission/REPRODUCTION.md,10276,submission verification/documentation,submission/SHA256SUMS.txt
+submission/SOURCE_MAP.csv,1083141,submission verification/documentation,submission/SHA256SUMS.txt
+submission/VERIFICATION.md,9584,submission verification/documentation,submission/SHA256SUMS.txt
 submission/check_c_table_against_archives.py,4218,submission verification/documentation,submission/SHA256SUMS.txt
+submission/verify_agent_b_delivery_portable.py,4568,submission verification/documentation,submission/SHA256SUMS.txt
 submission/verify_saved_results.py,17710,submission verification/documentation,submission/SHA256SUMS.txt

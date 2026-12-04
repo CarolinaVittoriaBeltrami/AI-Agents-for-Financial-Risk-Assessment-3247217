@@ -21,6 +21,7 @@ import argparse
 import csv
 import hashlib
 import json
+import shutil
 import sys
 from pathlib import Path
 
@@ -107,8 +108,11 @@ def refresh_data(results_dir: Path, assets_data: Path) -> None:
     write_csv(assets_data / "saved_metrics.csv", metrics_rows)
 
     b05 = results_dir.parent / "audit" / "S1_supplement_20261127_124513" / "outputs" / "b05_saved_comparisons_table.csv"
-    rows = read_csv(b05)
-    write_csv(assets_data / "saved_comparisons.csv", rows)
+    # Byte-preserving copy: the consolidated table is copied verbatim, keeping
+    # its original UTF-8 BOM and line endings, so the packaged file is
+    # byte-identical to the saved source.
+    assets_data.mkdir(parents=True, exist_ok=True)
+    shutil.copyfile(b05, assets_data / "saved_comparisons.csv")
 
     risk_rows = []
     for run in RUNS:
@@ -209,10 +213,11 @@ def figure_robustness(comparisons: list[dict], out_dir: Path) -> None:
             ax.annotate(label, (i, hi), textcoords="offset points",
                         xytext=(6, 4), fontsize=7, color=colors[run])
         ax.axhline(0.0, color="black", linewidth=0.8)
+        ax.set_xlim(-0.45, 2.55)
         ax.set_xticks([0, 1, 2])
         ax.set_xticklabels(["Workflow", "Agent A", "Agent B"], fontsize=8)
         ax.set_title(f"Loss threshold {thr}", fontsize=10)
-    axes[0].set_ylabel(r"$\Delta_{BS}$ (Model 3 − S&P-only)  × 1,000")
+    axes[0].set_ylabel(r"$\Delta_{BS}$ = BS(S&P-only) − BS(Model 3)  × 1,000")
     fig.suptitle(
         "Model 3 versus S&P-only across robustness thresholds — saved 95% intervals; all nine comparisons FAIL",
         fontsize=10)
@@ -262,7 +267,8 @@ def write_data_notes(assets_data: Path, repo_root: Path) -> None:
     sources = [
         ("saved_comparisons.csv",
          "evidence/audit/S1_supplement_20261127_124513/outputs/b05_saved_comparisons_table.csv",
-         "Verbatim copy of C's consolidated 63-row comparison table (bytes preserved)."),
+         "Byte-preserving verbatim copy of C's consolidated 63-row comparison table, "
+         "including its original UTF-8 BOM (13,286 bytes; identical SHA-256 to the source)."),
         ("saved_metrics.csv",
          "; ".join(f"evidence/results/{rel}/metrics.csv" for rel in
                    (DATASET_DIRS[k] for k in sorted(DATASET_DIRS))),

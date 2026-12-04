@@ -10,15 +10,17 @@ not a re-labeling of theirs.
 
 ## 1. Saved-results verifier (metric recomputation)
 
-Command, run from the assembled repository root:
+The committed output for the **4 December 2026 update** is
+`replay/update_check_20261204/` (command:
+`python submission/verify_saved_results.py --repo-root . --output-dir replay/update_check_20261204`).
+The directory `replay/final_saved_results_check/` is the corresponding
+historical assembly-time output of the previous commit (3 December 2026);
+both are retained as evidence and neither can be reused as an output
+directory.
 
-```
-python submission/verify_saved_results.py --repo-root . --output-dir replay/final_saved_results_check
-```
-
-Result: **passed.** The committed outputs are
-`replay/final_saved_results_check/verification_summary.json` and
-`verified_comparisons.csv`.
+Result: **passed** (4 December 2026 update run; the 3 December 2026
+assembly run passed with the same values). The committed outputs include
+`verification_summary.json` and `verified_comparisons.csv`.
 
 | Quantity | Result |
 |---|---|
@@ -70,7 +72,16 @@ Checked directly against the saved sources without modifying them; all agreed:
   (workflow 299 / 25 events; A 279 / 26; B 174 / 17), which was itself
   regenerated from the saved evidence (A rows from its corrected diagnostic
   table; Model 3 assignments unchanged by that correction).
-- The REFLECTION PDF is exactly one page and its text matches the Markdown.
+- The REFLECTION PDF is exactly one page and its text matches the Markdown
+  (body within the stated 400–450-word range).
+
+**Historical human supervision is separate from these checks.** The checks in
+this file are assembly-time, script-based checks of this repository. They are
+distinct from (a) the documented human procedural oversight of the supervised
+workflow (decision log and closure record — see `HUMAN_OVERSIGHT.md`) and
+(b) AI-assisted recomputation such as the document-review checks. No
+independently and personally performed numerical recomputation by the
+researcher is claimed here or anywhere in this repository.
 
 ## 4. README links, images and internal references
 
@@ -98,7 +109,52 @@ data-preparation directory was excluded by design (see `PROVENANCE.md`).
 - The Blackboard ZIP is generated from the exact published commit and stored
   outside the archived tree; its SHA-256 and a fresh-download comparison are
   recorded in the publication receipt returned to the researcher (outside
-  this repository, so no manifest hashes itself).
+  this repository, so no manifest hashes itself). Because some historical
+  evidence paths exceed 260 characters, ZIP extraction compatibility depends
+  on the extraction location and tool support on Windows; no universal
+  Windows extraction compatibility is claimed.
+
+## 6a. Corrections applied at the 4 December 2026 update (with evidence)
+
+- **Snapshot `.gitignore` restoration.** The first assembly omitted the four
+  snapshot-root `.gitignore` files (workflow, A, B, C) when copying the
+  pinned-commit working trees. Agent A's `submission_manifest.csv` integrity
+  checks therefore passed on hashes but its snapshot completeness flagged the
+  missing entry. The exact bytes were restored from the pinned source commits
+  (verified byte-identical) for all four snapshots; the historical manifests
+  were not modified. This is Git metadata only — no model, prediction,
+  evaluation output or log was affected.
+- **Reporting-copy encoding fix.** `assets/data/saved_comparisons.csv` is now
+  a true byte-preserving copy of
+  `evidence/audit/S1_supplement_20261127_124513/outputs/
+  b05_saved_comparisons_table.csv` (13,286 bytes, UTF-8 BOM retained;
+  SHA-256 equal to the source). The earlier copy (13,283 bytes) had stripped
+  the BOM while preserving all field values. The generator and
+  `assets/data/README.md` were corrected so regeneration keeps the
+  byte-preserving behaviour.
+- **Robustness-figure label fix.** The robustness figure's y-axis previously
+  read "Model 3 − S&P-only"; the plotted quantity is
+  `Delta_BS = BS(S&P-only) − BS(Model 3)`. The axis label now states the
+  explicit formula with the ×1,000 display scale. No numerical value,
+  interval or decision changed; the README prose was aligned with the
+  vertical-interval layout of the primary figure.
+- **Portable Agent B inventory wrapper.** New
+  `submission/verify_agent_b_delivery_portable.py` (clearly labelled
+  assembly-time tool, frozen verifier unchanged) performs Agent B's 331-row
+  delivery inventory check with cross-platform path normalization.
+  Assembly-time run from the repository root: **331/331 rows matched, 0
+  missing, 0 hash or size mismatches, passed**
+  (`_work` output referenced in the publication receipt; the frozen
+  verifier's own Windows execution remains documented in the snapshot).
+- **Fresh reviewer-facing verifier command.** `REPRODUCTION.md` now documents
+  `replay/reviewer_check` as the example destination; the committed
+  `replay/final_saved_results_check/` is retained as historical
+  assembly-time evidence for the previous commit.
+- **Manifest regeneration.** `SOURCE_MAP.csv`, `FILE_INVENTORY.csv` and
+  `SHA256SUMS.txt` were regenerated in a defined dependency order with one
+  record per path, no stale hashes, and explicit textual exclusions for the
+  self-referential manifest entries (see `PROVENANCE.md`). The final
+  manifest's own SHA-256 is recorded in the external publication receipt.
 
 ## 7. Unresolved limits (kept visible, not repaired)
 
