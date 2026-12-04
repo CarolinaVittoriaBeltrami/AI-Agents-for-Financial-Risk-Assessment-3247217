@@ -34,18 +34,20 @@ from datetime import date, datetime
 from importlib import metadata
 from pathlib import Path
 
-# Curated-layout path adaptation (2026-12-05): historical absolute paths are
-# replaced by curated-layout locations with environment overrides. Only path
-# resolution changed; no evaluation logic was modified. This file is not
-# byte-identical to its historical source. See code/README.md.
+# Curated-layout path adaptation (2026-12-05, revised): historical absolute
+# paths are replaced by curated-layout locations with environment overrides.
+# Only path resolution changed; no evaluation logic was modified. This file is
+# not byte-identical to its historical source. See code/README.md.
 # - VIX_AGENT_A_FREEZE_DIR: freeze directory holding bundle/ plus the freeze
 #   records; rebuild it from the curated tree with
-#   code/verification/materialize_agent_a_bundle.py (default below points at
-#   the curated freeze records, whose bundle/ subdirectory the materializer
-#   creates).
-# - VIX_AGENT_A_PREPARED: the researcher-held prepared-data directory
-#   (data_access_manifest.json); this material is researcher-only and is not
-#   distributed with the curated submission (documented limitation).
+#   code/verification/materialize_historical_layout.py agent-a-bundle
+#   (default below points at the curated freeze records, whose bundle/
+#   subdirectory the materializer creates).
+# - VIX_AGENT_A_PREPARED: directory holding data_access_manifest.json. The
+#   historical researcher-held manifest was recovered byte-identically into
+#   the curated tree at data/test_features/data_access_manifest.json
+#   (2026-12-05; SHA-256 in results/verification/SOURCES.csv), so the default
+#   below now points there; the override remains available.
 # - VIX_AGENT_A_EVAL_OUT: fresh output root; defaults to local_checks/.
 _REPO = Path(__file__).resolve().parents[3]
 FREEZE_DIR = Path(os.environ.get(
@@ -54,7 +56,8 @@ FREEZE_DIR = Path(os.environ.get(
 BUNDLE = FREEZE_DIR / "bundle"
 OUT_ROOT = Path(os.environ.get(
     "VIX_AGENT_A_EVAL_OUT", str(_REPO / "local_checks" / "agent_a_evaluation")))
-PREPARED = Path(os.environ["VIX_AGENT_A_PREPARED"])
+PREPARED = Path(os.environ.get(
+    "VIX_AGENT_A_PREPARED", str(_REPO / "data" / "test_features")))
 SP500 = _REPO / "data" / "raw" / "sp500.xls"
 VIX = _REPO / "data" / "raw" / "VIX_History.csv"
 ENGINE = _REPO / "code" / "workflow" / "verification" / "evaluate.py"

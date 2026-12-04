@@ -77,15 +77,14 @@ def delivery_dir() -> Path:
     repo_root()/delivery (the Agent B snapshot layout). In the curated
     repository the delivery tree is not packaged; set VIX_AGENT_B_DELIVERY to
     a reconstructed delivery directory (see
-    code/verification/materialize_agent_b_delivery.py, which rebuilds it from
-    this repository's Git history into a fresh local_checks/ directory).
+    code/verification/materialize_historical_layout.py agent-b-delivery,
+    which rebuilds it from this repository's Git history into a fresh local_checks/ directory).
     Statistical and checking logic are unchanged; this file is not
     byte-identical to its historical source."""
     override = os.environ.get("VIX_AGENT_B_DELIVERY")
     if override:
         return Path(override)
     return repo_root() / "delivery"
-
 
 def raw_sp500() -> Path:
     return delivery_dir() / "researcher_raw" / "sp500.xls"

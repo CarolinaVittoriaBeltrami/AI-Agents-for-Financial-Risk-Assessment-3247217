@@ -32,12 +32,13 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-# Curated-layout path adaptation (2026-12-05): historical absolute paths are
-# replaced by curated-layout locations with environment overrides. Only path
-# resolution changed; no correction logic was modified. This file is not
+# Curated-layout path adaptation (2026-12-05, revised same day): historical
+# absolute paths are replaced by curated-layout locations with environment
+# overrides. Only path resolution and the scope of the delivered-files hash
+# check changed; no correction logic was modified. This file is not
 # byte-identical to its historical source. See code/README.md.
 # - VIX_AGENT_A_FREEZE_DIR: freeze directory with bundle/ (materialize with
-#   code/verification/materialize_agent_a_bundle.py).
+#   code/verification/materialize_historical_layout.py agent-a-bundle).
 # - VIX_AGENT_A_CORR_OUT: fresh output directory; defaults to local_checks/.
 _REPO = Path(__file__).resolve().parents[3]
 FREEZE = Path(os.environ.get(
@@ -45,6 +46,28 @@ FREEZE = Path(os.environ.get(
     str(_REPO / "local_checks" / "agent_a_freeze_dir")))
 BUNDLE = FREEZE / "bundle"
 EVALDIR = _REPO / "results" / "agent_a" / "evaluation"
+# Historical case name -> curated evaluation subdirectory and original
+# (pre-correction) engine risk-bin table. The original tables are retained
+# byte-identically at results/agent_a/original_risk_bins/ (see its README);
+# they are the engine's bisect_right diagnostics, NOT the corrected tables.
+CASE_DIRS = {"primary": "primary", "robustness_m15": "m15", "robustness_m30": "m30"}
+ORIGINAL_RISK_BINS = {
+    "primary": _REPO / "results/agent_a/original_risk_bins/primary.csv",
+    "robustness_m15": _REPO / "results/agent_a/original_risk_bins/m15.csv",
+    "robustness_m30": _REPO / "results/agent_a/original_risk_bins/m30.csv",
+}
+# Generated outputs of the original evaluation retained in the curated tree;
+# the completed-record hash check covers exactly these files. Files not
+# retained here (archive copies, console logs, per-case figures, and the
+# evaluation wrapper, which is retained in ADAPTED form at
+# code/agent_a/verification/evaluate_agent_a_frozen.py) are skipped and
+# counted; the historical bytes remain in Git history at commit
+# 1cfc0aa6f642fc022d15f424b3b8d1be3a4cd055.
+RETAINED_GENERATED = {"metrics.csv", "confirmatory_tests.csv",
+                      "alert_threshold_performance.csv", "threshold_context.json",
+                      "evaluation_manifest.json", "predictions.csv"}
+OUT = Path(os.environ.get(
+    "VIX_AGENT_A_CORR_OUT", str(_REPO / "local_checks" / "agent_a_diagnostic_correction")))
 OUT = Path(os.environ.get(
     "VIX_AGENT_A_CORR_OUT", str(_REPO / "local_checks" / "agent_a_diagnostic_correction")))
 CASES = [
@@ -125,10 +148,34 @@ def main():
     (OUT / "originals").mkdir(parents=True, exist_ok=True)
     completed = json.loads((EVALDIR / "evaluation_completed.json").read_text(encoding="utf-8-sig"))
     checked = 0
+    skipped = []
     for name, digest in completed["generated_file_sha256"].items():
-        path = EVALDIR / Path(name)
-        require(sha256(path) == digest, f"original evaluation output changed: {name}")
-        checked += 1
+        historical_dir = name.split("/", 1)[0] if "/" in name else ""
+        base = name.split("/", 1)[1] if "/" in name else name
+        curated_dir = CASE_DIRS.get(historical_dir)
+        if curated_dir and base in RETAINED_GENERATED:
+            path = EVALDIR / curated_dir / base
+            require(sha256(path) == digest, f"original evaluation output changed: {name}")
+            checked += 1
+        else:
+            skipped.append(name)
+    log(f"delivered-output hash check: {checked} retained files verified, "
+        f"{len(skipped)} generated files not retained in the curated tree "
+        "(archive copies, console logs, per-case figures, and the evaluation "
+        "wrapper, which is retained in adapted form); historical bytes remain "
+        "in Git history at commit 1cfc0aa6f642fc022d15f424b3b8d1be3a4cd055")
+
+    for case in CASE_DIRS:
+        require((ORIGINAL_RISK_BINS[case]).is_file(),
+                f"original risk-bin table missing: {ORIGINAL_RISK_BINS[case]}")
+        require((EVALDIR / CASE_DIRS[case] / "predictions.csv").is_file(),
+                f"evaluated predictions missing: {case}")
+        require((EVALDIR / "evaluation_completed.json").is_file(),
+                "evaluation_completed.json missing")
+    for case, art_dir, rel in CASES:
+        require((BUNDLE / rel).is_file(), f"frozen predictions missing in bundle: {rel}")
+        require((BUNDLE / "results/agent_a/artifacts" / art_dir / "selected_config.json").is_file(),
+                f"selected configuration missing in bundle: {art_dir}")
 
     for case, art_dir, rel in CASES:
         require(not (OUT / case).exists(), f"case dir exists: {case}")
@@ -137,7 +184,7 @@ def main():
 
         frozen_path = BUNDLE / rel
         frozen_rows = read_rows(frozen_path)
-        evaluated_rows = read_rows(EVALDIR / case / "predictions.csv")
+        evaluated_rows = read_rows(EVALDIR / CASE_DIRS[case] / "predictions.csv")
         require(len(frozen_rows) == len(evaluated_rows) == 1255, f"row count mismatch: {case}")
         frozen_dates = [r["outcome_date"] for r in frozen_rows]
         evaluated_dates = [r["outcome_date"] for r in evaluated_rows]
@@ -152,15 +199,15 @@ def main():
         cfg = json.loads((BUNDLE / "results/agent_a/artifacts" / art_dir / "selected_config.json")
                          .read_text(encoding="utf-8-sig"))
         frozen_cuts = cfg["risk_bin_cut_points_validation_percentiles_20_40_60_80"]
-        original_risk = read_rows(EVALDIR / case / "risk_bins.csv")
+        original_risk = read_rows(ORIGINAL_RISK_BINS[case])
         baseline_edges = {b: json.loads(next(r for r in original_risk
                                              if r["model"] == b and r["bin"] == "1")["validation_bin_edges"])
                           for b in BASELINES}
         record_inputs[f"{case}:frozen_predictions"] = sha256(frozen_path)
-        record_inputs[f"{case}:evaluated_predictions"] = sha256(EVALDIR / case / "predictions.csv")
+        record_inputs[f"{case}:evaluated_predictions"] = sha256(EVALDIR / CASE_DIRS[case] / "predictions.csv")
         record_inputs[f"{case}:selected_config"] = sha256(
             BUNDLE / "results/agent_a/artifacts" / art_dir / "selected_config.json")
-        record_inputs[f"{case}:original_risk_bins"] = sha256(EVALDIR / case / "risk_bins.csv")
+        record_inputs[f"{case}:original_risk_bins"] = sha256(ORIGINAL_RISK_BINS[case])
 
         events_total = sum(int(r["y_true"]) for r in frozen_rows)
         comparison_rows = []

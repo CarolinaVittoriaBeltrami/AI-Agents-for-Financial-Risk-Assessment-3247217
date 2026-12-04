@@ -70,27 +70,63 @@ python code/verification/run_workflow_audit_sandbox.py --repo-root . --output-di
 Builds a fresh compatibility sandbox (`analyst_inputs/` copied from
 `data/development/`, frozen workflow scripts copied unchanged into
 `src/workflow/`) and executes `audit_step1_structure.py` and
-`audit_step2_integrity_v2.py` there with the current interpreter. The fresh
-audit CSVs are compared with the frozen originals under `results/workflow/`
-(they matched byte-for-byte at packaging time). Stdlib only; no fitting.
+`audit_step2_integrity_v2.py` there with the current interpreter. Every
+produced audit CSV must be **byte-identical** to the frozen original under
+`results/workflow/` — a failed subprocess, a missing output or a byte
+difference makes the run fail with a nonzero exit code and a clear report
+(the failure modes were verified with disposable fixtures: altered
+reference, missing reference, missing output). Stdlib only; no fitting.
 
 ```bash
 python code/verification/materialize_historical_layout.py agent-b-delivery --repo-root . --output-dir local_checks/agent_b_delivery
-set VIX_AGENT_B_DELIVERY=%CD%\local_checks\agent_b_delivery
-python code/agent_b/scripts/verify_delivery.py --output local_checks/agent_b_delivery_check
 ```
 
 Materializes Agent B's historical `delivery/` tree byte-for-byte from Git
 history (baseline commit `1cfc0aa6f642fc022d15f424b3b8d1be3a4cd055`; 331
-inventoried files) and re-runs B's frozen inventory verifier unchanged
-(result at packaging: 331/331 matched, run-manifest prefix preserved,
-PASSED). Requires Git; stdlib only.
+inventoried files). **Requires a full Git clone containing that commit** —
+it cannot run from an extracted ZIP; the tool verifies Git, the baseline
+commit and every source path before writing anything (a wrong or missing
+baseline fails cleanly with no partial output tree).
+
+Then re-run B's frozen inventory verifier unchanged against the
+materialized delivery (result at packaging: 331/331 matched, run-manifest
+prefix preserved, PASSED). Environment variable, POSIX shell:
+
+```bash
+export VIX_AGENT_B_DELIVERY="$PWD/local_checks/agent_b_delivery"
+python code/agent_b/scripts/verify_delivery.py --output local_checks/agent_b_delivery_check
+```
+
+Windows CMD equivalent: `set VIX_AGENT_B_DELIVERY=%CD%\local_checks\agent_b_delivery`.
+Windows PowerShell: `$env:VIX_AGENT_B_DELIVERY = "$PWD\local_checks\agent_b_delivery"`.
+
+```bash
+python code/verification/materialize_historical_layout.py agent-a-bundle --repo-root . --output-dir local_checks/agent_a_freeze_dir
+```
+
+Materializes Agent A's historical freeze directory (bundle/ plus records;
+56 files, 0 hash mismatches) for the commands in category 2 below.
 
 ```bash
 python code/reporting/build_readme_figures.py --project-root . --results-dir results
 ```
 
 Regenerates the README figures (PNG + SVG) from `results/audit/`.
+
+```bash
+python code/agent_a/correction/correct_risk_bins.py
+```
+
+Re-executes Agent A's post-evaluation diagnostic correction (matplotlib
+required) against the materialized freeze bundle, the curated evaluation
+outputs and the retained **original** pre-correction risk-bin tables
+(`results/agent_a/original_risk_bins/` — see its README; these are the
+engine's bisect_right diagnostics, not the corrected tables). Outputs go
+exclusively to a fresh `local_checks/agent_a_diagnostic_correction/`;
+at packaging the fresh corrected tables were byte-identical to the
+delivered `results/agent_a/diagnostics_corrected/` copies. To redirect,
+set `VIX_AGENT_A_CORR_OUT`; to use a different freeze directory, set
+`VIX_AGENT_A_FREEZE_DIR`.
 
 ## 2. Runnable; requires an additional environment or archived material
 
@@ -114,17 +150,21 @@ executed during this revision and must not be described as verified.
   and compares with the frozen probabilities (tolerance 1e-12). Not executed
   during packaging; the historical delivery's own reapplication record
   (max deviation ≈ 2.6e-15) is in B's frozen records in Git history.
-- **Agent A's evaluation wrapper / diagnostic correction** —
-  `code/agent_a/verification/evaluate_agent_a_frozen.py` and
-  `code/agent_a/correction/correct_risk_bins.py` (pinned A environment):
-  materialize the historical freeze bundle first with
+- **Agent A's evaluation wrapper** —
+  `code/agent_a/verification/evaluate_agent_a_frozen.py` (pinned A
+  environment; it loads joblib models): materialize the historical freeze
+  bundle first with
   `python code/verification/materialize_historical_layout.py agent-a-bundle
   --repo-root . --output-dir local_checks/agent_a_freeze_dir` (56 files,
-  hashes verified at packaging), then set `VIX_AGENT_A_FREEZE_DIR` and — for
-  the evaluator only — `VIX_AGENT_A_PREPARED` pointing at the
-  **researcher-held** prepared-data directory (`data_access_manifest.json`),
-  which is not distributed (documented limitation since the original
-  delivery). Outputs default to fresh `local_checks/` directories.
+  hashes verified at packaging), then set `VIX_AGENT_A_FREEZE_DIR`. Its
+  prepared-data input now resolves by default to the recovered release
+  record packaged at `data/test_features/data_access_manifest.json`
+  (byte-identical copy of the researcher-held manifest, 2026-12-05;
+  SHA-256 in SOURCES.csv); the `VIX_AGENT_A_PREPARED` override remains
+  available. Outputs default to fresh `local_checks/` directories.
+  Not executed here (pinned environment required). The **diagnostic
+  correction** (`code/agent_a/correction/correct_risk_bins.py`, matplotlib
+  only) is verified in category 1 and no longer belongs to this group.
 - **Agent B's historical evaluation/model-application scripts**
   (`scripts/reproduce_evaluation.py`, `scripts/apply_frozen_models.py`,
   `scripts/verify_agent_b_independently.py`): runnable against a sandbox

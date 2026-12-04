@@ -7,14 +7,18 @@ materializes such layouts byte-for-byte from a recorded baseline commit into
 a fresh directory under local_checks/, so the historical verifiers can run
 unchanged.
 
+REQUIREMENT: a **full Git clone** of this repository containing the baseline
+commit 1cfc0aa6f642fc022d15f424b3b8d1be3a4cd055 (a shallow clone or an
+extracted ZIP does not work; the tool verifies this before writing anything).
+Running from an extracted ZIP without Git is therefore not possible for these
+two materializations.
+
 Subcommands:
   agent-b-delivery  Agent B's full delivery/ tree (331 inventoried files),
                     for code/agent_b/scripts/verify_delivery.py.
   agent-a-bundle    Agent A's freeze directory (bundle/ plus freeze records),
                     for code/agent_a/verification/evaluate_agent_a_frozen.py
                     and code/agent_a/correction/correct_risk_bins.py.
-
-Requires a full clone (the baseline commit must be present) and Git.
 """
 from __future__ import annotations
 
@@ -22,6 +26,8 @@ import argparse
 import csv
 import hashlib
 import json
+import os
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -35,6 +41,48 @@ def sha256(p: Path) -> str:
         for chunk in iter(lambda: fh.read(1 << 20), b""):
             h.update(chunk)
     return h.hexdigest()
+
+
+def to_os_path(p: Path) -> str:
+    """Windows long-path form where appropriate; plain path elsewhere."""
+    if os.name == "nt":
+        return "\\\\?\\" + str(p)
+    return str(p)
+
+
+def git_binary() -> str:
+    found = shutil.which("git")
+    if not found:
+        raise SystemExit(
+            "git executable not found on PATH. Materialization requires a full "
+            "Git clone of this repository (it cannot run from an extracted ZIP).")
+    return found
+
+
+def require_baseline(git: str, repo: Path, baseline: str) -> None:
+    r = subprocess.run([git, "-C", str(repo), "cat-file", "-e",
+                        f"{baseline}^{{commit}}"], capture_output=True)
+    if r.returncode != 0:
+        raise SystemExit(
+            f"baseline commit {baseline} not found in this clone. Materialization "
+            "requires a full Git clone containing commit "
+            "1cfc0aa6f642fc022d15f424b3b8d1be3a4cd055 (see code/README.md).")
+
+
+def require_source_paths(git: str, repo: Path, baseline: str, paths: list[str]) -> None:
+    """Pre-flight: every source path must exist in the baseline commit before
+    any output byte is written (no partial output trees on failure)."""
+    missing = []
+    for rel in paths:
+        r = subprocess.run([git, "-C", str(repo), "cat-file", "-e",
+                            f"{baseline}:{rel}"], capture_output=True)
+        if r.returncode != 0:
+            missing.append(rel)
+    if missing:
+        raise SystemExit(
+            "pre-flight failed: the following source paths are absent from the "
+            "baseline commit:\n  " + "\n  ".join(missing[:20]) +
+            ("\n  ..." if len(missing) > 20 else ""))
 
 
 def git_show(repo: Path, baseline: str, path: str) -> bytes:
@@ -51,9 +99,8 @@ def git_show(repo: Path, baseline: str, path: str) -> bytes:
 
 def write_long(out_root: Path, rel: str, data: bytes) -> Path:
     dest = out_root / rel
-    lp = "\\\\?\\" + str(dest)
     dest.parent.mkdir(parents=True, exist_ok=True)
-    with open(lp, "wb") as fh:
+    with open(to_os_path(dest), "wb") as fh:
         fh.write(data)
     return dest
 
@@ -83,6 +130,17 @@ def main() -> int:
     if out.exists():
         parser.error(f"output directory already exists: {out} (each run needs a fresh directory)")
     out = out.resolve()
+
+    git = git_binary()
+    require_baseline(git, root, args.baseline)
+
+    if args.what == "agent-b-delivery":
+        source_paths = ([prefix + "delivery_inventory.csv"] +
+                        [prefix + rel.replace("\\", "/") for rel, _s, _h in rows])
+    else:
+        source_paths = [prefix + (sub_path or rel).replace("\\", "/")
+                        for rel, sub_path, _h in rows]
+    require_source_paths(git, root, args.baseline, source_paths)
     out.mkdir(parents=True)
 
     written, mismatches = 0, 0

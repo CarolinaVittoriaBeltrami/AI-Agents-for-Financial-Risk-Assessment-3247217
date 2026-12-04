@@ -70,7 +70,7 @@ DATASET_DIRS = {
 A_CORRECTED_BINS = (
     "agent_a/diagnostics_corrected/primary/corrected_risk_bins_models.csv"
 )
-A_EVAL_BINS = "agent_a/primary/risk_bins.csv"
+A_EVAL_BINS = "agent_a/original_risk_bins/primary.csv"
 
 
 def read_csv(path: Path) -> list[dict[str, str]]:
@@ -186,7 +186,7 @@ def figure_primary_brier(comparisons: list[dict], out_dir: Path) -> None:
     ax.axhline(0.0, color="black", linewidth=0.8)
     ax.set_xticks([0, 1, 2])
     ax.set_xticklabels([f"Model 3\n{BENCHMARK_LABELS[b]}" for b in BENCHMARKS])
-    ax.set_ylabel(r"$\Delta_{BS}$ = BS(benchmark) − BS(Model 3)  × 1,000")
+    ax.set_ylabel(r"1,000 × [BS(benchmark) − BS(Model 3)]")
     handles = [plt.Line2D([], [], color=colors[r], marker="o", linestyle="-",
                           label=RUN_LABELS[r]) for r in RUNS]
     ax.legend(handles=handles, loc="upper left", frameon=False)
@@ -221,7 +221,7 @@ def figure_robustness(comparisons: list[dict], out_dir: Path) -> None:
         ax.set_xticks([0, 1, 2])
         ax.set_xticklabels(["Workflow", "Agent A", "Agent B"], fontsize=8)
         ax.set_title(f"Loss threshold {thr}", fontsize=10)
-    axes[0].set_ylabel(r"$\Delta_{BS}$ = BS(S&P-only) − BS(Model 3)  × 1,000")
+    axes[0].set_ylabel(r"1,000 × [BS(S&P-only) − BS(Model 3)]")
     fig.suptitle(
         "Model 3 versus S&P-only across robustness thresholds — saved 95% intervals; all nine comparisons FAIL",
         fontsize=10)

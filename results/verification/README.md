@@ -10,10 +10,17 @@ researcher's external local backup.
 
 ## Checks executed on this package
 
-Revision note (2026-12-05): the delivered scripts were reviewed for obsolete
-input paths and machine-specific assumptions; path-only adaptations were
-applied (recorded in `SOURCES.csv`), and additional entry-point checks were
-executed. No statistical method, threshold, seed or saved result was changed.
+Revision note (2026-12-06, targeted corrections): the materializer gained
+pre-flight checks and platform-safe file writing; the workflow-audit sandbox
+now fails on any disagreement (with disposable negative fixtures);
+Agent A's diagnostic-correction path mapping was completed (original
+pre-correction risk-bin tables recovered from Git history into
+`results/agent_a/original_risk_bins/` and executed end-to-end); the
+researcher-held prepared-data manifest was recovered byte-identically into
+`data/test_features/data_access_manifest.json`; the figure axis labels were
+rewritten with explicit brackets; `ERROR_ANALYSIS.md` gained the missing
+`C-PROCESS` evidence locator. No statistical method, threshold, seed or
+saved result was changed.
 
 1. **Saved-results verifier (metric recomputation)** —
    `code/verification/verify_saved_results.py --repo-root . --output-dir
@@ -59,11 +66,31 @@ executed. No statistical method, threshold, seed or saved result was changed.
 5. **Agent A freeze-bundle materialization** —
    `materialize_historical_layout.py agent-a-bundle`: 56 files materialized
    from the baseline commit into a fresh `local_checks/agent_a_freeze_dir/`
-   with the curated freeze records alongside (0 hash mismatches). This makes
-   `evaluate_agent_a_frozen.py` / `correct_risk_bins.py` runnable once the
-   researcher-held prepared-data directory and the pinned A environment are
-   supplied (see `code/README.md`); the evaluation itself was **not**
-   executed.
+   with the curated freeze records alongside (0 hash mismatches). Re-run
+   after the 2026-12-06 pre-flight/platform changes: pre-flight verifies
+   Git, the baseline commit and every source path before any byte is
+   written; a deliberately wrong baseline was tested to fail cleanly with
+   **no partial output tree**. The Windows long-path writer was exercised;
+   non-Windows behaviour is code-inspected only and is not claimed as
+   tested.
+
+5a. **Agent A diagnostic-correction execution (end-to-end)** —
+   `code/agent_a/correction/correct_risk_bins.py` was executed against the
+   materialized bundle, the curated evaluation outputs and the recovered
+   original pre-correction tables
+   (`results/agent_a/original_risk_bins/`): exit 0; delivered-output hash
+   check verified 18 retained files (26 not-retained generated files
+   skipped and counted); fresh corrected tables, summaries and
+   assignment-differences are **byte-identical** to the delivered
+   `results/agent_a/diagnostics_corrected/` copies. Changed-assignment
+   counts re-confirmed: Model 1 264/163/880, S&P-only 0/1/32, Model 3
+   unchanged. The correction ran in `local_checks/`; frozen diagnostics were
+   not modified.
+
+5b. **Sandbox negative fixtures** — the workflow-audit sandbox was tested
+   against disposable fixtures (never touching real frozen files): an
+   altered reference, a missing reference and a missing-output stub each
+   produce exit code 1 with a clear failure report.
 
 6. **Static entry-point checks** — every delivered Python file compiles
    (`py_compile`); no executed code path depends on an absolute
@@ -100,10 +127,11 @@ executed. No statistical method, threshold, seed or saved result was changed.
   record (max deviation ≈ 2.6e-15) is in B's frozen records in Git history.
   The test features are released in this repository, so the check is
   executable by any reader with the pinned environment.
-- **Agent A's evaluation wrapper and diagnostic correction** (adapted to the
-  curated layout, see `code/README.md`): runnable once the researcher-held
-  prepared-data directory and the pinned A environment are supplied; **not**
-  executed.
+- **Agent A's evaluation wrapper** (adapted to the curated layout, now
+  resolving its prepared-data input from the packaged recovered manifest
+  `data/test_features/data_access_manifest.json`): runnable once the pinned
+  A environment is supplied; **not** executed (it loads joblib models, which
+  requires the historical library pins).
 - **Agent C's audit scripts** (adapted to a repository-relative root):
   require the archived historical C workspace; **not** executed here. Their
   delivered outputs are the retained results under `results/audit/`.
@@ -111,6 +139,9 @@ executed. No statistical method, threshold, seed or saved result was changed.
 - **Raw-data/feature reconstruction** (C's historical a02/a03-type checks):
   not rerun in this packaging; the original raw files in `data/raw/` are
   byte-identical to the sources used throughout the study.
+- **Cross-platform execution**: the materializer's platform-safe file
+  writing was exercised on Windows only; Linux/macOS behaviour is
+  code-inspected, not executed.
 
 ## Supervision, scripted checks and personal recomputation
 
