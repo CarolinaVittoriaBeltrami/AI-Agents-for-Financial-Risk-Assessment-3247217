@@ -1,3 +1,0 @@
-PASS: C:\Users\carol\my-analysis\results\verification\agent_b_freeze_20261119_185725_337\frozen_predictions\thr_1p5\predictions_frozen.csv (frozen schema)
-NOTE: Exact next-trading-session check NOT performed (supply --sp500).
-NOTE: This checks CSV consistency, NOT forecasting accuracy or data leakage.

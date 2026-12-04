@@ -1,8 +1,0 @@
-{
-  "baseline_commit": "1cfc0aa6f642fc022d15f424b3b8d1be3a4cd055",
-  "what": "agent-b-delivery",
-  "files_materialized": 331,
-  "hash_mismatches": 0,
-  "records_copied_from_curated_tree": [],
-  "output_dir": "C:\\Users\\carol\\final_submission_3247217\\repo\\local_checks\\agent_b_delivery"
-}
